@@ -23,7 +23,7 @@ Working assumptions that are **not** rulings: 20 driving hours a day with relief
 **Where it came from (the lineage).**
 1. **Belgrano** built a rough first-generation tracked hauler, colloquially **"la Arrastradora"** ("the Hauler"), "a genuine local advance on the basic Soviet-derived Kharkovchanka design," from technical archives its engineers had preserved, never tested for a long crossing (`Specs/Byrd subnet/Byrd.md` L219).
 2. A small Belgrano crew drove it north to **Neumayer**, whose founding-era scientists reverse-engineered it and **redesigned it to survive the distance**; the rebuilt vehicle, not the prototype, made the crossing to Byrd and back and became the template for what spread nationally (`Byrd.md` L219; `Local_Cultures/Halley_Subnet/Neumayer.md` L36). Every Rastra since descends from that redesign.
-3. **The name.** "las Arrastradoras" in the plural, worn down by non-Spanish-speaking cities into "**Rastra**"; "Arrastradoras" stays the term of record in Belgrano (`Byrd.md` L219).
+3. **The name.** "las Arrastradoras" in the plural, worn down by non-Spanish-speaking cities into "**Rastra**"; "Arrastradora" stays the term of record in Belgrano (`Byrd.md` L219).
 4. **The crew.** The crossing to Byrd used an all-robot crew, deliberately, because the unmapped territory was judged too risky for humans (`Byrd.md`; `Local_Cultures/Byrd_Subnet/Byrd.md` L36, L163).
 5. **Later use in orbit.** Neumayer's file says Rastras were built "on the ground or, later, refitted for orbit" (`Neumayer.md` L36). The word was later reused for small space vehicles (tugs, shuttles, maintenance craft); see the project notes on the Belgrano and Byrd expedition.
 
