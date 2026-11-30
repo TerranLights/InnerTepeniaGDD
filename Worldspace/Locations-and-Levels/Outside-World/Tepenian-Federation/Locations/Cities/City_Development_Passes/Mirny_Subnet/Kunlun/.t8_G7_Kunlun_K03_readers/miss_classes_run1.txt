@@ -1,0 +1,32 @@
+NOWHERE      | spine RF-n
+NOWHERE      | spine REQ-n
+NOWHERE      | spine Q-n
+READERS      | (inference)
+READERS      | not taken
+READERS      | spine L98
+READERS      | one road reaches one neighbor (row 29)
+READERS      | hands, not sky
+READERS      | named or distributed?
+READERS      | quiet by day for those who work by night
+READERS      | a formation exists at the instrument, not a school
+READERS      | the chosen half is many items paid by a few
+READERS      | the city's own present
+READERS      | one road reaches one neighbor (row 29)
+READERS      | no outside party stands near enough to light its sky
+READERS      | well-fed
+READERS      | the chosen half is many items paid by a few
+READERS      | more sky than observers
+READERS      | a formation exists at the instrument, not a school
+READERS      | the city's own present
+READERS      | the city's own present
+NOWHERE      |  names a reader who found the passage at its source in Round 3, or who accepted the find a
+READERS      | Today the budget covers only operation
+READERS      | I missed it
+READERS      | At the Paranal site
+NOWHERE      | not paid by a few
+READERS      | hands, not sky
+READERS      | hands, not sky
+READERS      | the city's own present
+READERS      | a formation exists, not a school
+READERS      | the city's own present
+READERS      | quiet by day

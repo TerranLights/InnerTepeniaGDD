@@ -1,0 +1,37 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8352   chars: 165,445,108
+files audited: 02.1_G7_Unit_Kunlun.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 28
+NOT FOUND in corpus: 11
+  of those, in TABLE CELLS : 11
+  of those, in PROSE       : 0
+
+  [02.1_G7_Unit_Kunlun.md:64]  [CELL]  narrowed. the lab holds all of the national science foundation's ground-based night-time optical and infrared facilities in one or
+  [02.1_G7_Unit_Kunlun.md:66]  [CELL]  narrowed. chess was funded only by the national science foundation from its commissioning in 1980 until april 2019; since then it 
+  [02.1_G7_Unit_Kunlun.md:104]  [CELL]  keck reported 90% of observations remote by 2002; at kitt peak the physical presence of people
+  [02.1_G7_Unit_Kunlun.md:110]  [CELL]  ); the summit lunch gives each observatory's staff an early or late half-hour
+  [02.1_G7_Unit_Kunlun.md:133]  [CELL]  made permanent after a trial because the workload was causing stress
+  [02.1_G7_Unit_Kunlun.md:199]  [CELL]  is altitude for humans, which does not bind kunlun's residents; kunlun's own edge is presence in numbers (rows 15, 24, 31, 32). ro
+  [02.1_G7_Unit_Kunlun.md:202]  [CELL]  reads as a statement about the early humans, and
+  [02.1_G7_Unit_Kunlun.md:215]  [CELL]  the city's instruments stand on the early humans' burial ground
+  [02.1_G7_Unit_Kunlun.md:217]  [CELL]  a former aura director called the night skies a resource that belongs to a nation's people
+  [02.1_G7_Unit_Kunlun.md:307]  [CELL]  and carry renewal in spine row 59's capacity half (a q-4); b, unchanged and provisional; c, move it toward
+  [02.1_G7_Unit_Kunlun.md:371]  [CELL]  corrected all three: only the operator is shown independent independent in operator; funding independence from that agency not sho
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

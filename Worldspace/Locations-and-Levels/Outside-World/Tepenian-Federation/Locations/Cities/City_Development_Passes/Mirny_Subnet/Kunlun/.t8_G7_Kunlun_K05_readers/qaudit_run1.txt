@@ -1,0 +1,36 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8357   chars: 165,631,247
+files audited: 02.1_G7_Unit_Kunlun_K05.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 31
+NOT FOUND in corpus: 10
+  of those, in TABLE CELLS : 10
+  of those, in PROSE       : 0
+
+  [02.1_G7_Unit_Kunlun_K05.md:288]  [CELL]  standing for power and charge, provisional, and reinforces it by the function: large generation near the instruments is restricted
+  [02.1_G7_Unit_Kunlun_K05.md:300]  [CELL]  (item 88). the overhead sky (items 9, 44 first object): a candidate third
+  [02.1_G7_Unit_Kunlun_K05.md:300]  [CELL]  the city's own restraint. the city's own relay against its observing (item 44 second object, conditional): address inside the city
+  [02.1_G7_Unit_Kunlun_K05.md:319]  [CELL]  the city's calendar would be legible in its own data's gaps
+  [02.1_G7_Unit_Kunlun_K05.md:400]  [CELL]  observing does not use it up; living beside it may
+  [02.1_G7_Unit_Kunlun_K05.md:410]  [CELL]  a new deficit with its own address, or part of row 55's lapse part of row 55: a further
+  [02.1_G7_Unit_Kunlun_K05.md:484]  [CELL]  the source does not name a national act
+  [02.1_G7_Unit_Kunlun_K05.md:484]  [CELL]  is not in the line; a fair inference the declaring body is not named; the parent law is national (r1 l26) read at source: r1 l53 s
+  [02.1_G7_Unit_Kunlun_K05.md:486]  [CELL]  within any radius the pick uses there is no farm, town or prior resident
+  [02.1_G7_Unit_Kunlun_K05.md:488]  [CELL]  (item 21) claimed overstates: residents outside the function bear the restrictions (item 50 supports b) narrowed to
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

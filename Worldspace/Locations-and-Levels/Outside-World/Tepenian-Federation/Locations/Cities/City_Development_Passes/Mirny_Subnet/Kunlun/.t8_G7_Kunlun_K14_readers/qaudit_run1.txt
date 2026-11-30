@@ -1,0 +1,37 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8361   chars: 165,772,516
+files audited: 02.1_G7_Unit_Kunlun_K14.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 17
+NOT FOUND in corpus: 11
+  of those, in TABLE CELLS : 9
+  of those, in PROSE       : 2
+
+  [02.1_G7_Unit_Kunlun_K14.md:15]           is a row of kunlun's spine ( 02 spine.md )
+  [02.1_G7_Unit_Kunlun_K14.md:102]  [CELL]  ), yet its oldest texts had to be recovered: 160 palimpsests and about 6,800 pages by a project with outside partners (2011-2016),
+  [02.1_G7_Unit_Kunlun_K14.md:125]  [CELL]  after the 1893 road brought up to 700 meals a day, a hotel opened opposite in 1925
+  [02.1_G7_Unit_Kunlun_K14.md:125]  [CELL]  today free lodging has ended but tea is always available, and the house calls itself
+  [02.1_G7_Unit_Kunlun_K14.md:154]  [CELL]  reorganized in 2003, the council (eight nation presidents, about 300 comparsas) is the widest civic network in its region
+  [02.1_G7_Unit_Kunlun_K14.md:173]  [CELL]  pre-stamped credentials were sold online for 15-30 (2024), and alleged guides asked an information point to stamp batches; the off
+  [02.1_G7_Unit_Kunlun_K14.md:173]  [CELL]  and planned to extend the two-stamp rule to the whole route; in 2015 the cathedral chapter declared its own credential
+  [02.1_G7_Unit_Kunlun_K14.md:175]  [CELL]  and the regional government replied that the network is
+  [02.1_G7_Unit_Kunlun_K14.md:309]  [CELL]  stock laid in against a season plus a few counted resupplies
+  [02.1_G7_Unit_Kunlun_K14.md:404]           overload, met by narrowing to a token or by calling in outside keepers
+  [02.1_G7_Unit_Kunlun_K14.md:514]  [CELL]  the surviving hall (c); b's surviving hall and
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

@@ -16,6 +16,25 @@ taking longer, then that's fine."* **So: every row, full depth, as many sessions
 
 ---
 
+## 0.0 · ▶ THE RUN IS UNDER WAY: if you are a fresh session resuming it, start here (added 2026-11-29 13:10; updated 14:37)
+
+The run began 2026-11-29 05:02 and has already used three sessions (each switch was for a fresh web-search quota, `DR-146`; the
+third closed day 1 at 14:37 with 66 of 93 pick rows done in both rounds). **You are continuing it, not starting it.**
+1. **Read this file in full and the startup file in full** (as §0 says), then **`RUN_PROGRESS_Kunlun.md` from its last `RESUME POINT`
+   block** (the latest one supersedes the earlier ones). That block is the state: what is recorded, which pick unit-rounds are done, which
+   to dispatch next, the pacing figures and the return checks. **Resume from the files, never from memory.**
+2. **Do not redo** the readiness check, Steps −1 to 2, the quick-reference back-check, or any pick unit-round the tracker shows ✅.
+   **Do not re-ask for the starting meter reading** (it is recorded); do ask for a current reading if the developer has one, and record it.
+3. **Create ONE morning job** (developer, 2026-11-29 ~13:15): a one-shot job at **05:02 tomorrow morning** with the §2.5 wording, and log
+   its ID in the progress file. **Not one per day:** each morning's session creates the next morning's job at its close (§2.5). The
+   earlier sessions' jobs were deleted or ended with them. **Run `CronList` first; if a job already exists, do not add another.**
+4. **If the clock is 05:00–13:59, dispatch the next pick unit-rounds the RESUME POINT names, at once**, by the pacing rule in §2.3 (as
+   amended 2026-11-29: a worst case of **200** searches per unit-round). The web clock for the pacing rule starts at **your** first dispatch,
+   and the counter reads **your** session's tasks folder.
+5. **The pick research only needs §2.1, §2.3, §4 and the RESUME POINT.** **Before the Step 2 amendment or Step 3**, the session that runs
+   them must have read `00_RUNBOOK.md` and the rest of the startup file's §1 **in full** (startup §1; project `CLAUDE.md`).
+6. Everything else (the do-nots in §6 and startup §3, the banded memory files in the progress file's list, no graphify, no commit) holds.
+
 ## 0 · What to read, in this order
 
 1. **This file, in full.** Where it differs from the startup file, **this file governs** (each difference is listed in §2).
@@ -35,6 +54,10 @@ their summaries. The method lessons you need from that run are in §3 below, sta
   the time. **The developer has said it will read `0%`** (2026-11-25: *"at the beginning of Sunday morning, the meter reading will be
   `0%`, because I need to gather accurate readings on how much weekly model allotment resources one `[1]` individual ULM run actually
   requires"*). Still ask and record the figure the developer gives; if it is not zero, record it as given, with their note of what used it.
+  > **Developer, 2026-11-28:** the starting reading will be `0%` on a fresh weekly meter, with nothing else running. **Do not wait for a
+  > reply before starting.** Record `0%` as the starting reading, marked "stated by the developer in advance, 2026-11-28", with the time
+  > the run began. This replaces "ask for the reading" **for the start only**, including in the startup file's §0.1 and §0.5. If the
+  > developer reports a different figure, record that too. Readings at each morning's close and at the end still apply as written.
 - **Nothing else runs during the run:** no DCI session, no Casey work, no other research. If anything else is running, tell the developer
   at once. Casey's pick research is paused and resumes only after this run (§5).
 - **Meter readings:** at the start, at every morning's close if the developer is present, and at the end (as `ULM_Token_Measurements.md`'s
@@ -141,6 +164,11 @@ is another city's.**
   fit, **stop at the unit boundary, record exactly where the run stands, and continue in a fresh session** (or wait for the refill if the
   window has hours left). **A run that spans several sessions is normal and approved (`DR-146`).** Never thin, skip, merge or shorten a
   unit, a round or a list to fit a session.
+  > **Developer, 2026-11-29 ~11:40 (session 2 of this run): the pacing worst case is 200 searches per pick unit-round, not 270.**
+  > Measured so far this run: 81–170 searches per unit-round. So: dispatch a unit-round only when **used + each running unit-round's
+  > worst remaining (200 minus its searches so far, never less than 30) + 200 + ~100 reserve ≤ capacity**; still no credit for refill
+  > during a run. This changes only how many unit-rounds run at once; the prompts, the depth and the per-pick guidance are unchanged,
+  > and a unit-round that goes past 200 is never cut short. If an agent hits the limit mid-unit, the STOP-note and resume rule above applies.
 - **The counter:** `python3 Tools/web_quota_count.py --tasks <this session's tasks folder>`. On Casey's research the tool and the agents'
   own counts agreed within about 1%; trust the tool's figure when they differ. Its "quota/rate-limit" flags were false positives every
   time (fishing quotas, the word "quotation", HTTP 429 from websites, the project's own "There is no search budget" line): inspect before
@@ -175,10 +203,18 @@ Use this wording for every 05:02 one-shot job, so each morning reads this file a
 > Section 1, then Section 2. One piece at a time, each written to file and recorded before the next. Auto mode: do the work and ask only
 > what blocks it. No commit, no push, never edit a pass file outside its own run, never compare any city with another, never declare
 > anything complete, never start another city. When the window closes, update the progress file and the tracker, and give the developer a
-> short plain-language summary of what ran, what is open, and what is next.
+> short plain-language summary of what ran, what is open, and what is next. Then run `CronList`: unless Step 10 is recorded or a job for
+> tomorrow's 05:02 already exists, create ONE one-shot job for 05:02 tomorrow with this same prompt, word for word, and log its ID in the
+> progress file.
 
-**Seven mornings from 2026-11-29 may not be enough** now that the pick research is inside the run: at each morning's close run `CronList`,
-and if fewer than three jobs remain while the run is still going, ask the developer before adding more.
+**One job at a time, chained (developer, 2026-11-29 ~13:15; replaces the startup file's §7 and the earlier "seven mornings" rule).** There
+is only ever **one** morning job: a one-shot job at **05:02 the next morning**, whatever date that is. Each morning's session creates the
+next morning's job at its close (the last sentence of the prompt above), so the run picks up each day wherever the previous day left off,
+for as many mornings as it takes, without a stack of pre-made jobs. **Rules:** run `CronList` before creating one, and never create a
+second; the job is `recurring: false`, cron `2 5 <tomorrow's day> <tomorrow's month> *`; log its ID and date in the progress file. **A
+session that hands off to a fresh session deletes its job first** (session-only jobs fire only in the session that made them, so two open
+sessions with jobs would both start the run); **the session that stays open overnight is the one that holds the job.** When Step 10 is
+recorded, delete the job and create no other.
 
 ## 3 · Method lessons from the Ariun Nuur run (procedure only, no content)
 

@@ -1,0 +1,39 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8289   chars: 161,913,966
+files audited: 00_Frame.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 23
+NOT FOUND in corpus: 13
+  of those, in TABLE CELLS : 11
+  of those, in PROSE       : 2
+
+  [00_Frame.md:273]  [CELL]  (physiology l379): the altitude and cold together would kill a human, and robots are unaffected by that combination
+  [00_Frame.md:318]  [CELL]  ds l26 partly addressed, unverified. the datasheet carries a five-group set dated 2026-11-03, built from two research-log files no
+  [00_Frame.md:357]  [CELL]  kunlun's own ulm pass has not started; no step 0 declaration exists
+  [00_Frame.md:357]  [CELL]  exists until kunlun's own step 0 actually runs
+  [00_Frame.md:567]  [CELL]  148,497 10,000 13.5 km² ; 148,497 7,000 19.3 km²
+  [00_Frame.md:572]  [CELL]  physiology l379 (robots are unaffected by the combination that would kill a human) and l9 (no respiration), but also l11-16, l489-
+  [00_Frame.md:648]           census i and the orbital relay. census l17 labels census i
+  [00_Frame.md:658]           (spec l91 via the contract; physiology l379) as
+  [00_Frame.md:735]  [CELL]  the parent's tower-regulated grid and the orbital tier
+  [00_Frame.md:754]  [CELL]  with restricted proposed, not adopted (q-1) the contract still says
+  [00_Frame.md:757]  [CELL]  a provisional assumption is provisional by definition
+  [00_Frame.md:758]  [CELL]  a match or a difference listed ds l20 as matching a difference listed as matching a difference (dd-12) opened physiology l375-380 
+  [00_Frame.md:762]  [CELL]  label contract l291 census l17 census l17 census l17 opened census l14-23: l17 reads
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

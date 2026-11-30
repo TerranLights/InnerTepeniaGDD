@@ -1,0 +1,15 @@
+NOWHERE      | B #26 STRENGTH
+NOWHERE      | spine REQ-n
+NOWHERE      | frame Q-n
+NOWHERE      | Step 1 REQ-n
+READERS      | (inference)
+READERS      | the keeping is unconditional at this site
+READERS      | the resource is not used up by use
+NOWHERE      | From a (c)
+NOWHERE      | altitude and cold together (spec L91)
+READERS      | mainly the unadapted newcomer
+READERS      | non-kin watching
+READERS      | mainly the unadapted newcomer
+READERS      | a depressed city later
+READERS      | about 50,000 at La Rinconada
+READERS      | about 130 years later

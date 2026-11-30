@@ -1,0 +1,23 @@
+L16: CONNECTIVE (between quotes)
+L69: CONNECTIVE (between quotes)
+L72: CONNECTIVE (between quotes)
+L102: CONNECTIVE (between quotes)
+L103: QUOTED STRING
+L114: CONNECTIVE (between quotes)
+L114: CONNECTIVE (between quotes)
+L116: CONNECTIVE (between quotes)
+L123: CONNECTIVE (between quotes)
+L131: CONNECTIVE (between quotes)
+L133: CONNECTIVE (between quotes)
+L166: CONNECTIVE (between quotes)
+L171: CONNECTIVE (between quotes)
+L199: CONNECTIVE (between quotes)
+L211: CONNECTIVE (between quotes)
+L211: CONNECTIVE (between quotes)
+L227: QUOTED STRING
+L229: QUOTED STRING
+L371: CONNECTIVE (between quotes)
+L377: QUOTED STRING
+L441: CONNECTIVE (between quotes)
+L466: QUOTED STRING
+L468: QUOTED STRING

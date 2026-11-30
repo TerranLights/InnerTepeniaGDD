@@ -1,0 +1,47 @@
+quoted strings checked: 135 not found: 43
+  MISS: applies to subagents too
+  MISS: PRODUCED · Proposed
+  MISS: matter comes in; signal and records go out
+  MISS: a population assembled by attraction is a population that has already demonstrated willingness to move
+  MISS: cannot keep itself
+  MISS: the city mandates itself
+  MISS: This location reads net-negative on G2 and G4 with G5's attribute lines, its known institutions withheld.
+  MISS: This location reads cost-dominant on G2, G3 and G4, with G5 and G8 in support, its known institutions, the industry row [DoI derivation] and, separately, the of
+  MISS: removal
+  MISS: what lies still
+  MISS: ; twenty-one years fits 2005–2025, not 1991–2025. Spec L145 (admitted) and DS L27–28 repeat 
+  MISS: demand peaks when ambient light is absent
+  MISS: no order from above
+  MISS: no order at all
+  MISS: MANDATORY … applies to subagents too
+  MISS: removal
+  MISS: nowhere at all, earned
+  MISS: The cold keeps the record for nothing and charges the keeper
+  MISS: A keeper that cannot keep itself
+  MISS: Still things keep; running things cost
+  MISS: the keepers pay for everything that must keep running
+  MISS: begun already connected
+  MISS: covers the widest set of findings
+  MISS: Unresolved: none
+  MISS: recoverable?
+  MISS: imposed or chosen
+  MISS: under 2 cm a decade
+  MISS: balanced, leaning cost
+  MISS: tied with deficit
+  MISS: The cold keeps the record for nothing and charges the keeper.
+  MISS: The cold keeps still things for nothing; the keepers pay for everything that must keep running.
+  MISS: A keeper that cannot keep itself.
+  MISS: The cold keeps whatever lies still for nothing; whatever must keep running, the keepers pay for.
+  MISS: Still things keep; running things cost.
+  MISS: The cold keeps what lies still for nothing; the keepers, and everything that must keep running, cost.
+  MISS: Removal
+  MISS: leaving, and arriving
+  MISS: one item, total
+  MISS: No sun, and those are the coldest days
+  MISS: The polar night covers the coldest stretch; only September, outside it, is colder than May
+  MISS: the ranking clause not used
+  MISS: the highest and coldest site on the continent
+  MISS: Unresolved: none
+02_Spine.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 3, 33, 34, 35, 36, 39, 43, 190, 621, 668, 674], 'Mirny': [33, 52, 228, 672]}
+tower-name count: 0

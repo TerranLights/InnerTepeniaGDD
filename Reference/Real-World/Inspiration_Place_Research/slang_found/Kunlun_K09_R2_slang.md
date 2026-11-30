@@ -1,0 +1,13 @@
+# Slang found · Kunlun_K09 · Round 2
+
+Incidental finds only (not hunted). Format per `README.md`. Not read by city passes or place research.
+
+| Place (pick) | Term or expression, in the source's own spelling and script | Language | Meaning and usage, as the source states it | Who uses it, where | Source (URL or citation) | Date of source | SOURCED / UNVERIFIED |
+|---|---|---|---|---|---|---|---|
+| Herstmonceux, Sussex (pick 48, RGO at Herstmonceux) | 'Zoo lions' and 'Zoo cubs' | English | Names of the Herstmonceux table-tennis teams in the Eastbourne league, "since the local pronunciation of Herstmonceux ended in 'zoo' not 'sew'" | Local table-tennis teams, Herstmonceux, 1950s | G. A. Wilkins, *A Personal History of the RGO at Herstmonceux Castle 1948-1990*, appendix D.1.2, https://www.ing.iac.es/PR/tour/rgo_gaw.pdf | 2009 | SOURCED |
+| Greenwich Observatory (pick 48) | "brown envelope" | English | An envelope containing an offer of "voluntary premature retirement" in the early-1980s RGO redundancy exercise | RGO staff and management, Herstmonceux, 1981 onward | Wilkins, appendix A.3.3, same PDF | 2009 | SOURCED |
+| Greenwich Hospital (pick 48 setting) | 'canary' | English | Yellow coat that pensioners who broke the rules were made to wear | Greenwich Hospital, 18th-19th century | Search summary citing Wikipedia "Greenwich pensioner" | n.d. | UNVERIFIED |
+| Greenwich Park (pick 48 setting) | "tumbling" | English | Visitors at Greenwich Fair charging down the park's steep slopes | Fairgoers, Greenwich Park, 1700s-1857 | The Royal Parks, "Charles Dickens: Greenwich Fair", https://www.royalparks.org.uk/read-watch-listen/charles-dickens-greenwich-fair | n.d. | SOURCED |
+| Arecibo Observatory (pick 75) | "Observatory Kids" | English | Term for people who grew up calling the observatory site home, children of staff | Staff children, Arecibo, Puerto Rico | Search summary of an Arecibo science-community page (arecibo.space.swri.edu, "New Beginnings at the End of the Observatory"; page refused connection) | n.d. | UNVERIFIED |
+| Pie Town, New Mexico (pick 76 setting) | "Stool Bus" | English | A septic truck painted like a school bus that hauls away community waste | Pie Town residents | New Mexico Magazine, "Pie Town, pie, dark skies", https://www.newmexicomagazine.org/blog/post/pie-town-pie-dark-skies/ | 2026-09-09 | SOURCED |
+| Pie Town, New Mexico (pick 76 setting) | trail angel (services) | English | Help offered to Continental Divide Trail hikers (as the article describes the café's role) | Pie Town residents and hikers | same article | 2026-09-09 | SOURCED |

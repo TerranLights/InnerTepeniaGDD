@@ -1,0 +1,42 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8367   chars: 166,056,918
+files audited: 02.1_G7_Unit_Kunlun_K13.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 17
+NOT FOUND in corpus: 16
+  of those, in TABLE CELLS : 10
+  of those, in PROSE       : 6
+
+  [02.1_G7_Unit_Kunlun_K13.md:14]           is the spine's 1.4 list of what a fuller g7 could move
+  [02.1_G7_Unit_Kunlun_K13.md:72]  [CELL]  married women did not attend the friday films
+  [02.1_G7_Unit_Kunlun_K13.md:72]  [CELL]  the library was for employees only, and a local girl reached its books through a friend whose father worked at the station, until 
+  [02.1_G7_Unit_Kunlun_K13.md:79]  [CELL]  on herds, a garden and a blacksmith, its route followed water, and a well was sunk for droughts. stated divergence: kunlun's site 
+  [02.1_G7_Unit_Kunlun_K13.md:88]  [CELL]  a gap in kunlun's record cannot be put down to the weather
+  [02.1_G7_Unit_Kunlun_K13.md:89]  [CELL]  in the first winter, and the walls were doubled with planks; inspectors supplied firewood
+  [02.1_G7_Unit_Kunlun_K13.md:98]  [CELL]  a duty controller watches the telescopes and remote stations (24-hour staffing unverified); the telescopes are
+  [02.1_G7_Unit_Kunlun_K13.md:149]  [CELL]  the usual thief of a relay's or an instrument's hours elsewhere is weather (convergence 33), which kunlun's stillness removes (ite
+  [02.1_G7_Unit_Kunlun_K13.md:228]           in dr-147 rested on (entry 7 l2099); what the city's own activity would emit near its instruments; whether its astronomy and its r
+  [02.1_G7_Unit_Kunlun_K13.md:240]           a place chosen for contact keeps acquiring contact functions
+  [02.1_G7_Unit_Kunlun_K13.md:242]           a gap in kunlun's record cannot be put down to the weather
+  [02.1_G7_Unit_Kunlun_K13.md:243]           the needed second function carries the first-ranked one
+  [02.1_G7_Unit_Kunlun_K13.md:247]           a shared arrangement re-confirmed on a schedule, its keepers named again
+  [02.1_G7_Unit_Kunlun_K13.md:322]  [CELL]  cannot find the passage (inference) removed; rewritten as
+  [02.1_G7_Unit_Kunlun_K13.md:323]  [CELL]  the relay is the function longest on the site
+  [02.1_G7_Unit_Kunlun_K13.md:331]  [CELL]  by shape does not apply a's meeting place written; c's
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

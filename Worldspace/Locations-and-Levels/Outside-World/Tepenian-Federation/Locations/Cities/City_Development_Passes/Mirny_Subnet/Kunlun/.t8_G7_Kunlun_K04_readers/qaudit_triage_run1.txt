@@ -1,0 +1,17 @@
+L17: CONNECTIVE (between quotes)
+L73: CONNECTIVE (between quotes)
+L97: CONNECTIVE (between quotes)
+L99: CONNECTIVE (between quotes)
+L108: CONNECTIVE (between quotes)
+L122: CONNECTIVE (between quotes)
+L139: CONNECTIVE (between quotes)
+L139: CONNECTIVE (between quotes)
+L141: CONNECTIVE (between quotes)
+L153: QUOTED STRING
+L233: CONNECTIVE (between quotes)
+L378: QUOTED STRING
+L380: CONNECTIVE (between quotes)
+L381: QUOTED STRING
+L385: CONNECTIVE (between quotes)
+L467: QUOTED STRING
+L472: CONNECTIVE (between quotes)

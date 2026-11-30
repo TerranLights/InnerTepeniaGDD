@@ -1,0 +1,19 @@
+quoted strings checked: 29 not found: 15
+  MISS: B #26 STRENGTH
+  MISS: spine REQ-n
+  MISS: frame Q-n
+  MISS: Step 1 REQ-n
+  MISS: (inference)
+  MISS: the keeping is unconditional at this site
+  MISS: the resource is not used up by use
+  MISS: From a (c)
+  MISS: altitude and cold together (spec L91)
+  MISS: mainly the unadapted newcomer
+  MISS: non-kin watching
+  MISS: mainly the unadapted newcomer
+  MISS: a depressed city later
+  MISS: about 50,000 at La Rinconada
+  MISS: about 130 years later
+02.1_G7_Unit_Kunlun_K02.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 32, 59, 65, 86, 87, 93, 95, 96, 98, 99, 100, 105, 107, 108, 110, 111, 112, 113, 117, 119, 120, 121, 122, 123, 124, 125, 130, 133, 134, 135, 136, 137, 141, 143, 144, 145, 146, 147, 150, 151, 155, 157, 158, 159, 176, 181, 186, 205, 209, 212, 220, 221, 242, 246, 253, 263, 267, 271, 273, 274, 318, 323, 328, 367]}
+tower-name count: 0

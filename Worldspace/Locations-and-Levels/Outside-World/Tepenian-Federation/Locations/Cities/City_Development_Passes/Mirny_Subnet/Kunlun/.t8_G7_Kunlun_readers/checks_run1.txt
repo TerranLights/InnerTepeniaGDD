@@ -1,0 +1,22 @@
+quoted strings checked: 103 not found: 18
+  MISS: [inference]
+  MISS: no intake
+  MISS: Anyone in the MIT community may propose an activity.
+  MISS: which work does the mandate cover?
+  MISS: no yearly intake
+  MISS: no yearly intake
+  MISS: The city's instruments stand on the early humans' burial ground.
+  MISS: which work does the mandate cover?
+  MISS: no yearly intake
+  MISS: instruments on the burial ground
+  MISS: no yearly intake
+  MISS: in the place itself
+  MISS: instruments on the burial ground
+  MISS: permitted but paid
+  MISS: Made independently by three governments
+  MISS: Silent on cold at every pick
+  MISS: Independent in operator and funding
+  MISS: in the place itself
+02.1_G7_Unit_Kunlun.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 5, 30, 31, 45, 48, 67, 73, 78, 82, 84, 85, 86, 87, 88, 89, 90, 91, 92, 101, 104, 105, 107, 108, 109, 111, 112, 116, 118, 119, 120, 121, 122, 124, 128, 130, 131, 132, 135, 136, 141, 145, 149, 166, 173, 174, 182, 193, 195, 196, 199, 201, 211, 212, 214, 216, 218, 220, 222, 262, 264, 295, 296, 301, 302, 330]}
+tower-name count: 0

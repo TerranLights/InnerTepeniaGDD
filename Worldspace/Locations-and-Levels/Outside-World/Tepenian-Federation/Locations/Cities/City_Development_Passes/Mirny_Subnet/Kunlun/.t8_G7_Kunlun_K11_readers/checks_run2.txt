@@ -1,0 +1,22 @@
+quoted strings checked: 137 not found: 18
+  MISS: spine RF-7
+  MISS: spine REQ-9
+  MISS: NARROWED, and corrected in part
+  MISS: CORRECTED in shape, CONFIRMED in gist
+  MISS: not used up by the work, but it can be worn down by other uses of the place
+  MISS: train a Co-op student at Alert every four months
+  MISS: Permafrost
+  MISS: a working place that forms nobody
+  MISS: going outside alone stays unforbidden, and so the cost stays private
+  MISS: work's calendar charges those on its ground
+  MISS:  (two objects), with the use-share / cost-share pattern beside it, or do this unit's booked forms run against 
+  MISS: yielding to the work, unenforced and framed as a privilege
+  MISS: elsewhere, with on-site handover
+  MISS: forms nobody
+  MISS: comparable only
+  MISS: ranked by rule
+  MISS: Permafrost
+  MISS: foundations that settle on permafrost
+02.1_G7_Unit_Kunlun_K11.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 30, 53, 54, 86, 87, 95, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 108, 109, 112, 117, 119, 120, 121, 123, 124, 125, 128, 133, 135, 136, 137, 138, 139, 141, 142, 150, 152, 153, 154, 155, 156, 161, 165, 167, 168, 169, 170, 171, 172, 173, 176, 181, 183, 185, 186, 187, 188, 233, 244, 246, 258, 261, 265, 280, 281, 283, 284, 289, 291, 306, 308, 323, 331, 333, 341, 344, 353, 365, 368, 387, 388, 392, 395, 406, 409, 410, 421, 436, 464, 510]}
+tower-name count: 0

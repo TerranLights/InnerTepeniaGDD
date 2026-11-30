@@ -1,0 +1,24 @@
+quoted strings checked: 79 not found: 20
+  MISS: spine RF-13
+  MISS: spine REQ-5
+  MISS: (inference)
+  MISS: while the cold holds
+  MISS: in its own present
+  MISS: caution 53
+  MISS: Round 3 (c)
+  MISS: the high-altitude biology institute, La Paz
+  MISS: rest below the work
+  MISS: near-silent, a result
+  MISS: no longer silent on this unit; candidates only
+  MISS: in its own present
+  MISS: partly restored
+  MISS: no split, no rotation
+  MISS: free while the cold holds
+  MISS: rest below the work
+  MISS: possible, not shown
+  MISS: a limit made public by rule
+  MISS: teaching follows the work
+  MISS: closed to a category for protection
+02.1_G7_Unit_Kunlun_K01.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 18, 30, 46, 48, 67, 71, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 85, 89, 91, 92, 93, 94, 95, 96, 97, 103, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 120, 122, 123, 124, 125, 126, 128, 132, 134, 135, 136, 137, 138, 140, 144, 146, 148, 149, 150, 151, 163, 165, 166, 169, 174, 177, 187, 189, 195, 198, 207, 208, 210, 235, 236, 240, 244, 254, 256, 258, 260, 262, 264, 265, 266, 268, 277, 288, 289, 291, 292, 294, 296, 297, 298, 299, 351, 355, 360, 362]}
+tower-name count: 0

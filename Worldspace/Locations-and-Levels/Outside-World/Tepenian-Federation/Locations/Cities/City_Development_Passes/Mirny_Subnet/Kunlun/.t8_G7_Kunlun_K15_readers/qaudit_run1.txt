@@ -1,0 +1,33 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8361   chars: 165,806,159
+files audited: 02.1_G7_Unit_Kunlun_K15.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 9
+NOT FOUND in corpus: 7
+  of those, in TABLE CELLS : 5
+  of those, in PROSE       : 2
+
+  [02.1_G7_Unit_Kunlun_K15.md:151]  [CELL]  r1 l414 says the helicopter is requested (round 3, c). r1 l393, l413, l414; r2 l349, l350 row 56: supports
+  [02.1_G7_Unit_Kunlun_K15.md:167]  [CELL]  no kunlun line gives the city a holding valued and taken from outside
+  [02.1_G7_Unit_Kunlun_K15.md:180]           (13, 32) grudging tolerance 3 contributions (14, 26, 33), 1
+  [02.1_G7_Unit_Kunlun_K15.md:218]  [CELL]  and in chartreuse the closed house's purpose bounds its outward trade (the production cap, r1 l146). this narrows spine q-5's read
+  [02.1_G7_Unit_Kunlun_K15.md:220]  [CELL]  formation by practitioner, not primarily by school
+  [02.1_G7_Unit_Kunlun_K15.md:312]  [CELL]  the closure to humans costs nothing to enforce
+  [02.1_G7_Unit_Kunlun_K15.md:404]           the closure to humans costs kunlun nothing to enforce
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

@@ -1,0 +1,51 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8356   chars: 165,553,538
+files audited: 02.1_G7_Unit_Kunlun_K03.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 45
+NOT FOUND in corpus: 25
+  of those, in TABLE CELLS : 22
+  of those, in PROSE       : 3
+
+  [02.1_G7_Unit_Kunlun_K03.md:17]           are lines of the unit's two research rounds
+  [02.1_G7_Unit_Kunlun_K03.md:18]           are the spine's own items, never this file's
+  [02.1_G7_Unit_Kunlun_K03.md:81]  [CELL]  at first water, food and spare parts were trucked in; water still comes in
+  [02.1_G7_Unit_Kunlun_K03.md:82]  [CELL]  b, the lapse half of row 55 (b now accepts it does not fit
+  [02.1_G7_Unit_Kunlun_K03.md:105]  [CELL]  is corrected here to rows 28 and 32; row 29 concerns the subnet's coast.) la silla's site
+  [02.1_G7_Unit_Kunlun_K03.md:123]  [CELL]  in the first world war one meteorologist stayed alone at the summit for 14 months. at kunlun the sky record and
+  [02.1_G7_Unit_Kunlun_K03.md:123]  [CELL]  are continuities (row 17); the real case shows the continuity paid by a handful of named people. r1 l255, l275 rows 17 and 55 (
+  [02.1_G7_Unit_Kunlun_K03.md:138]  [CELL]  ); by 2013 observers often worked remotely and meals had ended; in 2013 the university planned to end funding (
+  [02.1_G7_Unit_Kunlun_K03.md:139]  [CELL]  (b) in 2007: 57 buildings, 93% built before 1960
+  [02.1_G7_Unit_Kunlun_K03.md:139]  [CELL]  (c) an instrument's upkeep on a cycle shorter than a rest: liquid air topped up
+  [02.1_G7_Unit_Kunlun_K03.md:139]  [CELL]  (d) the cost that outlasts the function: when the telescopes shut in march 2020, the observatory still committed to
+  [02.1_G7_Unit_Kunlun_K03.md:139]  [CELL]  for residents. (e) a distributed cost made a duty: support staff were
+  [02.1_G7_Unit_Kunlun_K03.md:140]  [CELL]  the business office raised dormitory costs, lodging is charged
+  [02.1_G7_Unit_Kunlun_K03.md:149]  [CELL]  sections for solar and night observers, with a dining room and a combined library and living area where they meet; its keepers too
+  [02.1_G7_Unit_Kunlun_K03.md:149]  [CELL]  steady air above the inversion layer counts once with g2 and g3 (row 2). taken: a building that separates two rhythms and shares o
+  [02.1_G7_Unit_Kunlun_K03.md:153]  [CELL]  after the parent closed the 100-inch, the institute ran on three paid employees and volunteers for
+  [02.1_G7_Unit_Kunlun_K03.md:154]  [CELL]  but the staff astronomers who planned the observing schedule
+  [02.1_G7_Unit_Kunlun_K03.md:154]  [CELL]  around 1966 a woman astronomer ate in the monastery but
+  [02.1_G7_Unit_Kunlun_K03.md:166]  [CELL]  fuel and electricity alone were expected to cost 60-80 million rubles against a budget of about 40 million (quoted figures, 1.5 to
+  [02.1_G7_Unit_Kunlun_K03.md:169]  [CELL]  in 2012 a researcher named the lack: no pharmacy now, the stations far, few jobs (the source's words, in translation), and the har
+  [02.1_G7_Unit_Kunlun_K03.md:220]  [CELL]  for the handed-down form stands (the founding seam, dr-25 ); its capacity half is supported for step 3.6: after the founding gener
+  [02.1_G7_Unit_Kunlun_K03.md:250]  [CELL]  no outside party stands near enough to light its sky
+  [02.1_G7_Unit_Kunlun_K03.md:324]  [CELL]  a formation exists at the instrument, not a school
+  [02.1_G7_Unit_Kunlun_K03.md:334]           names a reader who found the passage at its source in round 3, or who accepted the find as (a)
+  [02.1_G7_Unit_Kunlun_K03.md:408]  [CELL]  ) and gt written once as a candidate, placement open (item 27; q-7)
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

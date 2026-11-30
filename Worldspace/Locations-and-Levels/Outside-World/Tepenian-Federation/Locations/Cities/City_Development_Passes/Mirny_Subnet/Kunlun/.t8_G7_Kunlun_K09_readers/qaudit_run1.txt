@@ -1,0 +1,31 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8358   chars: 165,677,468
+files audited: 02.1_G7_Unit_Kunlun_K09.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 22
+NOT FOUND in corpus: 5
+  of those, in TABLE CELLS : 4
+  of those, in PROSE       : 1
+
+  [02.1_G7_Unit_Kunlun_K09.md:77]           cite the rounds (r1 entry 5, r2 entry 6)
+  [02.1_G7_Unit_Kunlun_K09.md:88]  [CELL]  adjusted: checking is a separate object from keeping, and it regenerates with every entry of kunlun's catalog and sky record (row 
+  [02.1_G7_Unit_Kunlun_K09.md:130]  [CELL]  ); one cycle used 756 reviewers; distributed review makes every proposing team review others; reviewers are bound to silence about
+  [02.1_G7_Unit_Kunlun_K09.md:139]  [CELL]  about 3 pb going back to the 1960s were moved to a computing center
+  [02.1_G7_Unit_Kunlun_K09.md:139]  [CELL]  (a permanent home after 2021 not found); a data manager
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

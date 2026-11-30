@@ -1,0 +1,11 @@
+READERS      | KUN row 12
+READERS      | spine row N
+NOWHERE      | spine Q-N
+NOWHERE      | spine RF-N
+LISTED-FILE  | spine REQ-N
+READERS      | the keeping is unconditional here
+READERS      | the observatory answers to the nation
+READERS      | practice formed at the working station
+READERS      | the seam happens once
+READERS      | the keeping is unconditional here
+READERS      | lie in one highland region

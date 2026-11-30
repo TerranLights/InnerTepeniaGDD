@@ -1,0 +1,23 @@
+quoted strings checked: 40 not found: 19
+  MISS: follow the clock
+  MISS: in the parent, with a reserve held in the city
+  MISS: in the parent, with a reserve held in the city
+  MISS: notice and negotiation, not a ban
+  MISS: 13 listed annual events
+  MISS: the relay's need is set outside the city
+  MISS: in the parent, with a reserve held in the city
+  MISS: B claims less
+  MISS: permitted but made expensive
+  MISS: Kunlun is the resident case these sites are not
+  MISS: my inference, not the research's
+  MISS: ruled out only replacement by cable
+  MISS: the need is set outside the city
+  MISS: partly the same reason
+  MISS: not a lack
+  MISS: the remedy lives in the trade, except for the founding generation
+  MISS: Season not admitted
+  MISS: The relay's need is set outside the city
+  MISS: practitioners are formed on the job by sign-off; the founding generation had no one to sign them off
+02.1_G7_Unit_Kunlun_K12.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 16, 26, 57, 63, 65, 66, 67, 68, 69, 70, 71, 75, 77, 78, 80, 81, 82, 86, 88, 89, 90, 91, 97, 99, 100, 101, 102, 103, 104, 105, 106, 110, 112, 113, 114, 115, 116, 117, 121, 123, 124, 125, 126, 130, 132, 133, 134, 135, 142, 159, 161, 165, 172, 175, 186, 192, 193, 194, 195, 206, 207, 211, 224, 225, 230, 242, 243, 244, 245, 249, 254, 258, 259, 260, 263, 292, 336, 344, 348, 354, 367, 368, 370, 374, 375, 377, 378, 379]}
+tower-name count: 0

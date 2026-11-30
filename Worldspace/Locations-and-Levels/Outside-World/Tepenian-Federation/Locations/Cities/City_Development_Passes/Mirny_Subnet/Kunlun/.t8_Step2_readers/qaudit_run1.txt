@@ -1,0 +1,44 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8294   chars: 162,156,254
+files audited: 02_Spine.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 28
+NOT FOUND in corpus: 18
+  of those, in TABLE CELLS : 12
+  of those, in PROSE       : 6
+
+  [02_Spine.md:13]           and are used only as the step -1 contract's 5 disposes them
+  [02_Spine.md:190]           (l100); pick 4, mit secondary , though kunlun is not a
+  [02_Spine.md:200]  [CELL]  names an operating burden, in kind with row 9 (c). picks 1 and 3 carry the same note
+  [02_Spine.md:268]  [CELL]  (l201), and the work makes nothing the city runs on; g5: one road, no road to its own coast, inflow unwritten. three independent r
+  [02_Spine.md:357]  [CELL]  this location reads net-negative on g2 and g4 with g5's attribute lines, its known institutions withheld
+  [02_Spine.md:358]  [CELL]  this location reads cost-dominant on g2, g3 and g4, with g5 and g8 in support, its known institutions, the industry row doi deriva
+  [02_Spine.md:425]           addresses is a count to distrust ( 02 l515
+  [02_Spine.md:516]           twenty-one years fits 2005-2025, not 1991-2025. spec l145 (admitted) and ds l27-28 repeat
+  [02_Spine.md:643]           the cold keeps the record for nothing and charges the keeper
+  [02_Spine.md:647]           the keepers pay for everything that must keep running
+  [02_Spine.md:665]  [CELL]  live half b for the national mandate; not a contradiction of figures but two meanings of
+  [02_Spine.md:741]  [CELL]  ( withdrawn in round 3 : it misapplied 02 's
+  [02_Spine.md:742]  [CELL]  the cold keeps the record for nothing and charges the keeper
+  [02_Spine.md:742]  [CELL]  the cold keeps still things for nothing; the keepers pay for everything that must keep running
+  [02_Spine.md:742]  [CELL]  the cold keeps whatever lies still for nothing; whatever must keep running, the keepers pay for
+  [02_Spine.md:742]  [CELL]  the cold keeps what lies still for nothing; the keepers, and everything that must keep running, cost
+  [02_Spine.md:754]  [CELL]  round 3: september (-62.9 c), outside the polar night, is colder than may (-62.4 c) as stated (r1)
+  [02_Spine.md:755]  [CELL]  sits inside the ranking clause, which the contract does not use only
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

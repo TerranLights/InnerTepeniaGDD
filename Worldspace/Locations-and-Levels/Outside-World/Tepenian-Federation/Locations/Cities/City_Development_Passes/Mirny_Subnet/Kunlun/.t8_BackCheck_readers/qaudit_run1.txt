@@ -1,0 +1,31 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8297   chars: 162,376,221
+files audited: 00.0c_Quick_Reference_Back_Check_2026-11-29.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 17
+NOT FOUND in corpus: 5
+  of those, in TABLE CELLS : 5
+  of those, in PROSE       : 0
+
+  [00.0c_Quick_Reference_Back_Check_2026-11-29.md:129]  [CELL]  the polar night ends about august 26, so august 27-31 lie outside it. the -63.4 c is right as the plain mean of the four months. s
+  [00.0c_Quick_Reference_Back_Check_2026-11-29.md:129]  [CELL]  ) contradicts (wording) carry to phase 2 (wording
+  [00.0c_Quick_Reference_Back_Check_2026-11-29.md:138]  [CELL]  about 2 of 20 mm a year (a tenth) is lost, which ds1 l23 attributes to sublimation and wind transport; the sheet says such loss is
+  [00.0c_Quick_Reference_Back_Check_2026-11-29.md:138]  [CELL]  ) contradicts (wording). split: c (bc 211) first read consistent and revised to contradicts in round 3. the named axis (
+  [00.0c_Quick_Reference_Back_Check_2026-11-29.md:195]  [CELL]  claim are not step 1 row 56 (l134); spine rows 13, 16, 19 (all tagged doi derivation ), l151, l154, l487; no export or
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

@@ -1,0 +1,40 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8380   chars: 166,342,984
+files audited: 02.1_G7_Unit_Kunlun_K11.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 45
+NOT FOUND in corpus: 14
+  of those, in TABLE CELLS : 11
+  of those, in PROSE       : 3
+
+  [02.1_G7_Unit_Kunlun_K11.md:97]  [CELL]  below research by written rule, protects its instruments with a legal radio quiet zone, restricted instrument areas, closed winter
+  [02.1_G7_Unit_Kunlun_K11.md:97]  [CELL]  the quiet is then degraded by visitors and by the 5g the residents use, until the site's mapping authority asks whether ny-ålesund
+  [02.1_G7_Unit_Kunlun_K11.md:97]  [CELL]  not used up by the work, but it can be worn down by other uses of the place
+  [02.1_G7_Unit_Kunlun_K11.md:120]  [CELL]  train a co-op student at alert every four months
+  [02.1_G7_Unit_Kunlun_K11.md:125]  [CELL]  morale is treated as a supply like water and fuel; the place's own saying is
+  [02.1_G7_Unit_Kunlun_K11.md:184]  [CELL]  the defense department has no power to remove trespassers without a permit; other users already alert the defense department to an
+  [02.1_G7_Unit_Kunlun_K11.md:186]  [CELL]  pastoral income turns on timing; traditional owners conduct cultural business over set periods; testing is
+  [02.1_G7_Unit_Kunlun_K11.md:187]  [CELL]  policy requires debris to be destroyed or removed; where that was not done, debris stayed for decades (a rocket found 20-30 feet d
+  [02.1_G7_Unit_Kunlun_K11.md:228]  [CELL]  (r3 l227); 58 disputes go to the next meeting (r2 l65), the acting station leader has no authority over others (r3 l80)
+  [02.1_G7_Unit_Kunlun_K11.md:228]  [CELL]  (r3 l72); 97 zero infringements in eight years
+  [02.1_G7_Unit_Kunlun_K11.md:291]  [CELL]  (the claim for 67) is in no round's line (rf-2)
+  [02.1_G7_Unit_Kunlun_K11.md:406]           going outside alone stays unforbidden, and so the cost stays private
+  [02.1_G7_Unit_Kunlun_K11.md:418]           (two objects), with the use-share / cost-share pattern beside it, or do this unit's booked forms run against
+  [02.1_G7_Unit_Kunlun_K11.md:421]           yielding to the work, unenforced and framed as a privilege
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

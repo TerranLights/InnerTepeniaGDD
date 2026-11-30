@@ -1,0 +1,8 @@
+L144: CONNECTIVE (between quotes)
+L159: CONNECTIVE (between quotes)
+L163: CONNECTIVE (between quotes)
+L173: CONNECTIVE (between quotes)
+L216: CONNECTIVE (between quotes)
+L376: QUOTED STRING
+L426: CONNECTIVE (between quotes)
+L483: CONNECTIVE (between quotes)

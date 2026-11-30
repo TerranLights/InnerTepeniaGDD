@@ -1,0 +1,24 @@
+quoted strings checked: 75 not found: 20
+  MISS: item N
+  MISS: item 24
+  MISS: conv. C-1
+  MISS: many stops
+  MISS: voluntarily
+  MISS: crews are brought by Coast Guard helicopter
+  MISS: no Kunlun line gives the city a holding valued and taken from outside
+  MISS: ordered from above
+  MISS: formation by practitioner, not primarily by school
+  MISS: a community keeps its own day
+  MISS: week treated as one day
+  MISS: return of the sun
+  MISS: about 113 guards
+  MISS: the closure to humans costs nothing to enforce
+  MISS: the closure to humans costs Kunlun nothing to enforce
+  MISS: the text is not the practice
+  MISS: ordered from above
+  MISS: brought by Coast Guard helicopter
+  MISS: the research carries all three
+  MISS: About 113 guards
+02.1_G7_Unit_Kunlun_K15.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 33, 87, 89, 90, 91, 92, 93, 94, 95, 104, 106, 107, 108, 109, 110, 111, 118, 120, 121, 123, 125, 132, 134, 135, 136, 137, 138, 139, 140, 148, 150, 151, 152, 153, 154, 157, 162, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 191, 194, 195, 197, 198, 201, 203, 217, 220, 221, 222, 225, 226, 228, 236, 241, 244, 246, 250, 252, 253, 254, 255, 292, 314, 315, 322, 329, 330, 333, 334, 341, 344, 348, 354, 360, 362, 383, 400, 402, 404, 406, 409, 410, 416, 420, 423, 431, 447, 452, 486, 502, 526, 529, 541, 550]}
+tower-name count: 0

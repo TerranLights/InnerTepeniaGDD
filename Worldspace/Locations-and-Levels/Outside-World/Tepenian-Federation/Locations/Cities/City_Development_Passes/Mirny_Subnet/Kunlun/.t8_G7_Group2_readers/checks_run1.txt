@@ -1,0 +1,4 @@
+quoted strings checked: 0 not found: 0
+02.2_G7_Group_2.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 21, 39, 40, 41, 42, 51, 58, 63, 72, 95, 102, 108, 113, 120, 135, 150, 162, 248, 253, 255, 256, 259, 276, 277, 280, 283, 294, 295, 297, 301, 303, 319, 329, 350, 352, 353, 365]}
+tower-name count: 0

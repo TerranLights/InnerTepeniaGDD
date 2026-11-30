@@ -1,0 +1,49 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8357   chars: 165,671,955
+files audited: 02.1_G7_Unit_Kunlun_K07.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 46
+NOT FOUND in corpus: 23
+  of those, in TABLE CELLS : 18
+  of those, in PROSE       : 5
+
+  [02.1_G7_Unit_Kunlun_K07.md:16]           are the spine's own ( 02 spine.md ); the spine's own reserved findings, requests and questions are always written
+  [02.1_G7_Unit_Kunlun_K07.md:69]  [CELL]  film in a closed coal mine: confirmed. corrected: not one operator (a private company, and from 2025 a self-owning foundation); pa
+  [02.1_G7_Unit_Kunlun_K07.md:72]  [CELL]  not settled). it is the national system's backup, but not only cryogenic: conventional vaults at -18 c plus liquid nitrogen at -19
+  [02.1_G7_Unit_Kunlun_K07.md:102]  [CELL]  their preservation is partly funded by a fund
+  [02.1_G7_Unit_Kunlun_K07.md:103]  [CELL]  a correction is a new deposit beside the old one
+  [02.1_G7_Unit_Kunlun_K07.md:114]  [CELL]  the tuber basement was kept above freezing (its temperature
+  [02.1_G7_Unit_Kunlun_K07.md:114]  [CELL]  ): narrows : an inherited living collection may arrive with losses already in it. row 1, cf-1 and the named axis (row 64): narrows
+  [02.1_G7_Unit_Kunlun_K07.md:116]  [CELL]  ), and nobody would have asked them to; the institute's own framing calls it a choice: staff
+  [02.1_G7_Unit_Kunlun_K07.md:123]  [CELL]  (spine l151) holds a share or a duplicate. what does not carry: the pick's cross-border limits (bilateral agreements that
+  [02.1_G7_Unit_Kunlun_K07.md:131]  [CELL]  for the laboratory's site: average relative humidity about 30%, so seed drying takes little effort. it holds other genebanks' dupl
+  [02.1_G7_Unit_Kunlun_K07.md:133]  [CELL]  adjusted: kunlun's lines write the archive from the deposit side only (row 40; step 1 row 75). the cold gives kunlun
+  [02.1_G7_Unit_Kunlun_K07.md:166]  [CELL]  layer, a client's practice, not the archive's (split; see splits settled) three supports reading the spine's
+  [02.1_G7_Unit_Kunlun_K07.md:171]  [CELL]  r2 l161); 36 (collections handed on without specialists
+  [02.1_G7_Unit_Kunlun_K07.md:199]  [CELL]  ) narrows: testing and renewal cost too, and testing costs warmth (item 22); inspection of a passive store (item 14), daily custod
+  [02.1_G7_Unit_Kunlun_K07.md:211]  [CELL]  critique (r1 l505): not used. the laboratory's
+  [02.1_G7_Unit_Kunlun_K07.md:211]  [CELL]  founding purpose (r1 l413; r2 l447): not used. the host town's burial rule: unverified in r1 l71, partly sourced in r2 l88; a poin
+  [02.1_G7_Unit_Kunlun_K07.md:227]  [CELL]  slows, does not stop; not cryogenic holdings; knowing the state costs warmth
+  [02.1_G7_Unit_Kunlun_K07.md:229]  [CELL]  the archive cannot renew its living holdings on its own site
+  [02.1_G7_Unit_Kunlun_K07.md:371]           a counted convergence inside this unit (round 3 (c), b
+  [02.1_G7_Unit_Kunlun_K07.md:377]           the archive cannot renew its living holdings on its own site
+  [02.1_G7_Unit_Kunlun_K07.md:441]  [CELL]  with the correction stated; q-1 r1 l320 gives that label; b marked the difference (c)
+  [02.1_G7_Unit_Kunlun_K07.md:466]           a correction is a new deposit beside the old one
+  [02.1_G7_Unit_Kunlun_K07.md:468]           about 40 employees keep over a million samples
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

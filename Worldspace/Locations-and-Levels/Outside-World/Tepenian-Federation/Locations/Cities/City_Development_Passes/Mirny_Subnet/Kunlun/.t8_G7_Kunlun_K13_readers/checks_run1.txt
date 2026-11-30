@@ -1,0 +1,43 @@
+quoted strings checked: 95 not found: 39
+  MISS: silence n
+  MISS: spine REQ-n / RF-n / Q-n
+  MISS: frame Q-n
+  MISS: chosen for the thin, stable air.
+  MISS: a privileged outside group.
+  MISS: a kind of school for preparing young men for the telegraph positions abroad,
+  MISS: came from the network's needs.
+  MISS: partly due to its isolation from towns,
+  MISS: in the parent,
+  MISS: just a thing.
+  MISS: a privileged outside group,
+  MISS: very limited,
+  MISS: an annual cycle and a store,
+  MISS: a gap in Kunlun's record cannot be put down to the weather
+  MISS: à midi précis,
+  MISS: in the parent,
+  MISS: due to funding problems,
+  MISS: Sputnik rescued the project,
+  MISS: Use by day, rest at home
+  MISS: even if married to daughters of the valley,
+  MISS: in the parent,
+  MISS: they insisted on bringing England,
+  MISS: Use by day, rest at home
+  MISS: a place chosen for contact keeps acquiring contact functions,
+  MISS: NOT SETTLED.
+  MISS: a gap in Kunlun's record cannot be put down to the weather
+  MISS: The needed second function carries the first-ranked one
+  MISS: a shared arrangement re-confirmed on a schedule, its keepers named again,
+  MISS: in the parent,
+  MISS: runs inside,
+  MISS: hilltop.
+  MISS: experienced staff from its first decade
+  MISS: finished at a station already working
+  MISS: the relay is the function longest on the site
+  MISS: the dome grows nothing
+  MISS: the second function carries the first
+  MISS: 3–5 m/s, row 12
+  MISS: Use by day, rest at home,
+  MISS: two for the same reason
+02.1_G7_Unit_Kunlun_K13.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 24, 34, 35, 54, 58, 60, 61, 62, 63, 67, 69, 70, 71, 72, 76, 78, 79, 80, 81, 85, 87, 88, 89, 90, 94, 96, 97, 98, 99, 103, 105, 106, 107, 108, 122, 129, 143, 144, 149, 160, 161, 163, 168, 169, 177, 186, 205, 215, 216, 218, 226, 228, 239, 241, 242, 243, 245, 249, 300, 313, 317, 319, 338]}
+tower-name count: 0

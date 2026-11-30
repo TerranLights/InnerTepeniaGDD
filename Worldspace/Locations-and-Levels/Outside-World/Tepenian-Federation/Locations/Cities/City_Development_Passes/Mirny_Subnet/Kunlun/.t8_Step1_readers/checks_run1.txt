@@ -1,0 +1,17 @@
+quoted strings checked: 130 not found: 13
+  MISS: frame RF-11
+  MISS: Proposed (contract)
+  MISS: Proposed (frame)
+  MISS: Written?
+  MISS: not drawn
+  MISS:  is the developer's own term for the census selection rule (L1612) and stays. People are 
+  MISS: , and the word never describes residents or a continuity from the station. The spec's 
+  MISS: Only residents can make the journey
+  MISS: not inherited
+  MISS: hard-canon root, DEMOTED
+  MISS: a tier marker only
+  MISS: Only residents can make the journey
+  MISS: Not run here
+01_Inherited.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 3, 28, 29, 30, 33, 65, 79, 110, 207, 211, 225, 251, 482, 483, 484, 487], 'Mirny': [28, 83, 179, 211, 294, 482]}
+tower-name count: 0

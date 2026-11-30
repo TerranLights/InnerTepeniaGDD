@@ -1,0 +1,72 @@
+ · 0 commits since 10-21 · UNCOMMITTED games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Development_Passes/Mirny_Subnet/Kunlun/09.5_Log.md
+ · 0 commits since 10-21 · UNCOMMITTED games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/Research_Logs/Kunlun_Research_Log.md
+2026-10-31 · 1 commits since 10-21 · Reference/DerivationMechanisms/Characters/Robot-specific/Robot_Universals
+2026-10-31 · 1 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/Division_of_Industry_Sweep_2026-08-31.md
+2026-11-01 · 1 commits since 10-21 · Reference/TepenianUniverseTimeline/Timeline Eras
+2026-11-01 · 1 commits since 10-21 · Reference/TepenianUniverseTimeline/Timeline Eras/2 The Second Interwar Period/Timeline.md
+2026-11-02 · 1 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/Division_of_Industry/README.md
+2026-11-02 · 11 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Development_Passes/Mirny_Subnet/Kunlun/Datasheets/Phase_2.md
+2026-11-02 · 2 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/National_Medical_and_Care_Institutes.md
+2026-11-02 · 2 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/Tools/quotation_audit.py
+2026-11-02 · 5 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Development_Passes/Mirny_Subnet/Kunlun/Datasheets/Phase_10.md
+2026-11-02 · 5 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Development_Passes/Mirny_Subnet/Kunlun/Datasheets/Phase_8.md
+2026-11-02 · 6 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Development_Passes/Mirny_Subnet/Kunlun/Datasheets/Phase_6.md
+2026-11-02 · 7 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Development_Passes/Mirny_Subnet/Kunlun/Datasheets/Phase_9.md
+2026-11-02 · 7 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/Specs/Mirny subnet/Kunlun.md
+2026-11-02 · 8 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Development_Passes/Mirny_Subnet/Kunlun/Datasheets/Phase_4.md
+2026-11-02 · 8 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Development_Passes/Mirny_Subnet/Kunlun/Datasheets/Step_-1.md
+2026-11-02 · 9 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Development_Passes/Mirny_Subnet/Kunlun/Datasheets/Phase_3.md
+2026-11-03 · 1 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/Division_of_Industry/08_Volume_Based_Requirement_Reference.md
+2026-11-03 · 1 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Infrastructure/Geothermal_Heating.md
+2026-11-03 · 10 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Development_Passes/Mirny_Subnet/Kunlun/Datasheets/Step_0.md
+2026-11-03 · 10 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/Founding_Register.md
+2026-11-03 · 13 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Development_Passes/Mirny_Subnet/Kunlun/Datasheets/Step_1_and_2.md
+2026-11-03 · 19 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Development_Passes/Mirny_Subnet/Kunlun/Datasheets
+2026-11-03 · 22 commits since 10-21 · UNCOMMITTED games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Development_Passes/Mirny_Subnet/Kunlun
+2026-11-03 · 3 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Vision_Notes
+2026-11-03 · 5 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Infrastructure/Airports.md
+2026-11-03 · 6 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/Extent_and_Density_Per_City.md
+2026-11-03 · 8 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Development_Passes/Mirny_Subnet/Kunlun/Datasheets/Phase_7.md
+2026-11-03 · 8 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/Division_of_Industry/09_Per_City_Baseline_Run.md
+2026-11-04 · 3 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/PRE-TRIP_INSPECTION_RECIPE_TRIAL.md
+2026-11-09 · 1 commits since 10-21 · Reference/TepenianUniverseTimeline/Reference/Falkland_Treaty
+2026-11-10 · 6 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Infrastructure/Ports.md
+2026-11-10 · 7 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Relationship_Database.md
+2026-11-15 · 1 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Robot_Biology_and_Culture/Robot_Physiology_and_Cultural_Practices.md
+2026-11-15 · 3 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Symbolic_Substrate/City_Symbol_Assignments.md
+2026-11-18 · 1 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/Corpus_Reference_Sheets/Zodiac_Signs_Quick_Reference.md
+2026-11-18 · 1 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/Stepwise_Execution/02_Gates
+2026-11-18 · 2 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/Stepwise_Execution/01_Spine
+2026-11-18 · 2 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/Stepwise_Execution/01_Spine/S08_Step_6_Differentiate.md
+2026-11-18 · 28 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/Official_Population_Census.md
+2026-11-18 · 3 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Cross_Subnet_Relationships.md
+2026-11-18 · 3 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_National_Connections.md
+2026-11-19 · 1 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/Disciplines/00b_General_Population_Discipline.md
+2026-11-20 · 1 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Reference/Real-World/Ice-Cold_Buddhism_Research/00_Extraction_Checklist.md
+2026-11-20 · 1 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Reference/Real-World/The_Meme_Machine_Extraction.md
+2026-11-20 · 1 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Factions
+2026-11-20 · 1 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Factions/Robot_Religions
+2026-11-20 · 1 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Factions/Robot_Religions/Polydimensional_Animism/README.md
+2026-11-20 · 1 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Concordia-City/Concordia_Altitude_and_Atmosphere.md
+2026-11-20 · 16 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/Division_of_Industry/16_Per_City_Three_Tier_Run.md
+2026-11-20 · 2 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Neo-Races-and-Cultures
+2026-11-20 · 2 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Reference/Real-World/Ice-Cold_Buddhism_Research
+2026-11-20 · 2 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Reference/Real-World/Ice-Cold_Buddhism_Research/08_Synthesis_Doctrine_Notes.md
+2026-11-20 · 2 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/Research_Logs/README.md
+2026-11-20 · 21 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/Division_of_Industry
+2026-11-20 · 4 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/Cross_City_Culture_Differentiation_Table.md
+2026-11-26 · 10 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/03_The_Phase_Spine.md
+2026-11-26 · 11 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/Test_Runs
+2026-11-26 · 11 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/Test_Runs/OBSERVATIONS_and_Methodology_Findings.md
+2026-11-26 · 13 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/00_RUNBOOK.md
+2026-11-26 · 2 commits since 10-21 · Reference/TepenianUniverseTimeline/Reference/Doll_Representation_Categories.md
+2026-11-26 · 2 commits since 10-21 · Reference/TepenianUniverseTimeline/Worldspace/Characters
+2026-11-26 · 2 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/05_The_Input_Contract.md
+2026-11-26 · 2 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/Extent_and_Area_APPROACH.md
+2026-11-26 · 2 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/PRE-TRIP_INSPECTION_RECIPE.md
+2026-11-26 · 3 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/02_Generators_Capability_and_Symbols.md
+2026-11-26 · 3 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/Run_Modes_Warm_and_Cold.md
+2026-11-26 · 4 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/01_Frame_Typology_and_Inheritance.md
+2026-11-26 · 4 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/06_Worked_Example_Provenance.md
+2026-11-26 · 5 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/04_QA_Gates_and_Differentiation.md
+2026-11-26 · 52 commits since 10-21 · games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/DEVELOPER_RULINGS_LOG.md

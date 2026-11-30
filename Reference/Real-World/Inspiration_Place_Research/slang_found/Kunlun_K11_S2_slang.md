@@ -1,0 +1,19 @@
+# Slang and colloquial names found incidentally: Kunlun_K11, round S2 (supplied document)
+
+Source for every row: Kings Bay AS / Forsvarsbygg, *Ny-Ålesund Forvaltningsplan fredete bygninger 2024, Del 5 katalog* (December 2024), pp. 1–220 only; supplied by the developer by hand, 2026-11-30. Not web research. Found while reading for the place research; not hunted.
+
+| Place (pick) | Term or expression, in the source's own spelling and script | Language | Meaning and usage, as the source states it | Who uses it, where | Source (URL or citation) | Date of source | SOURCED / UNVERIFIED |
+|---|---|---|---|---|---|---|---|
+| Ny-Ålesund (#58) | «Speilen» | Norwegian | Humorous name for the joinery workshop used as the mess of Roald Amundsen's party in 1925, after the dining hall of the Grand Hotel in Oslo | Amundsen's 1925 party | Forvaltningsplan 2024 Del 5, p. 22 (citing Amundsen 1925); also listed as alternate name p. 19 | Dec 2024 | SOURCED |
+| Ny-Ålesund (#58) | «Trollkjerringkåken» | Norwegian | Name the Green Harbour house (no. 3) was called after its postwar modernization as paint store and dwelling | Not stated | Forvaltningsplan 2024 Del 5, pp. 19, 23 | Dec 2024 | SOURCED |
+| Ny-Ålesund (#58) | hyttebyen | Norwegian | The collection of protected small huts (former crew barracks) treated as one cultural environment | The plan's own term; also on a 1938 photo caption | Forvaltningsplan 2024 Del 5, pp. 41, 42, 59, 75, 89 | Dec 2024 | SOURCED |
+| Ny-Ålesund (#58) | småkåkbyen | Norwegian | Another name for the same hut group ("som også ble kalt småkåkbyen") | Not stated | Forvaltningsplan 2024 Del 5, pp. 76, 90 | Dec 2024 | SOURCED |
+| Ny-Ålesund (#58) | «Baren» | Norwegian | Popular name ("på folkemunne") for the ground-floor bar in the villa (no. 14) after the war, 1945–46 on | Residents (popular usage) | Forvaltningsplan 2024 Del 5, p. 108 | Dec 2024 | SOURCED |
+| Ny-Ålesund (#58) | «Isbjørnkyss» | Norwegian | A drink that was "an attraction" in the Nordpol bar in 1938 | Nordpol bar, 1938 | Forvaltningsplan 2024 Del 5, p. 107 (citing Nationen 06.09.1938) | Dec 2024 | SOURCED |
+| Ny-Ålesund (#58) | «Trønderbrakka» | Norwegian | Nickname of barrack no. 18 (Trønderheimen); comes from the office chief, who pointed out that many people from Trøndelag lived there in 1946 | Office chief, 1946 | Forvaltningsplan 2024 Del 5, pp. 151, 152 | Dec 2024 | SOURCED |
+| Ny-Ålesund (#58) | svenskebrakkene (sing. svenskebrakke) | Norwegian | "The so-called Swedish barracks": prefabricated panel barracks delivered to Svalbard during the postwar rebuilding; five in Ny-Ålesund (1945) | Not stated | Forvaltningsplan 2024 Del 5, pp. 151, 152 | Dec 2024 | SOURCED |
+| Ny-Ålesund (#58) | «Engans hus» | Norwegian | Name of Gult hus (no. 20), from the office chief's family who lived on its ground floor 1954–65 | Not stated | Forvaltningsplan 2024 Del 5, pp. 181, 183, 184 | Dec 2024 | SOURCED |
+| Ny-Ålesund (#58) | «Hønsehuset» | Norwegian | One of the nicknames of Hvitt hus (no. 21) "as housing for Kings Bay's employees in recent times"; meaning not given | Kings Bay staff era (not further stated) | Forvaltningsplan 2024 Del 5, p. 195 | Dec 2024 | SOURCED |
+| Ny-Ålesund (#58) | Grimsmo | Norwegian | Listed among the alternate names of Hvitt hus (no. 21); meaning not given | Not stated | Forvaltningsplan 2024 Del 5, p. 195 | Dec 2024 | SOURCED |
+| Ny-Ålesund (#58) | «hvelvet» | Norwegian | The fireproof archive room in the Telegraph's public office, "also called" the vault | Not stated | Forvaltningsplan 2024 Del 5, pp. 142, 146 | Dec 2024 | SOURCED |
+| Ny-Ålesund (#58) | Radiohaugen (now Flaggstanghaugen) | Norwegian | "The so-called" Radio Hill by the shore where the 1918 radio station stood; now called Flagpole Hill | Not stated | Forvaltningsplan 2024 Del 5, p. 128 | Dec 2024 | SOURCED |

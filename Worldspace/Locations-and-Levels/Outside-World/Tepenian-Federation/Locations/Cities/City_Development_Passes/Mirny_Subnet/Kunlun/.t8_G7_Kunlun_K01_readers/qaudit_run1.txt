@@ -1,0 +1,33 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8352   chars: 165,461,436
+files audited: 02.1_G7_Unit_Kunlun_K01.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 15
+NOT FOUND in corpus: 7
+  of those, in TABLE CELLS : 4
+  of those, in PROSE       : 3
+
+  [02.1_G7_Unit_Kunlun_K01.md:17]           are lines of research rounds 1 and 2 (list entries 5 and 6)
+  [02.1_G7_Unit_Kunlun_K01.md:17]           are the spine's. spec lines (l25, l91, l173, l179, l201, l214) are cited as the spine carries them. a series from another file is 
+  [02.1_G7_Unit_Kunlun_K01.md:290]  [CELL]  or does it hold candidates carry them as candidates, not findings. row 27 reads
+  [02.1_G7_Unit_Kunlun_K01.md:305]           means another reader found the passage or agreed in round 3
+  [02.1_G7_Unit_Kunlun_K01.md:348]  [CELL]  is corrected by r1 l153 (they live in cities), and
+  [02.1_G7_Unit_Kunlun_K01.md:366]  [CELL]  3 ( 5, 6, 22 separate) 2 ( 5 and 6 once) (a) a is right 2 claims least; the drivers look separate, but the shared partner's role i
+  [02.1_G7_Unit_Kunlun_K01.md:367]  [CELL]  2 ( 5 and 6 once, plus 22) - 2 ( 5 and 6 separately; 22 a counter-case) 1 ; 22 a counter-case 22's limit is
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

@@ -1,0 +1,25 @@
+quoted strings checked: 146 not found: 21
+  MISS: Splits settled
+  MISS: B §7.4
+  MISS: the one neighbor on the highway
+  MISS: 101 (R)
+  MISS: 101 (D)
+  MISS: present by ruling
+  MISS: split:
+  MISS: established by 2564
+  MISS: by heritage
+  MISS: present by ruling
+  MISS: present by ruling
+  MISS: rule, blank
+  MISS: blank, rule, blank
+  MISS: blank, rule
+  MISS: rule, blank
+  MISS: L222, L224
+  MISS: superseded by L807
+  MISS: established by 2564
+  MISS: the one neighbor on the highway
+  MISS: any human population
+  MISS: Tier 0 complete
+00.1_Step_MINUS-1_Input_Contract.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 5, 18, 28, 31, 40, 43, 176, 178, 247, 255, 448, 487, 535, 555], 'Mirny': [18, 28, 46, 181, 248, 255]}
+tower-name count: 0

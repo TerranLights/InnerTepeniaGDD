@@ -1,0 +1,10 @@
+NOWHERE      | spine RF-n
+NOWHERE      | spine REQ-n
+NOWHERE      | spine Q-n
+READERS      | [inference]
+READERS      | named or distributed
+READERS      | approved work that is not budgeted must win its keep
+READERS      | a fair divergence
+NOWHERE      | Most of the 17,500 are occasional visitors
+READERS      | support descents
+READERS      | has not been difficult

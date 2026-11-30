@@ -1,0 +1,48 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8285   chars: 161,717,809
+files audited: 00.1_Step_MINUS-1_Input_Contract.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 27
+NOT FOUND in corpus: 22
+  of those, in TABLE CELLS : 12
+  of those, in PROSE       : 10
+
+  [00.1_Step_MINUS-1_Input_Contract.md:17]           column gives each item's source numbers in the readers' own ranges (a 1-100, b 101-200, c 201-300). where a reader numbered a tabl
+  [00.1_Step_MINUS-1_Input_Contract.md:18]           and puts the naming question to the developer (q-1). anywhere else, the text reads
+  [00.1_Step_MINUS-1_Input_Contract.md:164]           figure (l110-111) (rf-13), and the effective altitude
+  [00.1_Step_MINUS-1_Input_Contract.md:247]  [CELL]  is the robots' learned origin (register l64; rulings l780, l807; dr-11 ). basis: relation (launched from the one neighbor on the h
+  [00.1_Step_MINUS-1_Input_Contract.md:285]  [CELL]  (rankings; one-location law). not used: the closing
+  [00.1_Step_MINUS-1_Input_Contract.md:321]  [CELL]  human presence forbidden as a protective measure; 0 h / 148,497 r
+  [00.1_Step_MINUS-1_Input_Contract.md:329]  [CELL]  the comparison with other locations (another location: not used), and
+  [00.1_Step_MINUS-1_Input_Contract.md:339]  [CELL]  (a comparison). internal conflict: the line sits the city above the katabatic regime
+  [00.1_Step_MINUS-1_Input_Contract.md:348]  [CELL]  while august's mean is colder (-64.2 against -63.7); l136 says
+  [00.1_Step_MINUS-1_Input_Contract.md:381]  [CELL]  (q-7). its own note that other passages are
+  [00.1_Step_MINUS-1_Input_Contract.md:411]  [CELL]  conflict with the settled robot-only policy (l26, l91, l191); this is canon drift and a finding site (contract l360-362), and a re
+  [00.1_Step_MINUS-1_Input_Contract.md:463]  [CELL]  cites a character file not on the list; sits beside the city's
+  [00.1_Step_MINUS-1_Input_Contract.md:491]  [CELL]  cross-verified against official population census.md - exact match
+  [00.1_Step_MINUS-1_Input_Contract.md:506]           ), l179 (the founding community found the altitude the defining constraint), l187 (a human exile community, excluded) and l215 (sy
+  [00.1_Step_MINUS-1_Input_Contract.md:509]           found: l258 says the city's communications infrastructure can reach orbital structures, and that it is the only city that can. con
+  [00.1_Step_MINUS-1_Input_Contract.md:509]           as differentiation handed over; the one-location law moves the comparison to the terminal check. adopted in-run only as a flat cap
+  [00.1_Step_MINUS-1_Input_Contract.md:522]           then adds a parenthetical on persistent katabatic drainage. l103 (winds of 3-5 m/s, a wind minimum) supports
+  [00.1_Step_MINUS-1_Input_Contract.md:523]           while august's mean is colder (-64.2 against -63.7). l136 says
+  [00.1_Step_MINUS-1_Input_Contract.md:565]           (l118: from oct 17; the row shows 24 h). l132's
+  [00.1_Step_MINUS-1_Input_Contract.md:575]           the brief's term for a generator not opened at this step. the substance is the same either way: step 3, the whole list. readers: a
+  [00.1_Step_MINUS-1_Input_Contract.md:625]  [CELL]  in r3, c also said a and b cite l223 wrongly and that a's
+  [00.1_Step_MINUS-1_Input_Contract.md:626]  [CELL]  on the name r3: l807 keeps l780's name l807 drops l780's dependency clause but keeps its name; only the register settles the name 
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

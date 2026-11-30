@@ -1,0 +1,31 @@
+READERS      | Item N
+NOWHERE      | spine Q-N
+NOWHERE      | spine REQ-N
+NOWHERE      | spine RF-N
+READERS      | R1 L47
+NOWHERE      | B C-101
+NOWHERE      | C CV-203
+READERS      | the oldest documents are the most consulted
+READERS      | contraction by decision
+READERS      | narrowing
+READERS      | the parent pays about three-quarters
+READERS      | 1,200 years unbroken
+READERS      | no births on the mountain
+READERS      | the population came by training and service
+READERS      | contact at the boundary
+READERS      | passport
+READERS      | two orders of magnitude
+NOWHERE      | about 18 mm retained
+NOWHERE      | stock laid in against a season plus a few counted resupplies
+NOWHERE      | Round 3 (c)
+NOWHERE      | overload, met by narrowing to a token or by calling in outside keepers
+READERS      | the cost read as worth
+READERS      | two orders of magnitude
+READERS      | Same reason: fairness
+READERS      | keepers cost
+READERS      | by contrast
+READERS      | ADDS a real case
+READERS      | cut off entirely for days
+READERS      | three continents
+READERS      | 1,200 years unbroken
+READERS      | no births on the mountain

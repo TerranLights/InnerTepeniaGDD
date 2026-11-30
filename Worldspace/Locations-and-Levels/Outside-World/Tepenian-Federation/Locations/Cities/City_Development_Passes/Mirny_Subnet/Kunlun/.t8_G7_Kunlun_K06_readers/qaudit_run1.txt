@@ -1,0 +1,39 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8357   chars: 165,631,149
+files audited: 02.1_G7_Unit_Kunlun_K06.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 36
+NOT FOUND in corpus: 13
+  of those, in TABLE CELLS : 13
+  of those, in PROSE       : 0
+
+  [02.1_G7_Unit_Kunlun_K06.md:98]  [CELL]  under a stadium; a 2005 plan for a new building gave space to faculty and students
+  [02.1_G7_Unit_Kunlun_K06.md:111]  [CELL]  the overland traverse runs only in march and april, when it is cold enough for tractors on the ice and light enough to see; summer
+  [02.1_G7_Unit_Kunlun_K06.md:167]  [CELL]  the niche is rent-free under a contract with the mine's operator, and the project pays for each expansion
+  [02.1_G7_Unit_Kunlun_K06.md:195]  [CELL]  when a grave was reused; the round itself records it
+  [02.1_G7_Unit_Kunlun_K06.md:229]  [CELL]  (r1 l53); a post left vacant by a hiring freeze (r1 l290); record projects on
+  [02.1_G7_Unit_Kunlun_K06.md:405]  [CELL]  narrow the plain statement under the named axis (
+  [02.1_G7_Unit_Kunlun_K06.md:408]  [CELL]  the tender's own presence disturbs the instrument
+  [02.1_G7_Unit_Kunlun_K06.md:417]  [CELL]  the flagship continues and the records ranked below it lapse
+  [02.1_G7_Unit_Kunlun_K06.md:420]  [CELL]  the keeping lapses while the institution goes on
+  [02.1_G7_Unit_Kunlun_K06.md:480]  [CELL]  70-75 roughly 70 to 75 years r1 l21 gives
+  [02.1_G7_Unit_Kunlun_K06.md:481]  [CELL]  a claim whose evidence cannot be produced fails
+  [02.1_G7_Unit_Kunlun_K06.md:482]  [CELL]  about 60,000 to 71,000 r1 l53 gives about 62,000, 71,000 and 60,000; the
+  [02.1_G7_Unit_Kunlun_K06.md:484]  [CELL]  (item 25) stated, citing r2 l211 not in the cited lines - dropped r2 l192 says only
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

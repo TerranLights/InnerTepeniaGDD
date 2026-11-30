@@ -1,0 +1,6 @@
+READERS      | G3 #12
+READERS      | Once with G2/G3
+READERS      | A is right
+READERS      | A is right
+READERS      | G4 MV-14
+READERS      | G1 r81

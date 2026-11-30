@@ -1,0 +1,43 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8290   chars: 162,038,980
+files audited: 01_Inherited.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 26
+NOT FOUND in corpus: 17
+  of those, in TABLE CELLS : 13
+  of those, in PROSE       : 4
+
+  [01_Inherited.md:94]  [CELL]  undefined) register l64 hc the register's basis column
+  [01_Inherited.md:110]  [CELL]  are struck in that sense. the developer's own term
+  [01_Inherited.md:165]  [CELL]  (l42); nations without such credentials do not appear (l173
+  [01_Inherited.md:167]  [CELL]  yet six significant rows (l63-68) sit below 4.5%; the text does not say what keeps them in the middle tier. rulings l1612 puts the
+  [01_Inherited.md:207]  [CELL]  none of this exists until kunlun's own steps 1-2 actually run
+  [01_Inherited.md:212]  [CELL]  as the climate type contract l329: spec l99 flagged; only
+  [01_Inherited.md:220]  [CELL]  a third heading, a superlative, is not carried
+  [01_Inherited.md:222]  [CELL]  the free tier is 71.4% of distinctive because robots do not eat
+  [01_Inherited.md:226]  [CELL]  148,497 10,000 13.5 km²; 148,497 7,000 19.3 km²
+  [01_Inherited.md:227]  [CELL]  the real station's operator in 2009, citing spec
+  [01_Inherited.md:227]  [CELL]  spec l78 is blank; the operator appears at l20 and l89 (an offset of 11). spec l169 does not name the operator; it says
+  [01_Inherited.md:250]           belongs to rows, never to residents. found: row 32. dr-28 d8 strikes
+  [01_Inherited.md:359]           (rf-2) (b's q-105, c's q-205.) recommended answer (provisional): yes
+  [01_Inherited.md:360]           is the developer's own term for the census selection rule (l1612) and stays. people are
+  [01_Inherited.md:361]           and the word never describes residents or a continuity from the station. the spec's
+  [01_Inherited.md:457]  [CELL]  used as a tier (row 50) not one of the four tiers tiered
+  [01_Inherited.md:457]  [CELL]  the text is hc; the finding is reserved hc as text; the finding reserved
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

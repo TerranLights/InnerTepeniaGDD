@@ -1,0 +1,14 @@
+quoted strings checked: 79 not found: 10
+  MISS: spine RF-n
+  MISS: spine REQ-n
+  MISS: spine Q-n
+  MISS: [inference]
+  MISS: named or distributed
+  MISS: approved work that is not budgeted must win its keep
+  MISS: a fair divergence
+  MISS: Most of the 17,500 are occasional visitors
+  MISS: support descents
+  MISS: has not been difficult
+02.1_G7_Unit_Kunlun_K10.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 28, 43, 75, 83, 85, 86, 87, 88, 89, 90, 91, 93, 103, 105, 106, 107, 109, 110, 111, 120, 122, 123, 124, 125, 126, 127, 128, 129, 130, 133, 134, 139, 141, 142, 143, 144, 145, 146, 149, 156, 158, 159, 160, 161, 163, 165, 171, 173, 174, 175, 176, 177, 178, 179, 201, 203, 214, 219, 220, 222, 226, 242, 244, 246, 261, 262, 264, 265, 268, 280, 306, 307, 312, 314, 321, 325, 328, 361, 374, 381, 388, 417, 419, 494, 495]}
+tower-name count: 0

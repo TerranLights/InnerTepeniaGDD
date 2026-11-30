@@ -1,0 +1,10 @@
+quoted strings checked: 23 not found: 6
+  MISS: G3 #12
+  MISS: Once with G2/G3
+  MISS: A is right
+  MISS: A is right
+  MISS: G4 MV-14
+  MISS: G1 r81
+02.2_Step2_Amendment.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 5, 28, 29, 30, 31, 32, 33, 34, 35, 40, 63, 99, 108, 127, 136, 152, 160, 176, 240, 251, 292, 321, 345, 348, 351, 352, 353, 402, 407, 408, 439, 440, 442, 444, 447, 467, 468, 488, 497, 522, 565, 625], 'Mirny': [40]}
+tower-name count: 0

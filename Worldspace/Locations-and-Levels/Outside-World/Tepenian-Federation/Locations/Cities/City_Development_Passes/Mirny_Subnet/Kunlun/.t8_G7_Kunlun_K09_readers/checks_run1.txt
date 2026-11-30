@@ -1,0 +1,13 @@
+quoted strings checked: 59 not found: 9
+  MISS: spine RF-13
+  MISS: spine REQ-11
+  MISS: spine Q-9
+  MISS: real form of the city's clock
+  MISS: Kunlun is the summit and the town at once
+  MISS: the record outlives its making
+  MISS: sharper
+  MISS: about 8.9 m/s
+  MISS: The record outlives its making
+02.1_G7_Unit_Kunlun_K09.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 29, 48, 73, 79, 83, 85, 86, 87, 88, 89, 94, 97, 98, 99, 100, 107, 109, 110, 111, 112, 113, 114, 121, 123, 124, 125, 127, 129, 130, 131, 132, 133, 137, 139, 140, 141, 142, 143, 144, 145, 146, 147, 153, 155, 156, 157, 158, 159, 160, 174, 176, 177, 180, 184, 185, 187, 198, 199, 202, 209, 223, 225, 228, 249, 290, 308, 355, 357, 367, 368, 376, 382, 385, 437, 461, 463, 467]}
+tower-name count: 0

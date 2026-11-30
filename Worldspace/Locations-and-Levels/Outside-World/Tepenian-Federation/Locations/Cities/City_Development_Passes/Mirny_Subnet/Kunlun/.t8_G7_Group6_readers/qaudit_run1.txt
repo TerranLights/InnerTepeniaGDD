@@ -1,0 +1,28 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8365   chars: 165,997,545
+files audited: 02.2_G7_Group_6.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 2
+NOT FOUND in corpus: 2
+  of those, in TABLE CELLS : 2
+  of those, in PROSE       : 0
+
+  [02.2_G7_Group_6.md:194]  [CELL]  for the handed-down form stands; its capacity half is fed for step 3.6 (rows 13, 19). row 61 stays diffuse and provisional
+  [02.2_G7_Group_6.md:262]  [CELL]  k16 q-8 (with k15 row 63) keep it diffuse and provisional
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

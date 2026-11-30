@@ -1,0 +1,29 @@
+quoted strings checked: 124 not found: 25
+  MISS: spine Q-9
+  MISS: spine REQ-7
+  MISS: (inference)
+  MISS: Recoverable? no
+  MISS: not by the city's own means; in part only through an independent record of the same sky
+  MISS: an important part
+  MISS: absent on Kunlun's lines
+  MISS: who is told: nobody
+  MISS: who is told: nobody
+  MISS: Recoverable? no
+  MISS: not by the city's own means; in part only through an independent record of the same sky
+  MISS: who is told: nobody
+  MISS: nobody, unless the city keeps two records
+  MISS: Recoverable? no
+  MISS: outliving the founders
+  MISS: the same keepers across the whole record
+  MISS: unaddressed
+  MISS: the astronomer then leading the bureau's new method
+  MISS: still transcribing
+  MISS: about fifteen years
+  MISS: Recoverable? no
+  MISS: the maker drops out of the record
+  MISS: accuracy
+  MISS: preventing falsification
+  MISS: a record cannot check itself
+02.1_G7_Unit_Kunlun_K08.md British-form hits: [(75, 'Catalogue')]
+other-location name scan (names: line numbers): {'Kunlun': [1, 22, 32, 56, 64, 85, 93, 95, 96, 97, 98, 99, 101, 103, 104, 108, 110, 111, 112, 113, 114, 115, 116, 120, 122, 123, 124, 125, 126, 127, 128, 129, 133, 135, 136, 137, 138, 139, 143, 145, 146, 147, 149, 150, 154, 156, 157, 159, 161, 162, 174, 175, 176, 190, 192, 198, 200, 213, 214, 216, 223, 224, 232, 233, 234, 235, 236, 239, 241, 256, 257, 258, 260, 261, 262, 266, 284, 300, 304, 326, 340, 344, 378, 396, 400, 423, 432, 457, 462, 468, 470, 486, 500, 504, 507, 511]}
+tower-name count: 0

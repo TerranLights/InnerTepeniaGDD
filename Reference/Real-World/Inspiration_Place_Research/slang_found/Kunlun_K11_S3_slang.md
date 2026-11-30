@@ -1,0 +1,12 @@
+# Slang found: Kunlun_K11, supplied-documents round S3
+
+Found incidentally while reading Kings Bay AS / Forsvarsbygg, *Ny-Ålesund Forvaltningsplan fredete bygninger 2024, Del 5 katalog* (December 2024), pp. 1–4 and 221–452, supplied by the developer by hand on 2026-11-30. Not hunted for. Not written into the place research file.
+
+| Place (pick) | Term or expression, in the source's own spelling and script | Language | Meaning and usage, as the source states it | Who uses it, where | Source (URL or citation) | Date of source | SOURCED / UNVERIFIED |
+|---|---|---|---|---|---|---|---|
+| Ny-Ålesund (#58) | Cambridge | English (used in a Norwegian text) | A nickname (*kallenavnet*) given for a period to the barrack no. 22 Mexico, after it was leased from 1972 to researchers from Cambridge | Ny-Ålesund, for a period from 1972 | Del 5 katalog, p. 223 (also listed as an other name, p. 221) | Dec 2024 | SOURCED |
+| Ny-Ålesund (#58) | Kinosalen | Norwegian | "The company's official name was Samfunnshuset, but the residents called the building Kinosalen" (the cinema hall) | Residents of the mining town, second operating period (1945–63) | Del 5 katalog, p. 266 (also p. 265) | Dec 2024 | SOURCED |
+| Ny-Ålesund (#58) | «Sykehuspuben» | Norwegian | Name, in quotation marks, of the room at the far southeast end of building no. 24 Sykehuset (the former hospital); the source gives no further meaning or use | Present-day building, photo caption | Del 5 katalog, p. 264 | Dec 2024 | SOURCED |
+| Ny-Ålesund (#58) | Ny-London | Norwegian | "Popularly (*på folkemunne*) the place is called Ny-London, but the official name is London" (the 1912 marble-quarry site on the Blomstrand peninsula); the row of four relocated houses in the camp was also called Ny-London on a 1954 map | Popular use; 1954 camp map | Del 5 katalog, p. 398 (repeated pp. 412, 424, 440) | Dec 2024 | SOURCED |
+| Ny-Ålesund (#58) | «Nansenlabben» | Norwegian | Informal form, given in brackets and quotation marks, of Nansenlaboratoriet, the marine-biology laboratory opened in 1990 in the old power station | Ny-Ålesund, from 1990 | Del 5 katalog, p. 369 (also pp. 375, 377) | Dec 2024 | SOURCED |
+| Ny-Ålesund (#58) | Scootergarasjen, Skutergarasjen | Norwegian | Listed as other names (*annen betegnelse*) of building no. 24 Sykehuset, which was used as the snowmobile garage and store for Velferden and the Norwegian Polar Institute from 1984 | Ny-Ålesund, from 1984 | Del 5 katalog, p. 253 (use: p. 256) | Dec 2024 | SOURCED |

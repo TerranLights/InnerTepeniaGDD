@@ -1,0 +1,42 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8364   chars: 165,895,494
+files audited: 02.1_G7_Unit_Kunlun_K16.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 31
+NOT FOUND in corpus: 16
+  of those, in TABLE CELLS : 15
+  of those, in PROSE       : 1
+
+  [02.1_G7_Unit_Kunlun_K16.md:18]           are the unit's research rounds (entries 5 and 6)
+  [02.1_G7_Unit_Kunlun_K16.md:121]  [CELL]  toward the government; after the early lunar-probe failures the agency could have taken the lab over; he chose deep space as
+  [02.1_G7_Unit_Kunlun_K16.md:121]  [CELL]  four layoff rounds since 2024 (about a quarter of staff) followed a mission's cancellation and proposed budget cuts; a laid-off en
+  [02.1_G7_Unit_Kunlun_K16.md:122]  [CELL]  after the 1999 failures it codified design principles and flight project practices, with compliance matrices, and
+  [02.1_G7_Unit_Kunlun_K16.md:148]  [CELL]  new engineers rotated through two or three projects before they were fully effective; first-line supervision was the key to the wo
+  [02.1_G7_Unit_Kunlun_K16.md:148]  [CELL]  adjusted to kunlun: formation in the work itself, under first-line practitioners, with no school, from a root unconnected in pract
+  [02.1_G7_Unit_Kunlun_K16.md:148]  [CELL]  is recorded as a candidate for step 3.6 (q-8). r1 l345, l369 rows 25 and 61 and list (d) add . row 61's
+  [02.1_G7_Unit_Kunlun_K16.md:149]  [CELL]  a later head wrote that the old independence was becoming
+  [02.1_G7_Unit_Kunlun_K16.md:149]  [CELL]  another said many imitate the culture but are not
+  [02.1_G7_Unit_Kunlun_K16.md:150]  [CELL]  carries a cost and leaves its feedback elsewhere). cf-9 (
+  [02.1_G7_Unit_Kunlun_K16.md:201]  [CELL]  side for instrument upkeep, and leaves row 8's
+  [02.1_G7_Unit_Kunlun_K16.md:230]  [CELL]  for the relearned craft is not on any line (r1 l35, l37 show the founding class met as a class); written only as relearning from p
+  [02.1_G7_Unit_Kunlun_K16.md:230]  [CELL]  is on no admitted line; removed. the company president who backed the class is not a founder; the club's first president is the ma
+  [02.1_G7_Unit_Kunlun_K16.md:309]  [CELL]  (formation by the city's own trades) keep it diffuse and provisional, record
+  [02.1_G7_Unit_Kunlun_K16.md:380]  [CELL]  re-examine; keep diffuse with a candidate diffuse and provisional
+  [02.1_G7_Unit_Kunlun_K16.md:386]  [CELL]  (b rf-104) contradicted (r1 l99) written - restoration is one of the mechanical categories; no line ranks it lower (rf-1)
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

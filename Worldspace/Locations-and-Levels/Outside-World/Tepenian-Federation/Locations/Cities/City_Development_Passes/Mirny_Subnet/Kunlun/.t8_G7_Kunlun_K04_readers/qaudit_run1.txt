@@ -1,0 +1,43 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8357   chars: 165,596,876
+files audited: 02.1_G7_Unit_Kunlun_K04.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 25
+NOT FOUND in corpus: 17
+  of those, in TABLE CELLS : 16
+  of those, in PROSE       : 1
+
+  [02.1_G7_Unit_Kunlun_K04.md:17]           b's 101-200; c's 201-300; b numbered its claims-tested rows 101-106 too, written
+  [02.1_G7_Unit_Kunlun_K04.md:73]  [CELL]  holds for the archives' function, not for the original institution. narrowed on
+  [02.1_G7_Unit_Kunlun_K04.md:97]  [CELL]  ); row 9 adds (paying the cost by making rather than importing); row 18 and spine rf-13 adds a real-world form of the waking night
+  [02.1_G7_Unit_Kunlun_K04.md:99]  [CELL]  page warns researchers that their own activities can compromise running measurements (unverified); after the last train
+  [02.1_G7_Unit_Kunlun_K04.md:108]  [CELL]  ) with a real case; cf-2's third order supports (a lean supply cuts the record) and narrows its cause (here the record was not cut
+  [02.1_G7_Unit_Kunlun_K04.md:122]  [CELL]  for the observatory's waste and took a name from it. adjusted: the contribution rests on kunlun's own physics, not on the gully: o
+  [02.1_G7_Unit_Kunlun_K04.md:139]  [CELL]  at one station the observations began on the program's date and
+  [02.1_G7_Unit_Kunlun_K04.md:139]  [CELL]  huts were built iron-free, linked by covered passages, observatories sited away from the houses. adjusted: kunlun's night is kept 
+  [02.1_G7_Unit_Kunlun_K04.md:141]  [CELL]  narrows (routing in is not use); row 17 and row 55 adds ; cf-9 adds ; row 64 adds a gloss, not a rewording (
+  [02.1_G7_Unit_Kunlun_K04.md:153]  [CELL]  a national need paid from the city's own share
+  [02.1_G7_Unit_Kunlun_K04.md:233]  [CELL]  supported , shadow narrowed (mv-6). row 57 (no day's edges
+  [02.1_G7_Unit_Kunlun_K04.md:378]  [CELL]  what is set down outside stays, and nobody owns its removal
+  [02.1_G7_Unit_Kunlun_K04.md:380]  [CELL]  (u-24's note) a deficit row or a divergence note a divergence note: it states no capability lack beyond row 32's
+  [02.1_G7_Unit_Kunlun_K04.md:381]  [CELL]  permitted, not obliged to work, blamed when idle
+  [02.1_G7_Unit_Kunlun_K04.md:385]  [CELL]  ): does this unit leave it standing (a), narrow it to
+  [02.1_G7_Unit_Kunlun_K04.md:467]  [CELL]  about 18 mm water equivalent a year lands and stays (design-grade; about 20 mm falls; retention basis unwritten)
+  [02.1_G7_Unit_Kunlun_K04.md:472]  [CELL]  conceded a real-world reason for keeping two a candidate reason, not adopted b conceded
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

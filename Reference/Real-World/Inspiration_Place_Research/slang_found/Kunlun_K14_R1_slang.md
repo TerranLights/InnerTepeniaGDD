@@ -1,0 +1,14 @@
+# Slang and local terms found incidentally — unit Kunlun_K14, Round 1
+
+Found while researching other kinds (not hunted). Each entry is labeled with its place. Not an input to any place file or city pass.
+
+| Place (pick) | Term or expression, in the source's own spelling and script | Language | Meaning and usage, as the source states it | Who uses it, where | Source (URL or citation) | Date of source | SOURCED / UNVERIFIED |
+|---|---|---|---|---|---|---|---|
+| St Catherine's Monastery, Sinai (#79) | bustan | Arabic (Jebeliya usage) | stone-walled garden (given together with karm) | Jebeliya Bedouin, Saint Catherine mountains | https://en.wikipedia.org/wiki/Saint_Catherine,_Egypt | page read 2026-11-30 | SOURCED |
+| St Catherine's Monastery, Sinai (#79) | karm | Arabic (Jebeliya usage) | stone-walled garden (given together with bustan) | Jebeliya Bedouin, Saint Catherine mountains | https://en.wikipedia.org/wiki/Saint_Catherine,_Egypt | page read 2026-11-30 | SOURCED |
+| St Catherine's Monastery, Sinai (#79) | birka | Arabic (Jebeliya usage) | rock pool to which water is channeled for irrigation | Jebeliya Bedouin gardeners | https://en.wikipedia.org/wiki/Saint_Catherine,_Egypt | page read 2026-11-30 | SOURCED |
+| St Catherine's Monastery, Sinai (#79) | khartoum | Arabic (Jebeliya usage) | plastic pipes used in modern gardens | Jebeliya Bedouin gardeners | https://en.wikipedia.org/wiki/Saint_Catherine,_Egypt | page read 2026-11-30 | SOURCED |
+| Mount Kailash kora (#82) | "Dharma friends" (English rendering) | English rendering of a Tibetan practice | pilgrims pair off as "Dharma friends" at the Drolma La pass (source gives no further meaning) | Tibetan pilgrims on the kora | Emily Yeh, "Circumambulation of Mount Kailash," University of Colorado Tibet Himalaya Initiative, https://www.colorado.edu/tibethimalayainitiative/2017/01/06/circumambulation-mount-kailash | 2017-01-06 | SOURCED |
+| Qoyllur Rit'i, Peru (#83) | Wataskama | Quechua | "until next year," said at daybreak after a pause in silence for the deceased | comparsa members at the sanctuary | Raúl Montero Quispe, "Qoyllur rit'i: The Lord of the Snow Star," MAVCOR Journal 5:2, https://mavcor.yale.edu/node/3551 | 2021 | SOURCED |
+| Camino de Santiago (#84) | botellódromo | Spanish | used to describe the last 100 km of the Galician Camino Francés in summer (the source compares the stretch to one; no definition given in the source as read) | commentators on the Camino | Antón Pombo, "Turismo de masas y Camino de Santiago," gronze.com, https://www.gronze.com/articulos/turismo-masas-y-camino-santiago-13941 | 2017-07-12 | SOURCED (usage); meaning not stated |
+| Camino de Santiago (#84) | turiperegrinos | Spanish | not stated (seen only as part of a forum thread title, "turiperegrinos pacotilla") | Camino forum users | https://www.gronze.com/foros/general/turiperegrinos-pacotilla | undated | UNVERIFIED |

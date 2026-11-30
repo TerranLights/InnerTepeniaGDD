@@ -1,0 +1,32 @@
+quoted strings checked: 125 not found: 28
+  MISS: may be STALE … Prefer `graphify query`
+  MISS: instruments to run
+  MISS: may be STALE … Prefer `graphify query`
+  MISS: kept but not findable
+  MISS: kept but not understood
+  MISS: cannot be lost *physically* by neglect
+  MISS: drawing on the keep spends it
+  MISS: housed at the margin
+  MISS: the tender's own presence disturbs the instrument
+  MISS: not a room with a capacity
+  MISS: reading spends what keeping saved
+  MISS: the flagship continues and the records ranked below it lapse
+  MISS: the keeping lapses while the institution goes on
+  MISS: the other reader is right
+  MISS: 76 years
+  MISS: roughly 70 to 75 years (1937 to January 2013)
+  MISS: rejected because
+  MISS: a claim whose evidence cannot be produced fails
+  MISS: 50 to 71 thousand
+  MISS: a recognizable apart group
+  MISS: under the midnight sun
+  MISS: in near-continuous summer daylight
+  MISS: a camp that closes
+  MISS: would almost never switch off
+  MISS: if supply arrives by that road
+  MISS: not a room with a capacity
+  MISS: does not transfer
+  MISS: a missing correction is a lack
+02.1_G7_Unit_Kunlun_K06.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 17, 29, 51, 62, 83, 85, 87, 91, 93, 94, 95, 96, 97, 98, 101, 106, 108, 109, 110, 111, 113, 114, 115, 116, 117, 118, 119, 123, 124, 129, 131, 132, 133, 134, 135, 136, 137, 139, 140, 141, 147, 149, 150, 151, 152, 153, 154, 156, 162, 164, 165, 167, 168, 175, 177, 178, 179, 180, 181, 193, 248, 270, 279, 282, 285, 286, 291, 293, 303, 353, 354, 355, 359, 372, 373, 375, 376, 377, 381, 392, 394, 395, 396, 407, 411, 412, 413, 424, 461, 483, 487, 491, 492]}
+tower-name count: 0

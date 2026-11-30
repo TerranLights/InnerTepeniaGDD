@@ -1,0 +1,3 @@
+NOWHERE      |  is a row of that unit file; 
+READERS      |  are that unit's research lines as its row gives them; 
+READERS      | Object survives, use does not

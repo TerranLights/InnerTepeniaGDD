@@ -1,0 +1,40 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8363   chars: 165,869,287
+files audited: 02.2_G7_Group_1.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 16
+NOT FOUND in corpus: 14
+  of those, in TABLE CELLS : 13
+  of those, in PROSE       : 1
+
+  [02.2_G7_Group_1.md:17]           is the spine's 1.4 list. within this file, items are
+  [02.2_G7_Group_1.md:185]  [CELL]  astronomy likeliest in the free share (kun row 59). g7 offers candidate forms only: booking by function and reserved access ( 21),
+  [02.2_G7_Group_1.md:185]  [CELL]  narrows: the authority funds through an operator on an agreement or a term award (kun rows 1, 3; kun rf-7), so list (b)'s branch
+  [02.2_G7_Group_1.md:187]  [CELL]  as a candidate (k01 row 67); k02 supports the diffuse address (k02 (d), row 30). q-16. row 25: kun narrows to
+  [02.2_G7_Group_1.md:187]  [CELL]  (k01 row 67); k02 keeps the note and alone would add the supply deficit to it (k02 rows 24-27 proposal). row 21's third order: kun
+  [02.2_G7_Group_1.md:187]  [CELL]  for step 3 (k02 (d)). row 59 inside k02: split (one reader narrowed to
+  [02.2_G7_Group_1.md:191]  [CELL]  is altitude for humans, and kunlun's edge is presence in numbers ( 1; kun row 65; k01 row 71); k02 adds
+  [02.2_G7_Group_1.md:192]  [CELL]  ) by k01 ( 13, 63) and k02 ( 13, 45), from roots independent of the spine's; the second half by all three ( 31, 35, 45). two scope
+  [02.2_G7_Group_1.md:211]  [CELL]  is not carried (continuity earns it, 8; spine rf-14); a pick's full institutional name carries a nation's adjective, so the instit
+  [02.2_G7_Group_1.md:280]  [CELL]  as a cross-group convergence: two, or three to four kun row 49; k01 row 51 two for the altitude reason ( 67): the noirlab bases' r
+  [02.2_G7_Group_1.md:364]  [CELL]  both written contributions per unit row: kun row 17 and k02 row 9 written; k01 rows 9, 47 and k02 row 3 does not apply ( 29) settl
+  [02.2_G7_Group_1.md:364]  [CELL]  entry 6 l165-167 lists k02 row 9 among written deficit contributions and row 3 among
+  [02.2_G7_Group_1.md:374]  [CELL]  3 conservative, 4 at most 2 for the altitude reason , c's 3-4 named ( 67) kitt peak's reason is mixed (
+  [02.2_G7_Group_1.md:375]  [CELL]  7 at k01's standing, marked with the conflict; recommended answer
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

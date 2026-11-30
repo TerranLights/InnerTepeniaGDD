@@ -1,0 +1,7 @@
+L17: CONNECTIVE (between quotes)
+L17: CONNECTIVE (between quotes)
+L290: CONNECTIVE (between quotes)
+L305: CONNECTIVE (between quotes)
+L348: CONNECTIVE (between quotes)
+L366: CONNECTIVE (between quotes)
+L367: CONNECTIVE (between quotes)

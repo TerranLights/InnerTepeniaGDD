@@ -1,0 +1,15 @@
+quoted strings checked: 65 not found: 11
+  MISS: KUN row 12
+  MISS: spine row N
+  MISS: spine Q-N
+  MISS: spine RF-N
+  MISS: spine REQ-N
+  MISS: the keeping is unconditional here
+  MISS: the observatory answers to the nation
+  MISS: practice formed at the working station
+  MISS: the seam happens once
+  MISS: the keeping is unconditional here
+  MISS: lie in one highland region
+02.2_G7_Group_1.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 28, 29, 30, 31, 43, 48, 50, 51, 54, 55, 57, 59, 60, 62, 63, 64, 65, 72, 74, 76, 81, 85, 86, 92, 94, 99, 103, 106, 116, 127, 129, 131, 160, 162, 185, 191, 192, 198, 207, 209, 213, 215, 235, 237, 257, 258, 259, 260, 261, 265, 273, 274, 275, 288, 306, 309, 310, 326, 345, 386, 387, 388, 389]}
+tower-name count: 0

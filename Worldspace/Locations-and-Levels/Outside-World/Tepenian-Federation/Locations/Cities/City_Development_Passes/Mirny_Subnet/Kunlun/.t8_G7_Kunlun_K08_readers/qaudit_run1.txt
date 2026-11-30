@@ -1,0 +1,45 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8358   chars: 165,674,034
+files audited: 02.1_G7_Unit_Kunlun_K08.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 26
+NOT FOUND in corpus: 19
+  of those, in TABLE CELLS : 18
+  of those, in PROSE       : 1
+
+  [02.1_G7_Unit_Kunlun_K08.md:96]  [CELL]  not by the city's own means; in part only through an independent record of the same sky
+  [02.1_G7_Unit_Kunlun_K08.md:98]  [CELL]  output averaged 5,000 classified stars a month. care later ran thin: a quarter-time curator, and in 2010
+  [02.1_G7_Unit_Kunlun_K08.md:98]  [CELL]  the process record is kept beside the results: over 2,500 logbooks and notebooks are being transcribed by volunteers (about halfwa
+  [02.1_G7_Unit_Kunlun_K08.md:112]  [CELL]  astrophysics, the training of new researchers and modernization; at another it occupied
+  [02.1_G7_Unit_Kunlun_K08.md:116]  [CELL]  (the sex, pay and marriage rules) and withdrew in round 3: the mechanism survives once those are taken out. r1 l164; r2 l132, l133
+  [02.1_G7_Unit_Kunlun_K08.md:123]  [CELL]  written under deficit as the statement about kunlun all three share. r1 l270, l271, l272, l273, l301 row 15 supports (and, in the 
+  [02.1_G7_Unit_Kunlun_K08.md:126]  [CELL]  and whether the island is a net cost is a key issue; the dispute is audible over the ferry, its one link (residents shut out of th
+  [02.1_G7_Unit_Kunlun_K08.md:135]  [CELL]  active for more than fifty years; sons succeeded, and students were still funded after the director's death; one tenth of the endo
+  [02.1_G7_Unit_Kunlun_K08.md:188]  [CELL]  (r1 l279). 47's research: in an earlier dynasty, two offices' night reports cross-checked
+  [02.1_G7_Unit_Kunlun_K08.md:192]  [CELL]  (r2 l48). 43: a gardener measured plates in winter (r2 l138). 44 (the modern island, not the observatory): a distillery begun
+  [02.1_G7_Unit_Kunlun_K08.md:215]  [CELL]  address may move toward an address inside the city's own institution; the address axis ( 02 4.1) is not on this list, so no kind i
+  [02.1_G7_Unit_Kunlun_K08.md:215]  [CELL]  and withdrew it in round 3; c marked it a question). row 59 (the handed-down form
+  [02.1_G7_Unit_Kunlun_K08.md:220]  [CELL]  is the physical deposit, and its copies and continuations are among
+  [02.1_G7_Unit_Kunlun_K08.md:221]  [CELL]  not by the city's own means; in part only through an independent record of the same sky
+  [02.1_G7_Unit_Kunlun_K08.md:221]  [CELL]  gains two real enforcers from outside, an order and an outward commitment (rows 20, 43). supports
+  [02.1_G7_Unit_Kunlun_K08.md:418]  [CELL]  the astronomer then leading the bureau's new method
+  [02.1_G7_Unit_Kunlun_K08.md:418]  [CELL]  no post stated (rows 46, 48) corrected at source: r1 l557 says only
+  [02.1_G7_Unit_Kunlun_K08.md:443]  [CELL]  (withdrew) may move, kind not named may move; no kind named (row 73)
+  [02.1_G7_Unit_Kunlun_K08.md:495]           be narrowed (rows 8, 79.) recommended answer (provisional): yes, to
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

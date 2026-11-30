@@ -1,0 +1,2 @@
+READERS      | (a) A is right
+READERS      | K11 claim row 3
