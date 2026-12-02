@@ -6,8 +6,8 @@ is developed further.)*
 
 **Core hook (Sourced, 2026-08-15 seed):** Imelda wants conclusive, solid proof of "more to it" behind an
 established robot-self-defense killing of an Upper Earth diplomat — see `README.md`'s Design Notes for the
-significant, care-required connection to this project's own Long Night War inciting-incident canon (`TBN
-[SE-031]`, working title "Akina," not developer-confirmed, in
+significant, care-required connection to this project's own Long Night War inciting-incident canon (the gynoid's identity undetermined, author 2026-12-02: possibly `TBN
+[SE-031]`, possibly not; see
 `Still-Present_-_In-Game/unsure and_or special cases/TBN [SE-031 Palmer City self-defense Akina]/`).
 
 **Design caution, carried over from `README.md`:** this should not be built to overturn or re-litigate her

@@ -9,7 +9,7 @@ questline development reaches this period.
 
 **Possible connection, flagged in `README.md`'s Design Notes:** her Palmer City years, immediately preceding
 this period, plausibly overlap with the timeframe of the Long Night War's own established inciting incident (a
-gynoid, `TBN [SE-031]` (working title "Akina," not developer-confirmed), killing an Upper Earth diplomat in
+gynoid (identity undetermined, possibly `TBN [SE-031]`, author 2026-12-02), killing an Upper Earth diplomat in
 self-defense in Palmer City — see
 `Worldspace/Characters/Dolls/Still-Present_-_In-Game/unsure and_or special cases/TBN [SE-031 Palmer City
 self-defense Akina]/`). Whether Imelda has any direct memory of that period, rather than just a present-day
