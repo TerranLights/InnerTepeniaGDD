@@ -1,0 +1,32 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8390   chars: 166,620,905
+files audited: 03.1_Step3_Bundle_7.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 7
+NOT FOUND in corpus: 6
+  of those, in TABLE CELLS : 6
+  of those, in PROSE       : 0
+
+  [03.1_Step3_Bundle_7.md:137]  [CELL]  genebank standards for plant genetic resources for food and agriculture
+  [03.1_Step3_Bundle_7.md:210]  [CELL]  snow temperature profile depth automatic weather station firn seasonal amplitude attenuates depth
+  [03.1_Step3_Bundle_7.md:350]  [CELL]  only verifies its storage temperature, not working temperature
+  [03.1_Step3_Bundle_7.md:355]  [CELL]  occasional problems with gears being stuck or jammed by ice
+  [03.1_Step3_Bundle_7.md:388]  [CELL]  to pests and disease p102; p106 one source each a44 supports; s1 diverges (living holdings change while kept: not
+  [03.1_Step3_Bundle_7.md:743]  [CELL]  (6) - (makers' pages) at the south pole - at a polar ground station (real-world), citing a 1998 memo a: the page's sentence says
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

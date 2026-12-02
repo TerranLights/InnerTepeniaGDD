@@ -1,0 +1,30 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8429   chars: 167,540,098
+files audited: 05.1_Step5_Bundle_3.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 7
+NOT FOUND in corpus: 4
+  of those, in TABLE CELLS : 3
+  of those, in PROSE       : 1
+
+  [05.1_Step5_Bundle_3.md:65]  [CELL]  the clock the one custom a newcomer must be taught) against p9 row 35 (
+  [05.1_Step5_Bundle_3.md:126]  [CELL]  determined provisionally at phase 10, q-1 pending
+  [05.1_Step5_Bundle_3.md:264]  [CELL]  no human population; siligel is shipped and taken with no meal (p8 rows 16, 19)
+  [05.1_Step5_Bundle_3.md:319]           gives the round 3 disposition where another reader addressed it (
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

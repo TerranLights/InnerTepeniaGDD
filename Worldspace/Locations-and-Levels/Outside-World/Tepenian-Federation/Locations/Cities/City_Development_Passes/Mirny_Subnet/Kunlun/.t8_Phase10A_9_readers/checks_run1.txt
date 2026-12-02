@@ -1,0 +1,10 @@
+quoted strings checked: 26 not found: 6
+  MISS: at a good distance
+  MISS: the ground is a ledger
+  MISS: Kunlun's contaminant is warmth
+  MISS: several clocks side by side
+  MISS: uncontested
+  MISS: several clocks side by side
+04.10A_Catalog_Unit_9.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 5, 56, 80, 81, 87, 91, 96, 97, 106, 124, 151, 163, 196, 198, 199, 201, 202, 204, 219, 239, 243, 253, 254, 264, 272, 273, 275, 358], 'Mirny': [56, 239]}
+tower-name count: 0

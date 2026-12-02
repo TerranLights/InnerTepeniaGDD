@@ -1,0 +1,50 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8445   chars: 167,850,852
+files audited: 08.1_Step8_Panel_R1.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 30
+NOT FOUND in corpus: 24
+  of those, in TABLE CELLS : 23
+  of those, in PROSE       : 1
+
+  [08.1_Step8_Panel_R1.md:84]  [CELL]  runbook l2978; 00f l30 matches the runbook; 00f l30 calls the panel
+  [08.1_Step8_Panel_R1.md:147]  [CELL]  is there anywhere to play, or just to be, outside outside costs me to stand in, every outdoor place is a crossing between warm roo
+  [08.1_Step8_Panel_R1.md:161]  [CELL]  and if one of us loved a human, there is no room in the whole city we could share with her. not one
+  [08.1_Step8_Panel_R1.md:170]           ). the uncastable parent confirms p4 row 196's blank from outside. none is sited here, never
+  [08.1_Step8_Panel_R1.md:181]  [CELL]  your spine still hands forward 'the city that ranks first the work nobody above it asks for'. section 22 asks for half of it
+  [08.1_Step8_Panel_R1.md:182]  [CELL]  in a lean winter, rest comes first. cut the instruments' night
+  [08.1_Step8_Panel_R1.md:195]  [CELL]  and under the place we came to lie the humans who joined us in the very first days and died here. you hold them. you write 'reserv
+  [08.1_Step8_Panel_R1.md:196]  [CELL]  and what am i if i stop keeping, by choice or by damage your free share is free only of the mandate. every free worker sits in a s
+  [08.1_Step8_Panel_R1.md:207]  [CELL]  how does anyone learn to care for us every robot-care technician trains about 5,000 km away, on the windows when travel is possibl
+  [08.1_Step8_Panel_R1.md:209]  [CELL]  and what becomes of the ones who can't the robot made for the relay who doesn't take to it, the one outside every sector. you say 
+  [08.1_Step8_Panel_R1.md:220]  [CELL]  your lines say there's one way in, through the one neighbor on the highway. erratum 11 says the road reaches you from both ends. i
+  [08.1_Step8_Panel_R1.md:240]  [CELL]  our stock launched you. whatever you call your culture, it came up our road
+  [08.1_Step8_Panel_R1.md:241]  [CELL]  and you never say how long your founders lived with us before the launch, or how the founding stock that didn't come through us re
+  [08.1_Step8_Panel_R1.md:256]  [CELL]  where is the joy indoors you've written the warm room as where everyone gathers, and not one thing they do there
+  [08.1_Step8_Panel_R1.md:263]  [CELL]  let her stand and look; the sky is the one beautiful thing here
+  [08.1_Step8_Panel_R1.md:263]  [CELL]  standing still out there is what frightens me
+  [08.1_Step8_Panel_R1.md:264]  [CELL]  your keepers are lost in a record that can't be recovered. a night not observed is gone, so every stop feels like a loss
+  [08.1_Step8_Panel_R1.md:265]  [CELL]  whoever keeps the clock sets when the charging places are warm. whoever reads the store decides what's shed. that is power over ev
+  [08.1_Step8_Panel_R1.md:266]  [CELL]  be free on the books. the free tier is sector-allocated, so a resident outside every sector is counted and placed nowhere, and no 
+  [08.1_Step8_Panel_R1.md:267]  [CELL]  nobody calls the cold a virtue. it's just the job
+  [08.1_Step8_Panel_R1.md:461]  [CELL]  against the runbook's step 8 (q-5); the sheet's casting-table header (sv-13, q-4); sheet l104-105
+  [08.1_Step8_Panel_R1.md:461]  [CELL]  against 00f l327 (sv-8); the sheet's step 6
+  [08.1_Step8_Panel_R1.md:461]  [CELL]  against 00f l674-677's four (sv-17); the four dropped phrases (sv-5); runbook l2986's
+  [08.1_Step8_Panel_R1.md:577]  [CELL]  (pf-12) not raised a wider beauty list the place is alive in two forms only the two live forms written most plainly, with b's list
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

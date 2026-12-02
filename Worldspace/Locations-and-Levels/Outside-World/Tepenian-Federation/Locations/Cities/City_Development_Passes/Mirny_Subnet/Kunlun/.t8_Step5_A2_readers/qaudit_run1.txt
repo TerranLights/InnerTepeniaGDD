@@ -1,0 +1,39 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8429   chars: 167,540,098
+files audited: 05.1_Step5_Bundle_2.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 20
+NOT FOUND in corpus: 13
+  of those, in TABLE CELLS : 8
+  of those, in PROSE       : 5
+
+  [05.1_Step5_Bundle_2.md:12]           are this bundle's pass files ( 04 phase 03 to 04 phase 06 ), cited by their own row numbers
+  [05.1_Step5_Bundle_2.md:12]           are the datasheets phase 3.md to phase 6.md , and
+  [05.1_Step5_Bundle_2.md:12]           is the step 2 amendment as the pass files cite it; it is not on this unit's list and is taken on the phases' word (rf-1). phase-in
+  [05.1_Step5_Bundle_2.md:12]           ). every other location appears by its role, or as
+  [05.1_Step5_Bundle_2.md:104]  [CELL]  in canon: the place could not keep humans alive) time: the deaths fall in the node period, before the founding ( dec-1197 ) reconc
+  [05.1_Step5_Bundle_2.md:141]  [CELL]  baseline 28.6% matches exactly between the two sources - no discrepancy
+  [05.1_Step5_Bundle_2.md:152]  [CELL]  ) p6 rows 43-44: a confirmed placement inside a working-copy religion (readme l3, l10-11); the strongholds list is candidates, not
+  [05.1_Step5_Bundle_2.md:290]  [CELL]  in p3 rows 71, 103-104 and 174 and p4 rows 131 and 142 (p5 q-11); (b) the closure's
+  [05.1_Step5_Bundle_2.md:290]  [CELL]  tags in p3 row 136 and p4 rows 100, 143, 176 and 208, narrowed to its length and the store's form (p5 row 112); (c) p3 row 69's ba
+  [05.1_Step5_Bundle_2.md:357]           means the other reader said the finder is right
+  [05.1_Step5_Bundle_2.md:419]  [CELL]  ) canon outranks; narrow p3 row 129 round 3: (a) b b's narrowing (q-3) the reading that claims least; a's quotation dropped
+  [05.1_Step5_Bundle_2.md:423]  [CELL]  as a plain canon leg round 3: (c) flagged open leg written as
+  [05.1_Step5_Bundle_2.md:436]  [CELL]  in claim text counted the labels are not counted
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

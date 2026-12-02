@@ -1,0 +1,50 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8390   chars: 166,616,990
+files audited: 03.1_Step3_Bundle_6.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 26
+NOT FOUND in corpus: 24
+  of those, in TABLE CELLS : 21
+  of those, in PROSE       : 3
+
+  [03.1_Step3_Bundle_6.md:12]           means a row of the step 2 amendment unless the spine is named
+  [03.1_Step3_Bundle_6.md:54]           gives the reader's letter and own number. a search serving two questions sits under the first
+  [03.1_Step3_Bundle_6.md:275]  [CELL]  compound, a midnight lunch, a night assistant keeping the telescope); eso's la silla, with an
+  [03.1_Step3_Bundle_6.md:276]  [CELL]  for day rest; palomar's meals were, in the newspaper's words
+  [03.1_Step3_Bundle_6.md:278]  [CELL]  every assistant takes his turn as an observer, and a chain of duty is kept up night and day
+  [03.1_Step3_Bundle_6.md:292]  [CELL]  owned by the nsf and operated by the u.s. air national guard
+  [03.1_Step3_Bundle_6.md:294]  [CELL]  ) falls. f16-f19 facts verified or one source; the join unverified amendment l222-223 (
+  [03.1_Step3_Bundle_6.md:296]  [CELL]  managed and operated by jpl's interplanetary network directorate
+  [03.1_Step3_Bundle_6.md:309]  [CELL]  started in about 1960 by b rossi (mit) and k suga
+  [03.1_Step3_Bundle_6.md:311]  [CELL]  in the present context of economic crisis, the ministry again threatened to close the observatory
+  [03.1_Step3_Bundle_6.md:314]  [CELL]  wittenoom will never be safe for human habitation and is a closed site for public health reasons
+  [03.1_Step3_Bundle_6.md:315]  [CELL]  closed to the public for the protection of both people and snakes
+  [03.1_Step3_Bundle_6.md:316]  [CELL]  far too radioactive for humans to safely work in
+  [03.1_Step3_Bundle_6.md:323]  [CELL]  (k08 r2 l62): a 2025 plate stacks item, seen only as a search snippet (the page refused), says about 250,000 plates remain undigit
+  [03.1_Step3_Bundle_6.md:323]  [CELL]  the collection is given as about 500,000-525,000 plates. written: the figure stays unverified
+  [03.1_Step3_Bundle_6.md:323]  [CELL]  more likely means unscanned than unread, at one source. p20 (snippet; refused); p21 (2009-07-02); p22; p27; p58 unverified (the fi
+  [03.1_Step3_Bundle_6.md:342]  [CELL]  note (spine row 26, q-9; row 142) count once across three of four official picks row 31's
+  [03.1_Step3_Bundle_6.md:348]  [CELL]  are real mechanisms they bear on row 5 (users judge at the far end) and on dr-147 item 2(a)'s
+  [03.1_Step3_Bundle_6.md:349]  [CELL]  in its narrower form: a record read once, for one question, still holds the unasked ones phase 6's
+  [03.1_Step3_Bundle_6.md:466]  [CELL]  no pick closes a place for the excluded category's safety alone; one (group 6's island) closes it for both people and its wildlife
+  [03.1_Step3_Bundle_6.md:468]  [CELL]  group 3 27: keep the figure unverified until the refused page (w13) is opened by hand; record the narrower sense (
+  [03.1_Step3_Bundle_6.md:497]           another reader's round 3 disposition (a) without a re-fetch
+  [03.1_Step3_Bundle_6.md:559]  [CELL]  (f29, f30) mid-june to mid-september; the contractor paid to use the telescope fetched page gives no year; the contractor paid jun
+  [03.1_Step3_Bundle_6.md:559]  [CELL]  season dates set each year; no year written for the donation
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

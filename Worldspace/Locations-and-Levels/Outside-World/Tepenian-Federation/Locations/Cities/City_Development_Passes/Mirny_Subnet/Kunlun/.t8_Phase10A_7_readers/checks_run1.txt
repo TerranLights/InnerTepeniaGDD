@@ -1,0 +1,8 @@
+quoted strings checked: 25 not found: 4
+  MISS: no Kunlun form
+  MISS: no Kunlun form
+  MISS: residents add to
+  MISS: the coming week's hours
+04.10A_Catalog_Unit_7.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 25, 29, 30, 31, 32, 33, 49, 50, 78, 85, 95, 102, 114, 158, 175, 189, 190, 193, 196, 236, 241, 270, 271, 291, 339], 'Mirny': [49, 236]}
+tower-name count: 0

@@ -1,0 +1,21 @@
+quoted strings checked: 41 not found: 17
+  MISS: Step 3 Q-20
+  MISS: Warm to rest, cold to keep
+  MISS: No weather, only the city
+  MISS: The city is its own weather
+  MISS: ground tone
+  MISS: No breath clouds
+  MISS: warm public, cold institutions
+  MISS: age reads as depth
+  MISS: Is it the same place?
+  MISS: the same people; not the same city
+  MISS: the same people, a different place
+  MISS: yes, sealed
+  MISS: the same people, in a closed place
+  MISS: no soil or plant
+  MISS: soft, flat and slowly rising
+  MISS: firm, flat snow
+  MISS: dense surface snow
+04_Phase_03_Surface_and_Texture.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 19, 21, 34, 41, 42, 44, 45, 46, 47, 48, 49, 50, 60, 79, 95, 114, 156, 181, 344, 415], 'Mirny': [21, 42]}
+tower-name count: 0

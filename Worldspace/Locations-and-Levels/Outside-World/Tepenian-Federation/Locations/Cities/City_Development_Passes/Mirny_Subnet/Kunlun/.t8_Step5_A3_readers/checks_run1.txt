@@ -1,0 +1,14 @@
+quoted strings checked: 44 not found: 10
+  MISS: Phase 10 Q-3
+  MISS: Phase 10's RF-4
+  MISS: nothing above the city orders it
+  MISS: determined provisionally at Phase 10, Q-1 pending
+  MISS: no human population; siligel is shipped and taken with no meal (P8 rows 16, 19)
+  MISS: warmed store
+  MISS: Confirmed by
+  MISS: verdict only
+  MISS: C's framing is sharper
+  MISS: B's caution is fair
+05.1_Step5_Bundle_3.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1]}
+tower-name count: 0

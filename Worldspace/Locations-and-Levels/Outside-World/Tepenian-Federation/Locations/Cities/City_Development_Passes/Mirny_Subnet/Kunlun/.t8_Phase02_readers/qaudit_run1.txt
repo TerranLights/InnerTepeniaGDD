@@ -1,0 +1,33 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8394   chars: 166,704,121
+files audited: 04_Phase_02_Composition_and_Arrival.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 13
+NOT FOUND in corpus: 7
+  of those, in TABLE CELLS : 6
+  of those, in PROSE       : 1
+
+  [04_Phase_02_Composition_and_Arrival.md:159]  [CELL]  none listed. basis: relation (launched from that neighbor via hwy 37) and geography (the coast the city faces is the sinian federa
+  [04_Phase_02_Composition_and_Arrival.md:361]  [CELL]  (round 3 (c), all three readers) adopt
+  [04_Phase_02_Composition_and_Arrival.md:408]           names where another reader confirmed the find, or accepted it as (a), in round 3
+  [04_Phase_02_Composition_and_Arrival.md:470]  [CELL]  an institutional founding in form; no taxonomy mode classified; individuals' choice open (q-1) claims least. c's
+  [04_Phase_02_Composition_and_Arrival.md:472]  [CELL]  not the founding generation and not its descendants
+  [04_Phase_02_Composition_and_Arrival.md:474]  [CELL]  whether by choice or assignment not written rulings l2100 item 2(b) says only
+  [04_Phase_02_Composition_and_Arrival.md:480]  [CELL]  c's wording, provisional (q-21) it rests on canon only; a's
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

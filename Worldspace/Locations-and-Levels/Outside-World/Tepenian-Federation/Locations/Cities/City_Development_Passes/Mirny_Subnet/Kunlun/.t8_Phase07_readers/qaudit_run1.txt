@@ -1,0 +1,32 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8405   chars: 166,950,091
+files audited: 04_Phase_07_Order.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 16
+NOT FOUND in corpus: 6
+  of those, in TABLE CELLS : 6
+  of those, in PROSE       : 0
+
+  [04_Phase_07_Order.md:184]  [CELL]  ) megacorps/readme.md l3 (and l1, l5) differs: l3 reads
+  [04_Phase_07_Order.md:484]  [CELL]  (c), as written: it names the mechanisms only. a's
+  [04_Phase_07_Order.md:581]  [CELL]  exclusion from the city unavailable (row 87); exclusion from warmth can be lethal (row 85) different objects, union
+  [04_Phase_07_Order.md:582]  [CELL]  through the deep polar night, its length unwritten
+  [04_Phase_07_Order.md:586]  [CELL]  warmth allocated by agreement, and a record kept by no one's order
+  [04_Phase_07_Order.md:591]  [CELL]  post-war framing both: a possibility, later-era wording, not sited at the height (row 73) b conceded
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

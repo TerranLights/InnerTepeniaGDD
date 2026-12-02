@@ -1,0 +1,35 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8389   chars: 166,602,229
+files audited: 03.1_Step3_Bundle_3.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 12
+NOT FOUND in corpus: 9
+  of those, in TABLE CELLS : 9
+  of those, in PROSE       : 0
+
+  [03.1_Step3_Bundle_3.md:130]  [CELL]  design and development of infrastructure of the dome a kunlun station
+  [03.1_Step3_Bundle_3.md:356]  [CELL]  too cold for the anemometers to work properly
+  [03.1_Step3_Bundle_3.md:358]  [CELL]  the local wind speed is very slow, thus preventing the effective use of wind turbines
+  [03.1_Step3_Bundle_3.md:376]  [CELL]  is dated p21, p22, p44, p73 (one root); p72 one source (one root; split 6); unverified (any permanent airstrip) spine rf-5 and fra
+  [03.1_Step3_Bundle_3.md:377]  [CELL]  no one is on site except for about a month in summer
+  [03.1_Step3_Bundle_3.md:399]  [CELL]  low in the measured months; winter measured once
+  [03.1_Step3_Bundle_3.md:579]  [CELL]  ) sit, at face value, against l50-52 (the city hosts an airport); the admitted span cannot settle what
+  [03.1_Step3_Bundle_3.md:684]  [CELL]  2015, no months (f24, rf-11) the source carries it (b, c confirmed); b and c withdrew (a); the
+  [03.1_Step3_Bundle_3.md:705]  [CELL]  the spine's citation of the stations file l31 the spine's
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

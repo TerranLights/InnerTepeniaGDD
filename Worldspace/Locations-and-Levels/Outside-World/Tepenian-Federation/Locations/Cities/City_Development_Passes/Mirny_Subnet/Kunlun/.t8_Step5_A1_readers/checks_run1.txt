@@ -1,0 +1,12 @@
+quoted strings checked: 80 not found: 8
+  MISS: Ph2 Q-11
+  MISS: new here
+  MISS: calm, a wind minimum
+  MISS: not posted, does not rotate
+  MISS: the rule's text is not settled
+  MISS: DS L14's '19 nations'
+  MISS: not contested
+  MISS: not posted, does not rotate
+05.1_Step5_Bundle_1.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 5, 82, 98, 103, 185, 246, 255, 280, 302, 331, 339, 346]}
+tower-name count: 0

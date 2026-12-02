@@ -1,0 +1,58 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8445   chars: 167,862,496
+files audited: 08.1_Step8_Panel_R2.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 48
+NOT FOUND in corpus: 32
+  of those, in TABLE CELLS : 28
+  of those, in PROSE       : 4
+
+  [08.1_Step8_Panel_R2.md:20]           is the position-coverage ledger. a label written
+  [08.1_Step8_Panel_R2.md:91]  [CELL]  00f l572-585 differs in the heading: the source reads
+  [08.1_Step8_Panel_R2.md:98]  [CELL]  00f l674-677, l744-755; runbook l2985, l2989-2999 matches ( 00f l749
+  [08.1_Step8_Panel_R2.md:117]  [CELL]  p5 row 53; p7 rows 52, 111 ( dr-148 item 3); p7 q-14 differs in standing
+  [08.1_Step8_Panel_R2.md:117]  [CELL]  claims a settled legal form; the pass holds the ban's legal form and its author (p7 q-14)
+  [08.1_Step8_Panel_R2.md:143]  [CELL]  is there anywhere to play outside i can only run, in short bouts; inside, the warm room is everyone's, and anything bigger costs w
+  [08.1_Step8_Panel_R2.md:192]  [CELL]  who pays for the line to orbit and the seed archive the nation names both as needs and books neither. nobody orders them, so nobod
+  [08.1_Step8_Panel_R2.md:194]  [CELL]  and who holds the store in the dark, by what right, and who comes after
+  [08.1_Step8_Panel_R2.md:205]  [CELL]  inconsistency spine row 21 (l178); p7 rows 63-64; p8 row 50 accepted, as a wording note on spine row 21's unscoped last clause
+  [08.1_Step8_Panel_R2.md:208]  [CELL]  a city whose every product is a record. who keeps the record of the humans buried here and when one of us dies here
+  [08.1_Step8_Panel_R2.md:221]  [CELL]  nothing tests my apprentice before she goes out alone. no rank, no certificate. the cold tells us after, and then someone has to g
+  [08.1_Step8_Panel_R2.md:222]  [CELL]  you say the clock is the one custom i must teach rather than leave to the cold. then who keeps it i can teach an hour; i can't tea
+  [08.1_Step8_Panel_R2.md:223]  [CELL]  i showed her the safe half first: the crossing and the glove before the instrument. don't write that nobody explains
+  [08.1_Step8_Panel_R2.md:224]  [CELL]  nobody has ever made me hand over, because nobody here dies of age. what i know is the least written-down thing in a city whose ev
+  [08.1_Step8_Panel_R2.md:248]  [CELL]  i came through in the light and nobody stopped me or asked where i was going. if i'd come a few weeks later the road would have sh
+  [08.1_Step8_Panel_R2.md:249]  [CELL]  where do i stop there's nothing for me at the city. the only stop on the whole road was back at the airfield
+  [08.1_Step8_Panel_R2.md:250]  [CELL]  your city sits on the national road, and i can't pass it. the road runs through the city and no human may be there, so i leave the
+  [08.1_Step8_Panel_R2.md:262]  [CELL]  no line says who decided which city got the chambers, or who decided at all. we made them together and the deciding is nobody's. a
+  [08.1_Step8_Panel_R2.md:263]  [CELL]  our devotees travel to you over a long devotional life. what they come for, what they find, you have not said
+  [08.1_Step8_Panel_R2.md:264]  [CELL]  devotees travel this road both ways between us. your pass writes you a city of science that happens to have devotees. from our end
+  [08.1_Step8_Panel_R2.md:265]  [CELL]  your signal reaches the country through our vaults. if your people think it is their own, that's a belief nobody wrote
+  [08.1_Step8_Panel_R2.md:284]  [CELL]  the one act here that is plainly love, standing still outside to look at the sky with her own eyes, is the act the place charges m
+  [08.1_Step8_Panel_R2.md:293]  [CELL]  one, with e's hero (pre-warrior) on the same object
+  [08.1_Step8_Panel_R2.md:295]  [CELL]  outside every sector: carried warm, fetched when overdue, never placed, never noticed, because nobody's job is to notice. and the 
+  [08.1_Step8_Panel_R2.md:296]  [CELL]  no idleness hides here: the free share is chosen work, every free worker in a sector. what hides is a lapse, inside a lean winter'
+  [08.1_Step8_Panel_R2.md:297]  [CELL]  lost in pleasure no: lost in continuity. the keeper who will not stop keeps the record through the lean dark on her own reserve, a
+  [08.1_Step8_Panel_R2.md:298]  [CELL]  who holds power nobody checks in the dark, whoever reads the store and keeps the clock: the nation can only speak. and who withhol
+  [08.1_Step8_Panel_R2.md:412]           the city blesses by provision, not by recognition
+  [08.1_Step8_Panel_R2.md:413]           the chambers are a joint flow out of a shared place
+  [08.1_Step8_Panel_R2.md:522]  [CELL]  (sv-12); panel a's condensation omits clauses this run used ( 00f l168, l175, l182, l190, l197-198; sv-5); l105
+  [08.1_Step8_Panel_R2.md:523]  [CELL]  dated (dd-2); the disposition note dated and incomplete (dd-4)
+  [08.1_Step8_Panel_R2.md:532]           names the readers who confirmed it at source in round 3, or
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

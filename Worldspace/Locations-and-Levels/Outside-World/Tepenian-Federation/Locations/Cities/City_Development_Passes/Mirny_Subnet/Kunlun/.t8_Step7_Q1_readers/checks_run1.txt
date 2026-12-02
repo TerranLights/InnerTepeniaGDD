@@ -1,0 +1,18 @@
+quoted strings checked: 137 not found: 14
+  MISS: # Part III — The differentiation instrument
+  MISS: pre-`DR-68` base
+  MISS: pre-`DR-90` tier
+  MISS: ) and Step 1 L98 (
+  MISS: the free share (43.6%, §22) \| Free time
+  MISS: , against am. L287 (row 137): §22's free share is 
+  MISS: spends her own time elsewhere
+  MISS: The row stands on two grounds: geography for the founding (Register L64) and the joint agreement for the lead (`DR-85`; Step 1 RF-1).
+  MISS: . **Corrected, PROPOSED:** Step 1 row 18 keeps `DR-19`'s text as a national rule, 
+  MISS: a cost paid without end
+  MISS: at a continuing cost
+  MISS: at a distance not yet sized for a city of 148,497
+  MISS: what the city took up from the inherited plant and what began with the city
+  MISS: left open, both sides written
+07.1_Step7_Gates_Q1.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 5, 18, 28, 32, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 96, 123, 134, 236, 256, 300, 305, 307, 308, 311, 406, 511, 592, 602], 'Mirny': [18, 406]}
+tower-name count: 0

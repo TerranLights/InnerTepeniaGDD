@@ -1,0 +1,11 @@
+quoted strings checked: 8 not found: 7
+  MISS: K02 R1
+  MISS: K02 R2
+  MISS: K03 R1
+  MISS: K03 R2
+  MISS: not on the list
+  MISS: Round 3 (c)
+  MISS: Not disputed
+04.10A_Catalog_Unit_2.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 5, 45, 75, 101, 159, 181, 201, 211, 214, 216, 217, 247, 251, 269, 270, 280, 281, 284, 285, 360, 362, 371]}
+tower-name count: 0

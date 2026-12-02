@@ -1,0 +1,37 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8429   chars: 167,540,098
+files audited: 05.1_Step5_Bundle_1.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 15
+NOT FOUND in corpus: 11
+  of those, in TABLE CELLS : 10
+  of those, in PROSE       : 1
+
+  [05.1_Step5_Bundle_1.md:109]  [CELL]  yes canon outranks census i (148,497, census arithmetic) and dr-4 place the city in band 4; the decomposition deferred is the 3 4 
+  [05.1_Step5_Bundle_1.md:154]  [CELL]  ) res. row 272: reader l6, spec l145 and ds l27-28 to 2005-2025, approved ( dr-147 l2101, the climate data period). internal evide
+  [05.1_Step5_Bundle_1.md:163]  [CELL]  ) its own l32: 64,805 103,688 62.5%. am. 22 discrepancy (b) (l373-377): 22 l2283 uses
+  [05.1_Step5_Bundle_1.md:174]  [CELL]  characterizations) contract l377: the count stale against 24 rows (rf-21 there); the two characterizations not used (interpretatio
+  [05.1_Step5_Bundle_1.md:221]  [CELL]  reaching the city in-world by the pull) in in-world claims; spec l179 itself says
+  [05.1_Step5_Bundle_1.md:227]           (the developer's own term, l1612); ph2 row 107's
+  [05.1_Step5_Bundle_1.md:320]  [CELL]  vocabulary in place claims (ph2 rows 64, 74, 77) a translation instance to reword step 1 q-8 itself uses
+  [05.1_Step5_Bundle_1.md:320]  [CELL]  as the wording for people yes, in place claims: write
+  [05.1_Step5_Bundle_1.md:322]  [CELL]  does the synthesis name as the one a read-last file could contradict carry all three to stage b; name the absence legs first (the 
+  [05.1_Step5_Bundle_1.md:350]  [CELL]  on the live phase 2 datasheet l14 carries the re-resolution quote with no count, and
+  [05.1_Step5_Bundle_1.md:432]  [CELL]  ) row 2; row 4 stands as written row 2 narrowed to sunless; row 4's
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

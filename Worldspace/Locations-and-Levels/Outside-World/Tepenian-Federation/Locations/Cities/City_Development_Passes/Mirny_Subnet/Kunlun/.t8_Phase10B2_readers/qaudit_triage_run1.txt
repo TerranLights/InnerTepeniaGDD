@@ -1,0 +1,7 @@
+L104: CONNECTIVE (between quotes)
+L269: CONNECTIVE (between quotes)
+L732: QUOTED STRING
+L800: CONNECTIVE (between quotes)
+L800: CONNECTIVE (between quotes)
+L807: QUOTED STRING
+L807: CONNECTIVE (between quotes)

@@ -1,0 +1,15 @@
+quoted strings checked: 89 not found: 11
+  MISS: P5 Q-4
+  MISS: P3's own RF-5
+  MISS: no human was ever bound here
+  MISS: provisional detector
+  MISS: provisional detector
+  MISS: the past cannot be lost by neglect
+  MISS: provisional detector
+  MISS: no objection
+  MISS: provisional detector
+  MISS: Canon's own words
+  MISS: charging in the cold does permanent damage
+05.1_Step5_Bundle_2.md British-form hits: [(414, 'cancelling')]
+other-location name scan (names: line numbers): {'Kunlun': [1, 3, 43, 49, 84, 95, 107, 139, 148, 186, 237, 241, 319, 335, 419]}
+tower-name count: 0

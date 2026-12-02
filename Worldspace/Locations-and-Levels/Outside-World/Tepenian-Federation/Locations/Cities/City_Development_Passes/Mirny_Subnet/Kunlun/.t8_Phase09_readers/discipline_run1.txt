@@ -1,0 +1,40 @@
+pass audited : Kunlun
+
+=== T3 - POSITION-COVERAGE LEDGER ===
+  phases in header: P2, P3, P4, P5, P6, P7, P8, P9, P10
+  The Child              filled=5  blank=4   blank at: P2, P5, P9, P10
+  The Lover (position)   filled=0  blank=9   blank at: P2, P3, P4, P5, P6, P7, P8, P9, P10
+  The Parent             filled=0  blank=9   blank at: P2, P3, P4, P5, P6, P7, P8, P9, P10
+  The Ruler              filled=0  blank=9   blank at: P2, P3, P4, P5, P6, P7, P8, P9, P10
+  The Elder              filled=0  blank=9   blank at: P2, P3, P4, P5, P6, P7, P8, P9, P10
+  The Mentor             filled=4  blank=5   blank at: P2, P3, P5, P9, P10
+  The Passer-Through     filled=6  blank=3   blank at: P2, P9, P10
+  The Neighbor           filled=6  blank=3   blank at: P2, P9, P10
+  ⭐ The Lover FACULTY    filled=4  blank=5   blank at: P2, P3, P5, P9, P10
+
+  NOTE: a blank cell is a WARNING BEFORE Step 8, not a defect. Do not
+  fill a blank by writing new phase content toward it - that is the
+  contamination 00f Rule 3 forbids (see the recipe's hard bound on T3).
+
+=== T4 - PER-PHASE SHED MARKER ===
+  [04_Phase_02_Composition_and_Arrival.md]  T4 present: the observing year's sky physics (bands, noon swell, lunar month, aurora), the supply's fo
+  [04_Phase_03_Surface_and_Texture.md]  T4 present: what this phase's axis had no use for. From Phase 2: the composition's tiers, the per-nati
+  [04_Phase_04_Ordinary_Life.md]  T4 present: the composition's tiers, per-nation rows and the founders' stocks; the language tier; the 
+  [04_Phase_05_Relation_and_Geometry.md]  T4 present: the composition's tiers and per-nation rows, the founding stocks beyond the launch, and th
+  [04_Phase_06_Meaning.md]  T4 present: the composition's tiers and per-nation rows, the founders' stocks and the language tier; t
+  [04_Phase_07_Order.md]  T4 present: the composition's tiers and per-nation rows, the founders' stocks and the language tier; t
+  [04_Phase_08_Making.md]  T4 present: the composition's tiers, per-nation rows and founders' stocks beyond "starting stock"; the
+  [04_Phase_09_Populations.md]  T4 present: the sky's bands, aurora, lunar month and orbital geometry; the supply's form, fuel, techno
+
+  8/8 phase files carry a T4 marker.
+  >> If EVERY phase's answer was literally 'nothing', T4 is falsified
+     per its own stated condition (the question would be decorative).
+     This tool cannot see the marker's CONTENT well enough to judge
+     that - read the 8 lines above by hand.
+
+=== T5 - EARLY LOVER-FACULTY SMOKE TEST ===
+  EARLY marker absent in /home/kuroskalacs/Documents/Doll-Fi/media/games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Development_Passes/Mirny_Subnet/Kunlun/04_Phase_06_Meaning.md
+  LATE marker absent (08_Review_Panel.md missing or has no 'T5 - LATE LOVER FACULTY:' line yet)
+
+  T5 not fully applied this pass (one or both markers absent).
+

@@ -591,3 +591,64 @@ RESEARCH COMPLETE 2026-11-29.
 ## Sites that refused automated fetches
 
 *(Carried from the measured Casey research, handoff §2.3: CBC, all pages; gov.nu.ca. Facts sourced only there stay UNVERIFIED.)*
+
+## Entry 3 · 2026-12-01 · ULM Step 3, Stage 3A, bundles 1 and 2 (pointer entry)
+
+**Where the record is.** Step 3 runs in two stages (`DEC-1243` (a) and its addendum, PROVISIONAL): seven bundle research units, then
+Step 3 proper. Each bundle unit's merged file holds its own complete research record, in the form this folder's `README.md` asks for:
+every search string verbatim (marked by reader), the pages fetched with their dispositions, the fact-by-fact findings table with sources
+and standing, the CHANGES / ORNAMENT column, dead ends (QUERY, SOURCES or TOOL), open threads, documents wanted and refused sites.
+This entry points there rather than copying it, so that the record has one copy.
+
+| Bundle | Question set (row it researches) | File | Searches | Findings |
+|---|---|---|--:|--:|
+| 1 | The observing physics and the site's radio and geomagnetic position (`02.2_Step2_Amendment.md` row 226) | `City_Development_Passes/Mirny_Subnet/Kunlun/03.1_Step3_Bundle_1.md` | 95 | 50 |
+| 2 | The relay's form (row 227) | `City_Development_Passes/Mirny_Subnet/Kunlun/03.1_Step3_Bundle_2.md` | 89 | 56 |
+
+**Run:** 2026-12-01, session 5, three Opus readers per bundle, each researching independently (WebSearch and WebFetch only), then the
+T8 rounds and one merge writer. Round records: `City_Development_Passes/Mirny_Subnet/Kunlun/03.1b_T8_Rounds_Step3_Bundles.md`.
+**Entry 2's physics point** (the geomagnetic position from a recalled pole) was checked in bundle 1: see that file's findings on the
+dipole and the corrected geomagnetic latitude.
+
+## Entry 4 · 2026-12-01 · ULM Step 3, Stage 3A, bundle 3 (pointer entry)
+
+| Bundle | Question set (row it researches) | File | Searches | Findings |
+|---|---|---|--:|--:|
+| 3 | Supply (`02.2_Step2_Amendment.md` row 228, with the spine's rows 65 and 68, their supply parts) | `City_Development_Passes/Mirny_Subnet/Kunlun/03.1_Step3_Bundle_3.md` | 81 | 49 |
+
+Same form as Entry 3: the bundle file holds the full record (search strings verbatim by reader, pages and dispositions, findings with
+standing, dead ends, open threads, documents wanted, refused sites). Round record: `03.1b_T8_Rounds_Step3_Bundles.md`.
+
+## Entry 5 · 2026-12-01 · ULM Step 3, Stage 3A, bundle 4 (pointer entry)
+
+| Bundle | Question set (row it researches) | File | Searches | Findings |
+|---|---|---|--:|--:|
+| 4 | Site physics (`02.2_Step2_Amendment.md` row 229, with the spine's row 68, its verification parts) | `City_Development_Passes/Mirny_Subnet/Kunlun/03.1_Step3_Bundle_4.md` | 84 | 41 |
+
+Same form as Entry 3. Round record: `03.1b_T8_Rounds_Step3_Bundles.md`.
+
+## Entry 6 · 2026-12-01 · ULM Step 3, Stage 3A, bundle 5 (pointer entry)
+
+| Bundle | Question set (row it researches) | File | Searches | Findings |
+|---|---|---|--:|--:|
+| 5 | The Unrecognized Instrument, Step 3.6 (`02.2_Step2_Amendment.md` row 230, with the spine's rows 65 (its other parts) and 67) | `City_Development_Passes/Mirny_Subnet/Kunlun/03.1_Step3_Bundle_5.md` | 109 | 57 |
+
+Same form as Entry 3. Round record: `03.1b_T8_Rounds_Step3_Bundles.md`.
+
+## Entry 7 · 2026-12-01 · ULM Step 3, Stage 3A, bundle 6 (pointer entry)
+
+| Bundle | Question set (row it researches) | File | Searches | Findings |
+|---|---|---|--:|--:|
+| 6 | Checks and verification across the groups (`02.2_Step2_Amendment.md` row 231, its checks: diffusion, roots, unchecked pairs, a closure for the excluded category's safety, the UNVERIFIED lines) | `City_Development_Passes/Mirny_Subnet/Kunlun/03.1_Step3_Bundle_6.md` | 101 | 56 |
+
+Same form as Entry 3. Round record: `03.1b_T8_Rounds_Step3_Bundles.md`.
+
+## Entry 8 · 2026-12-01 · ULM Step 3, Stage 3A, bundle 7 (pointer entry)
+
+| Bundle | Question set (row it researches) | File | Searches | Findings |
+|---|---|---|--:|--:|
+| 7 | Deep cold and the archive (`02.2_Step2_Amendment.md` row 231, its other parts) | `City_Development_Passes/Mirny_Subnet/Kunlun/03.1_Step3_Bundle_7.md` | 96 | 54 |
+
+Same form as Entry 3. Round record: `03.1b_T8_Rounds_Step3_Bundles.md`. **Stage 3A totals:** seven bundle files, 659 searches logged
+verbatim (bundle 1: 95 · 2: 89 · 3: 81 · 4: 84 · 5: 109 · 6: 101 · 7: 96), 363 findings rows. Step 3 proper (Stage 3B) reads the seven
+files and writes `03_Research.md`; it runs no new search.

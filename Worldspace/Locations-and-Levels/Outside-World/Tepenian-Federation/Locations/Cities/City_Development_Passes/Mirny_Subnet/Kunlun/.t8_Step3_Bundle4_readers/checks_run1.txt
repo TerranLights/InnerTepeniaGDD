@@ -1,0 +1,27 @@
+quoted strings checked: 45 not found: 23
+  MISS: amendment row 19
+  MISS: barometric pressure
+  MISS: 574 hPa
+  MISS: 575 hPa
+  MISS: 580 hPa
+  MISS: relative humidity
+  MISS: compacted snow
+  MISS: snow foundation
+  MISS: snow compaction
+  MISS: Evaluation of snow mechanics in Dome A
+  MISS: Longevity of cryogenically stored seeds
+  MISS: Influence of persistent wind scour on the surface mass balance of Antarctica
+  MISS: the relative humidity is usually close to 100%
+  MISS: particularly when the wind is strong
+  MISS: slowest near the summit
+  MISS: a snow dune formed just below the ultrasonic sounder in January 2008
+  MISS: coldest place on Earth
+  MISS: raised footprint
+  MISS: January 2005 partly covered
+  MISS: usually close to 100%
+  MISS: up to about a meter a decade at the fastest pole
+  MISS: cancels much of the benefit
+  MISS: Dome A area
+03.1_Step3_Bundle_4.md British-form hits: [(257, 'vapourpressuretable_FritschenGay')]
+other-location name scan (names: line numbers): {'Kunlun': [1, 5, 23, 25, 26, 30, 40, 97, 138, 149, 177, 184, 195, 203, 415, 416, 418, 440], 'Dome Fuji': [211, 213, 216]}
+tower-name count: 0

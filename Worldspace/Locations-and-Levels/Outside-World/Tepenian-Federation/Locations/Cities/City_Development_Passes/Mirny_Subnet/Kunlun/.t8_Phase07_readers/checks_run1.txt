@@ -1,0 +1,24 @@
+quoted strings checked: 67 not found: 20
+  MISS: Phase 4 Q-2
+  MISS: Robot-Fabrication Megacorps of the Post-War Era
+  MISS: different seat on the rota
+  MISS: Post-War Era
+  MISS: DIFFERS in span
+  MISS: MATCHES as far as admitted
+  MISS: Order follows warmth, clock and closure
+  MISS: no one can be put out
+  MISS: guarantees
+  MISS: A third of the year
+  MISS: Through the deep polar night, its length unwritten
+  MISS: A different seat on the rota
+  MISS: Guarantees
+  MISS: Makes possible, never guarantees
+  MISS: Warmth allocated by agreement, and a record kept by no one's order
+  MISS: Agreements kept where no one can be put out
+  MISS: Order follows warmth, clock and closure
+  MISS: No majority to stand apart from
+  MISS: Every stock is a minority
+  MISS: A possibility, not a sited faction
+04_Phase_07_Order.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 18, 30, 40, 68, 70, 105, 225, 232, 238, 245, 247, 308, 370], 'Mirny': [18]}
+tower-name count: 0

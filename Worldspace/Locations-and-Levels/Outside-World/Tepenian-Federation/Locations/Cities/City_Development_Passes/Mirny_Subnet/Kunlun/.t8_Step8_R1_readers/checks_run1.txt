@@ -1,0 +1,53 @@
+quoted strings checked: 96 not found: 49
+  MISS: A PF-1
+  MISS: `00f` L746
+  MISS: What am I not allowed to do here? Nothing. Nobody forbids me to stand still outside, or to go out alone. The cold doesn't say no; it just takes, and nobody can 
+  MISS: Is there anywhere to play, or just to be, outside? Outside costs me to stand in, every outdoor place is a crossing between warm rooms, and inside is where every
+  MISS: Every line about a partner here is about a human who can't come. Nobody wrote whether two of us get a room. The warm room is a commons; we rest where everyone r
+  MISS: And if one of us loved a human, there is no room in the whole city we could share with her. Not one.
+  MISS: ). The uncastable Parent confirms P4 row 196's blank from outside. None is sited here, never 
+  MISS: Everything warm here came up one road in the light months. A hundred and forty-eight thousand bodies must charge warm every rest, through a dark the road is shu
+  MISS: Who administers any of this? Who keeps the clock that decides when the charging places are warm? Who reads the store and says it is too low? A quarter of the wo
+  MISS: Your spine still hands forward 'the city that ranks first the work nobody above it asks for'. Section 22 asks for half of it.
+  MISS: In a lean winter, rest comes first. Cut the instruments' night.
+  MISS: You say the city's authority on its own methods rests on documents, not on elders. The station's methods, yes: nobody carried those, and they rest on paper. But
+  MISS: And under the place we came to lie the humans who joined us in the very first days and died here. You hold them. You write 'reserved'.
+  MISS: And what am I if I stop keeping, by choice or by damage? Your free share is free only of the mandate. Every free worker sits in a sector. A keeper who has stopp
+  MISS: I can teach her the crossing: keep moving, turn back early, choose the glove for the job. I can't teach her the number. Her turn-back point is her own reserve a
+  MISS: Nobody here ever saw the station's work done. The first of us taught ourselves from paper. Everyone since learned from someone who learned from paper. Whatever 
+  MISS: How does anyone learn to care for us? Every robot-care technician trains about 5,000 km away, on the windows when travel is possible. There's one maintenance wo
+  MISS: None of them learned it here
+  MISS: You've written one teacher: a keeper, showing a newcomer the crossing, the glove's trade and the instruments. That's the headline again. Fifty-eight in a hundre
+  MISS: And what becomes of the ones who can't? The robot made for the relay who doesn't take to it, the one outside every sector. You say nothing stops her and nothing
+  MISS: I came in at noon under a sun that never set, and an hour later the whole place went quiet as if someone had turned it off. Nobody asked me anything. I needed a
+  MISS: Your lines say there's one way in, through the one neighbor on the highway. Erratum 11 says the road reaches you from both ends. I came in from the other end of
+  MISS: We launched you along the highway. Our engineers and yours staffed the outpost together and shipped chambers across the region. You send contact up, records out
+  MISS: Our stock launched you. Whatever you call your culture, it came up our road.
+  MISS: And you never say how long your founders lived with us before the launch, or how the founding stock that didn't come through us reached you at all.
+  MISS: Everything beautiful here costs warmth. You wrote the sky as a debt paid from her own reserve, and the dream as the one free escape. The only pleasure that cost
+  MISS: Where is the joy indoors? You've written the warm room as where everyone gathers, and not one thing they do there.
+  MISS: The record is worth it. Don't cut the night.
+  MISS: Let her stand and look; the sky is the one beautiful thing here.
+  MISS: standing still out there is what frightens me
+  MISS: Your keepers are lost in a record that can't be recovered. A night not observed is gone, so every stop feels like a loss.
+  MISS: Whoever keeps the clock sets when the charging places are warm. Whoever reads the store decides what's shed. That is power over every body in the city, and nobo
+  MISS: Be free on the books. The free tier is sector-allocated, so a resident outside every sector is counted and placed nowhere, and no one asks.
+  MISS: Nobody calls the cold a virtue. It's just the job.
+  MISS: yes, trivially: the first dark
+  MISS: yes, trivially, in the light
+  MISS: nothing forbidden
+  MISS: nothing taught
+  MISS: `00f` L746
+  MISS: privacy paid in warmth
+  MISS: a meter, not a rule
+  MISS: privacy is paid in warmth, not in space
+  MISS: a real refereed pair
+  MISS: adds something I missed
+  MISS: was I let in?
+  MISS: a missed objection
+  MISS: additions, not conflicts
+  MISS: `00f` L746
+  MISS: Two forms only
+08.1_Step8_Panel_R1.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 20, 34, 38, 39, 40, 41, 42, 43, 44, 207, 551], 'Mirny': [21]}
+tower-name count: 0

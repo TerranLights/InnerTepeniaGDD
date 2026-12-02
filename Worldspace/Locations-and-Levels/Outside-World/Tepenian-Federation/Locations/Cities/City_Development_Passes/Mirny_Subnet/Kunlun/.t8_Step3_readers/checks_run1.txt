@@ -1,0 +1,5 @@
+quoted strings checked: 4 not found: 1
+  MISS: B2 F12
+03_Research.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 5, 18, 26, 29, 30, 33, 34, 35, 36, 37, 38, 39, 59, 75, 78, 89, 91, 98, 99, 100, 101, 105, 114, 132, 142, 177, 189, 195, 201, 202, 205, 208, 212, 218, 270, 272, 276, 277, 279, 283, 299, 415, 418, 498, 502, 505, 509, 510, 511, 556, 557, 600, 610, 613]}
+tower-name count: 0

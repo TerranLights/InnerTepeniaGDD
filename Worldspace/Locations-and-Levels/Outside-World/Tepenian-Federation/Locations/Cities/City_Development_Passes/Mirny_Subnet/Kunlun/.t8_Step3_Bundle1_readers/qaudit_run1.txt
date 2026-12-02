@@ -1,0 +1,33 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8389   chars: 166,593,916
+files audited: 03.1_Step3_Bundle_1.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 7
+NOT FOUND in corpus: 7
+  of those, in TABLE CELLS : 5
+  of those, in PROSE       : 2
+
+  [03.1_Step3_Bundle_1.md:272]           names a contradiction settled at the narrower reading (see
+  [03.1_Step3_Bundle_1.md:314]  [CELL]  means encircled by the ring. entry 7's reading that the dome lies deeper inside the cap than any modeled node is not supported in 
+  [03.1_Step3_Bundle_1.md:489]           near the cusp latitude, encircled by the auroral ring
+  [03.1_Step3_Bundle_1.md:596]  [CELL]  (withdrawn in round 3: (a) a is right) dipole
+  [03.1_Step3_Bundle_1.md:596]  [CELL]  (round 3: (c), leaning to a) both figures; corrected for the cap, oval and cusp
+  [03.1_Step3_Bundle_1.md:596]  [CELL]  not written (rows 36-38; q-1, q-2) the reading that claims least and fits the union: the dipole figure is verified; the corrected 
+  [03.1_Step3_Bundle_1.md:611]  [CELL]  unsourced (round 3) written in c's divergences not written
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

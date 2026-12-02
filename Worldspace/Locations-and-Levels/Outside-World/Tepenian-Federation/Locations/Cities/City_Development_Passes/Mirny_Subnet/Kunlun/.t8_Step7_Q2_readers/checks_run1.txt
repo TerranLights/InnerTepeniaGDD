@@ -1,0 +1,17 @@
+quoted strings checked: 130 not found: 13
+  MISS: 'A city of science first' describes the city's identity and function, not most residents' days
+  MISS: no manufacturing
+  MISS: ; P7 L234, 
+  MISS: . *Corrected statement:* 
+  MISS: . *Corrected statement:* 
+  MISS: through the closure, whose length is unwritten (Phase 5 row 16; Phase 7 row 40), inside a polar night of about 131 days
+  MISS: . *Corrected statement:* 
+  MISS: . *Corrected statement:* 
+  MISS: true of any polar station
+  MISS: altitude-legacy medical infrastructure / facility maintenance
+  MISS: a narrowing
+  MISS: each arrives somewhere named
+  MISS: MATCHES in substance, except L15
+07.1_Step7_Gates_Q2.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 16, 26, 30, 33, 34, 35, 36, 37, 38, 39, 79, 182, 345, 387, 431], 'Mirny': [16, 387]}
+tower-name count: 0

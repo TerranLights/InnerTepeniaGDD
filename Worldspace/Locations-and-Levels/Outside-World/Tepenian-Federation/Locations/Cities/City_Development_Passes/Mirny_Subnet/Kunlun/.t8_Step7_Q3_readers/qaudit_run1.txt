@@ -1,0 +1,48 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8441   chars: 167,747,987
+files audited: 07.1_Step7_Gates_Q3.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 35
+NOT FOUND in corpus: 22
+  of those, in TABLE CELLS : 9
+  of those, in PROSE       : 13
+
+  [07.1_Step7_Gates_Q3.md:100]  [CELL]  (30.2%) against astronomy's 41.9% by headcount; the keepers called
+  [07.1_Step7_Gates_Q3.md:244]  [CELL]  and sp. l139 (capitals) not listed while sp. l138 (lower case) is; 06 l163
+  [07.1_Step7_Gates_Q3.md:245]  [CELL]  (sa 8 row 26); p4 l378 (row 193) and p9 l395 (row 87)
+  [07.1_Step7_Gates_Q3.md:326]  [CELL]  (p4 l22, dr-140 item 4) - flag , already filed (b2 q-6; sa 1 row 77, 05 l135); recommended wording
+  [07.1_Step7_Gates_Q3.md:404]           p10 l361 (row 175): the core rooms hold
+  [07.1_Step7_Gates_Q3.md:605]           held: three provisional wordings (p3 l151-152, p3 q-7; dec-1317)
+  [07.1_Step7_Gates_Q3.md:609]           ), l344 (req-4). proposed: s-1's written view
+  [07.1_Step7_Gates_Q3.md:610]           q-6 marked answered by req-4 except the choice; hf 101 reads
+  [07.1_Step7_Gates_Q3.md:611]           the axis cell held in three wordings, not departed from
+  [07.1_Step7_Gates_Q3.md:613]           rows 83 and 170 hold it unsettled; rows 84 and 119 carry the condition once the made-night wording (e-7) is applied
+  [07.1_Step7_Gates_Q3.md:622]           upkeep is the largest work outside the observatory's sectors
+  [07.1_Step7_Gates_Q3.md:630]           each resident dreams alone while she charges, at the hour her clock sets
+  [07.1_Step7_Gates_Q3.md:637]           the city has no kitchen; its sustenance is a store and a handling trade
+  [07.1_Step7_Gates_Q3.md:650]           the closure's season is canon (sa 1 row 56); its length and the store's form are provisional
+  [07.1_Step7_Gates_Q3.md:656]           a warm room beside the reserve where those near it go if warmth fails; how many is unwritten
+  [07.1_Step7_Gates_Q3.md:658]           a place where residents send and receive outward messages through the relay; how many is unwritten
+  [07.1_Step7_Gates_Q3.md:660]           mandate 26.2% (38,883) / free 43.6% (64,805), on 148,497
+  [07.1_Step7_Gates_Q3.md:691]  [CELL]  until ruled (e-1). when ruling, give phase 3 a wording other than phase 10's own
+  [07.1_Step7_Gates_Q3.md:695]  [CELL]  the reopening is her way out; whether membership outlasts leaving is not written
+  [07.1_Step7_Gates_Q3.md:705]  [CELL]  at p4 row 149 (l305), p9 rows 38 (l225) and 58 (l255), p10 rows 81 (l244) and 280 (l476); p4 rows 164, 167 (l328-331, the labor se
+  [07.1_Step7_Gates_Q3.md:706]  [CELL]  at p4 l378 (row 193) and p9 l395 (row 87), and
+  [07.1_Step7_Gates_Q3.md:792]  [CELL]  from phase 3's row; only the stale self-report fixed three held wordings three held wordings three held wordings, the choice the d
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

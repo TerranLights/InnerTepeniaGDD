@@ -1,0 +1,83 @@
+quoted strings checked: 101 not found: 79
+  MISS: Difference Engine
+  MISS: central to the fundamental operation
+  MISS: Amateur Telescope Making
+  MISS: Tacit Knowledge, Weapons Design, and the Uninvention of Nuclear Weapons
+  MISS: Lost Knowledge Regained
+  MISS: historically informed performance
+  MISS: System A
+  MISS: System B
+  MISS: drawings on file
+  MISS: once FITS always FITS
+  MISS: no technology needed
+  MISS: knowledge loss
+  MISS: Situated Learning
+  MISS: did not lose the recipe
+  MISS: did complicate the task
+  MISS: once FITS, always FITS
+  MISS: continued by others ever since
+  MISS: did not lose the recipe
+  MISS: did complicate the task
+  MISS: insufficiently detailed to serve as manufacturing drawings
+  MISS: The completed machine works as Babbage intended.
+  MISS: all possible latitude in exercising his mechanical ingenuity
+  MISS: caused a division
+  MISS: probably the longest research program ever
+  MISS: and practical experimentation
+  MISS: several translations and interpretations
+  MISS: incomplete, and they contain considerable gaps
+  MISS: resides in the minds of the workers
+  MISS: to gain a better understanding of how the engine was designed and worked
+  MISS: a group of volunteers, started with repairing and restoring the instrument
+  MISS: expensive upkeep and less-than-ideal location
+  MISS: once FITS, always FITS
+  MISS: is essential to understanding the scanned imagery
+  MISS: over ~100 year time scales
+  MISS: the most permanent markers, records, and other passive institutional controls practicable
+  MISS: interpretable for 10,000 years
+  MISS: multiple levels of complexity within individual messages
+  MISS: relay system
+  MISS: every few generations
+  MISS: would remain below freezing
+  MISS: no technology needed
+  MISS: any user of the state of the instrument and whether there have been any problems or irregularities
+  MISS: cannot be reconstructed in detail some time afterwards
+  MISS: was discontinued for 124 years
+  MISS: due to prolonged warfare
+  MISS: simple and low-risk tasks that are nonetheless productive and necessary
+  MISS: hidden secrets of the place, that only a handful of people are across
+  MISS: more efficient and effective
+  MISS: a well-defined and continuously evolving training plan for new staff
+  MISS: millions
+  MISS: at least 15 generations
+  MISS: continued by others ever since
+  MISS: one of Alaska's longest and most unique climatological time series
+  MISS: employs just a single full-time developer
+  MISS: $100,000 a year for the next three years
+  MISS: hodgepodge
+  MISS: One more year
+  MISS: diaries and chronicles dating back to the 9th century
+  MISS: March temperature estimate
+  MISS: inaccessible by rail and road
+  MISS: transported by plane or boat
+  MISS: unreasonably inaccessible
+  MISS: with or without roads
+  MISS: ice cellars dug into the perennially frozen ground
+  MISS: are required
+  MISS: passive heat transfer to keep the ground cold
+  MISS: a scheduled re-doing
+  MISS: a keeping embedded in a recurring act
+  MISS: a record kept as a by-product of an unrelated interest
+  MISS: fifteen generations
+  MISS: family custom
+  MISS: atomic priesthood
+  MISS: documentation incomplete
+  MISS: count 1 until checked
+  MISS: a carrier done for its own sake
+  MISS: count 1 until checked
+  MISS: remade from few records
+  MISS: the page implies, without stating
+  MISS: One more year
+03.1_Step3_Bundle_5.md British-form hits: [(186, 'cancelled'), (249, 'analyses'), (308, 'centre')]
+other-location name scan (names: line numbers): {'Kunlun': [1, 22, 24, 25, 342, 384, 387, 400, 407, 411, 414, 422, 425, 429, 433, 438, 440, 441, 445, 451, 454, 455, 456, 459, 465, 467, 578, 604, 607, 610, 612, 613, 637]}
+tower-name count: 0

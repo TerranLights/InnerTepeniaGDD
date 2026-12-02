@@ -1,0 +1,33 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8437   chars: 167,656,145
+files audited: 06_Differentiation.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 8
+NOT FOUND in corpus: 7
+  of those, in TABLE CELLS : 7
+  of those, in PROSE       : 0
+
+  [06_Differentiation.md:281]  [CELL]  to step 7's wording watch), l192 agrees: the cell does not use
+  [06_Differentiation.md:302]  [CELL]  substitutes 3 and 4 in-run; 1 after the pass; 2 at the terminal check
+  [06_Differentiation.md:313]  [CELL]  substitutes 3 and 4 in-run; 1 after the pass; 2 at the terminal check
+  [06_Differentiation.md:315]  [CELL]  no admitted line defines it. what is meant read it as
+  [06_Differentiation.md:402]  [CELL]  the clock's hour and what is left of one's reserve
+  [06_Differentiation.md:414]  [CELL]  late august, a level falling: the coldest month at the dark's end (the store provisional) p3 l306-308 checked
+  [06_Differentiation.md:417]  [CELL]  may be lifted sa l126 (row 68) checked
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

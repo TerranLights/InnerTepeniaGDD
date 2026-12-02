@@ -1,0 +1,38 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8401   chars: 166,852,656
+files audited: 04_Phase_05_Relation_and_Geometry.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 21
+NOT FOUND in corpus: 12
+  of those, in TABLE CELLS : 11
+  of those, in PROSE       : 1
+
+  [04_Phase_05_Relation_and_Geometry.md:89]  [CELL]  routed to the terminal check csr l113-115 differs in disposition ( m-159 ; entry 10 l512-539): the tie (road, faith) is relation; 
+  [04_Phase_05_Relation_and_Geometry.md:175]  [CELL]  is a label; its content is game material, reserved (contract rf-8) strong, scientific/social (nc); the outpost developer-confirmed
+  [04_Phase_05_Relation_and_Geometry.md:177]  [CELL]  kunlun reaches its subnet's network through relay hardware at the hub
+  [04_Phase_05_Relation_and_Geometry.md:179]  [CELL]  is not carried: the cores are research begun with the city and carried on, never a tradition from the station (step 1 row 29; dr-2
+  [04_Phase_05_Relation_and_Geometry.md:198]  [CELL]  spec l203); the ports sea freight crosses (unwritten); the users of the relay and of the booked observing (
+  [04_Phase_05_Relation_and_Geometry.md:400]  [CELL]  as the working axis, because it claims no supplier and no belief
+  [04_Phase_05_Relation_and_Geometry.md:412]  [CELL]  caller (the ruler) cover their positions (r3 c: a, b, c on the child; a, b on the ruler) leave both blank (as written, the narrowe
+  [04_Phase_05_Relation_and_Geometry.md:413]  [CELL]  is neither. (r3 c: b) hand the tie as a place-relation to phase 6 (relation only), and list its content under
+  [04_Phase_05_Relation_and_Geometry.md:462]           names a round 3 reader who found the passage at source, or
+  [04_Phase_05_Relation_and_Geometry.md:520]  [CELL]  none calls it a supplier of anything material
+  [04_Phase_05_Relation_and_Geometry.md:522]  [CELL]  ) not carried: the brief bars the other place's character kept as a shared trait kunlun's own status only; the other place's not c
+  [04_Phase_05_Relation_and_Geometry.md:535]  [CELL]  the city's road to the sea runs out of its subnet
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

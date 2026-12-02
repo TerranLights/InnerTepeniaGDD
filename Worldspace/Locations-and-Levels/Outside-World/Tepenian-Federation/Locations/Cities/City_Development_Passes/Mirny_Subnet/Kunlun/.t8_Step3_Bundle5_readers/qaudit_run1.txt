@@ -1,0 +1,54 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8389   chars: 166,609,931
+files audited: 03.1_Step3_Bundle_5.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 29
+NOT FOUND in corpus: 28
+  of those, in TABLE CELLS : 27
+  of those, in PROSE       : 1
+
+  [03.1_Step3_Bundle_5.md:84]  [CELL]  tacit knowledge, weapons design, and the uninvention of nuclear weapons
+  [03.1_Step3_Bundle_5.md:323]  [CELL]  insufficiently detailed to serve as manufacturing drawings
+  [03.1_Step3_Bundle_5.md:323]  [CELL]  the completed machine works as babbage intended
+  [03.1_Step3_Bundle_5.md:325]  [CELL]  all possible latitude in exercising his mechanical ingenuity
+  [03.1_Step3_Bundle_5.md:336]  [CELL]  and its tooling was destroyed; the engine was the exception, with about twenty volumes and recorded interviews kept. decades later
+  [03.1_Step3_Bundle_5.md:339]  [CELL]  a group of volunteers, started with repairing and restoring the instrument
+  [03.1_Step3_Bundle_5.md:344]  [CELL]  is essential to understanding the scanned imagery
+  [03.1_Step3_Bundle_5.md:347]  [CELL]  the most permanent markers, records, and other passive institutional controls practicable
+  [03.1_Step3_Bundle_5.md:347]  [CELL]  multiple levels of complexity within individual messages
+  [03.1_Step3_Bundle_5.md:347]  [CELL]  with yearly rituals (a snippet says it was never adopted) p52 (1993-11); p53 (2002-07-01); p54 (2022-04-19) verified (the frame an
+  [03.1_Step3_Bundle_5.md:348]  [CELL]  it carries a guide to decoding the data, readable without technology, in five languages p56 one source (
+  [03.1_Step3_Bundle_5.md:352]  [CELL]  any user of the state of the instrument and whether there have been any problems or irregularities
+  [03.1_Step3_Bundle_5.md:352]  [CELL]  cannot be reconstructed in detail some time afterwards
+  [03.1_Step3_Bundle_5.md:353]  [CELL]  and revived in 1585 p62 (2013-09-10); p63; p64 verified (skill transfer); one source (age bands; the 124-year halt)
+  [03.1_Step3_Bundle_5.md:354]  [CELL]  simple and low-risk tasks that are nonetheless productive and necessary
+  [03.1_Step3_Bundle_5.md:355]  [CELL]  hidden secrets of the place, that only a handful of people are across
+  [03.1_Step3_Bundle_5.md:356]  [CELL]  a well-defined and continuously evolving training plan for new staff
+  [03.1_Step3_Bundle_5.md:362]  [CELL]  one of alaska's longest and most unique climatological time series
+  [03.1_Step3_Bundle_5.md:366]  [CELL]  ) and 2,000 in donations the year before; volunteers: eleven (one source) or three core programmers (the other); an industry fund 
+  [03.1_Step3_Bundle_5.md:368]  [CELL]  of short-term grants; a 1964 gap after funding cuts; resistance to transfer in the 1970s
+  [03.1_Step3_Bundle_5.md:369]  [CELL]  diaries and chronicles dating back to the 9th century
+  [03.1_Step3_Bundle_5.md:370]  [CELL]  a move was approved in 1974 (56.6%), a site chosen in 1976 (53.2%), the bonds refused in 1978 ( 966 million) and 1982 ( 2.8 billio
+  [03.1_Step3_Bundle_5.md:370]  [CELL]  a road north was abandoned in 2016 on cost, the governor saying the communities are interconnected
+  [03.1_Step3_Bundle_5.md:370]  [CELL]  p96 (2025-08-27); p99; p100 (2016-12-16) verified sp. rows 29, 60, cf-8; am. row 47 (
+  [03.1_Step3_Bundle_5.md:376]  [CELL]  ice cellars dug into the perennially frozen ground
+  [03.1_Step3_Bundle_5.md:376]  [CELL]  to have one; warming has filled cellars with meltwater and collapsed some; thermosiphons
+  [03.1_Step3_Bundle_5.md:453]           a record kept as a by-product of an unrelated interest
+  [03.1_Step3_Bundle_5.md:695]  [CELL]  (p62); in round 3: the halt governs 124-year halt after 1462, revived 1585 (p64) renewed every twenty years with a recorded 124-ye
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

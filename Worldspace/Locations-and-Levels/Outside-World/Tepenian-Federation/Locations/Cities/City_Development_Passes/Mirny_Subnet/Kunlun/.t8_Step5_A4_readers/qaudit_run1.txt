@@ -1,0 +1,53 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8431   chars: 167,579,832
+files audited: 05_Reconciliation.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 32
+NOT FOUND in corpus: 27
+  of those, in TABLE CELLS : 26
+  of those, in PROSE       : 1
+
+  [05_Reconciliation.md:10]           are the three stage a bundles ( 05.1 step5 bundle 1.md to 3.md )
+  [05_Reconciliation.md:103]  [CELL]  (spec l11, l179; cf-6) against no lineage reconciled
+  [05_Reconciliation.md:107]  [CELL]  formed in a predominantly x population, considered x
+  [05_Reconciliation.md:143]  [CELL]  reconciled: taught by leading, never by sanction; two wording defects: p7 row 66 to
+  [05_Reconciliation.md:171]  [CELL]  holds only as the texture every resident's day shares (dressing, the crossing, warm rest) and as
+  [05_Reconciliation.md:181]  [CELL]  without the rest of canon's clause, so as not to rule a monument out) against b2 dk 29, b3 dk 17, b3 c8 and b3 sf-1 leg c (canon's
+  [05_Reconciliation.md:181]  [CELL]  reconciled; disagreement recorded canon's clause is about the ban; a monument is a separate held object ( dr-148 item 1). split: s
+  [05_Reconciliation.md:181]  [CELL]  until the developer rules, b1's shorter wording stands on the three datasheets ( 6 rows 13, 68, 89); the recommended answer is can
+  [05_Reconciliation.md:243]  [CELL]  the fault-mender goes out first, before morning, on her own reserve
+  [05_Reconciliation.md:244]  [CELL]  the hand who will not wait out the set-down, corrected by the cold
+  [05_Reconciliation.md:247]  [CELL]  the keeper who will not let a series change its method, so an instrument is kept past its use
+  [05_Reconciliation.md:248]  [CELL]  a resident who carries word between crews on two clocks
+  [05_Reconciliation.md:250]  [CELL]  the keeper who shows residents outside astronomy what the instruments saw
+  [05_Reconciliation.md:251]  [CELL]  the second reader and the morning certifier, who mark the gaps
+  [05_Reconciliation.md:253]  [CELL]  inside a work team in the sealed dark, the conciliator; scoped to a team, never the city
+  [05_Reconciliation.md:254]  [CELL]  the archive reader, who looks for what later entries covered
+  [05_Reconciliation.md:255]  [CELL]  the hand whose dig meets something set down long ago
+  [05_Reconciliation.md:499]  [CELL]  and one way in (p3 rows 71, 103-104, 174; p4 rows 131, 142); the closure's
+  [05_Reconciliation.md:499]  [CELL]  tags (p3 row 136; p4 rows 100, 143, 176, 208); p3 row 69's basis
+  [05_Reconciliation.md:499]  [CELL]  (p3 row 145; p4 row 83); p3 row 129 (burial timing); p6 row 87 (
+  [05_Reconciliation.md:499]  [CELL]  ); p7 row 66 and p9 row 35; p10 null row 446's reason; ph2 row 107's
+  [05_Reconciliation.md:514]  [CELL]  about 6 cm on the spec's figure, up to about 8 cm on a comparable
+  [05_Reconciliation.md:515]  [CELL]  about 58 in 100 residents are not in astronomy; upkeep, the crossing and warm rest are the texture every resident's day shares
+  [05_Reconciliation.md:517]  [CELL]  but the roster is a working copy outside the ratified roots. is the placement ratified write it as
+  [05_Reconciliation.md:518]  [CELL]  scoped to the ban yes, scoped to the ban, with
+  [05_Reconciliation.md:518]  [CELL]  beside it ( dr-148 item 1), so no monument is ruled out; until you rule, bundle 1's shorter wording (
+  [05_Reconciliation.md:609]  [CELL]  (a) in round 3 only as p7 q-6's other branch
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

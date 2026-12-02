@@ -1,0 +1,34 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8404   chars: 166,906,703
+files audited: 04_Phase_06_Meaning.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 15
+NOT FOUND in corpus: 8
+  of those, in TABLE CELLS : 7
+  of those, in PROSE       : 1
+
+  [04_Phase_06_Meaning.md:16]           entry 1. the faith of the faith-research folder is written
+  [04_Phase_06_Meaning.md:164]  [CELL]  it is kept by the clock, an agreement rather than a sky, and must be kept
+  [04_Phase_06_Meaning.md:212]  [CELL]  (l205): the religion as a whole has no single home, and different denominations have different strongholds (l207-209); the strongh
+  [04_Phase_06_Meaning.md:318]  [CELL]  keeping without an order, and a grave no living human can reach
+  [04_Phase_06_Meaning.md:435]  [CELL]  keeping without an order, and a grave no living human can reach
+  [04_Phase_06_Meaning.md:563]  [CELL]  the gap simply found later nothing written marks a gap
+  [04_Phase_06_Meaning.md:564]  [CELL]  neither a memorial nor its absence is written as a choice
+  [04_Phase_06_Meaning.md:568]  [CELL]  keeping without an order, and a grave no living human can reach
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

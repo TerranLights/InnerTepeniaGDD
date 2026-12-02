@@ -1,0 +1,28 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8434   chars: 167,614,870
+files audited: 05.2_Step5_StageB_ReadLast_Check.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 7
+NOT FOUND in corpus: 2
+  of those, in TABLE CELLS : 2
+  of those, in PROSE       : 0
+
+  [05.2_Step5_StageB_ReadLast_Check.md:147]  [CELL]  smell; cold, thin, no moisture) p3 l96 (the smell gap is physical); p9 row 47; sp. row 6; sa 1 row 22; p8 row 93 (no exposed rock)
+  [05.2_Step5_StageB_ReadLast_Check.md:257]  [CELL]  for the census only; residents drawn by the function; no continuous tradition ( dr-25 ; dr-52 item 1); maker and made hold no kins
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

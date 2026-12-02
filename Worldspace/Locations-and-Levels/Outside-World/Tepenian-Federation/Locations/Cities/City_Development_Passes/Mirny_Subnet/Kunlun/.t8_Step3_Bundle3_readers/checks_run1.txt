@@ -1,0 +1,31 @@
+quoted strings checked: 51 not found: 27
+  MISS: spine RF-5
+  MISS: spine RF-8
+  MISS: lowest wind speed
+  MISS: Design and development of infrastructure of the Dome A Kunlun Station
+  MISS: deep ice pits where such disposal is the only practicable option
+  MISS: shall be removed from the Antarctic Treaty area
+  MISS: meters-thick soft snow
+  MISS: no airfield, future plan
+  MISS: Heating is produced by cogeneration
+  MISS: one of the least windy places on Earth
+  MISS: too cold for the anemometers to work properly
+  MISS: The local wind speed is very slow, thus preventing the effective use of wind turbines
+  MISS: no airfield, future plan
+  MISS: no one is on site except for about a month in summer
+  MISS: low in the measured months; winter measured once
+  MISS: lowest wind reported from any site on earth
+  MISS: first in human history
+  MISS: 80 °C above ambient
+  MISS: substitution under shortfall
+  MISS: a ~4,900 ft runway at the site's airport
+  MISS: first takeoff and landing
+  MISS: only practicable option
+  MISS: no airfield
+  MISS: Apr–Sep
+  MISS: spine L100
+  MISS: both papers
+  MISS: snippet only
+03.1_Step3_Bundle_3.md British-form hits: [(308, 'organisation')]
+other-location name scan (names: line numbers): {'Kunlun': [1, 5, 28, 30, 31, 46, 89, 103, 118, 130, 157, 160, 162, 166, 201, 203, 205, 207, 208, 324, 344, 348, 351, 370, 403, 404, 408, 414, 416, 418, 427, 430, 441, 561, 565, 578, 584, 600], 'Zhongshan': [105, 157, 162], 'Concordia': [128, 129, 131, 156, 159, 236, 237, 313]}
+tower-name count: 0

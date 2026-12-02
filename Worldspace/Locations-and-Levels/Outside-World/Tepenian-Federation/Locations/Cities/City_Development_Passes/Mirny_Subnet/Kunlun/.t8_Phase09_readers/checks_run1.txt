@@ -1,0 +1,22 @@
+quoted strings checked: 70 not found: 18
+  MISS: none new, carried
+  MISS: the likeliest made-here layer
+  MISS: no stock can be the default
+  MISS: newcomers become locals in time
+  MISS: long-time residents and newcomers
+  MISS: residents help each other
+  MISS: humans are welcome
+  MISS: humans are resented
+  MISS: robots and humans get along
+  MISS: carried through one closure
+  MISS: the likeliest made-here layer
+  MISS: not a rank
+  MISS: a resident's standing is how many darks she has shared
+  MISS: not a rank
+  MISS: Wintered together, sorted by clock
+  MISS: Who wintered together, not who came from where
+  MISS: One kind, sorted by warmth: inside at the closure, on or off the city's clock
+  MISS: a city of science first with a genuine devout minority, *not* itself a religious city
+04_Phase_09_Populations.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 5, 69, 117, 169, 233, 239, 365, 455, 474]}
+tower-name count: 0

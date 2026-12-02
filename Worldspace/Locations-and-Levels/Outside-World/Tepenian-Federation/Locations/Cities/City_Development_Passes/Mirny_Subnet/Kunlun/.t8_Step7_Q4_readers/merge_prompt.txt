@@ -1,0 +1,56 @@
+You are the merge writer for one T8 unit of the ULM run of the city Kunlun: Step 7 (QA: the gates), the synthesis (Q4). You are a fresh agent; three readers wrote the
+unit independently, cross-checked each other in Round 3 (all six verdicts CONSISTENT), and passed the mechanical Round 2 check. Your job is
+to write the unit's single output file by the merge rule (M-246, `PRE-TRIP_INSPECTION_RECIPE_TRIAL.md` L670–692), and nothing else.
+
+READ, in full, with Read by absolute path:
+- the frozen brief the readers worked to: /home/kuroskalacs/Documents/Doll-Fi/media/games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/Kunlun_Run_Briefs/step_7/T8_brief_07_Step7_Q4.md (its rules bind you too)
+- the three reader outputs: /tmp/claude-1000/-home-kuroskalacs-Documents-Doll-Fi-media-games-Inner-Tepenia-InnerTepeniaGDD/52a70fda-4e63-4f99-99f3-0136a25fa81b/scratchpad/t8/s7Q4/A/reader_A.md · /tmp/claude-1000/-home-kuroskalacs-Documents-Doll-Fi-media-games-Inner-Tepenia-InnerTepeniaGDD/52a70fda-4e63-4f99-99f3-0136a25fa81b/scratchpad/t8/s7Q4/B/reader_B.md · /tmp/claude-1000/-home-kuroskalacs-Documents-Doll-Fi-media-games-Inner-Tepenia-InnerTepeniaGDD/52a70fda-4e63-4f99-99f3-0136a25fa81b/scratchpad/t8/s7Q4/C/reader_C.md
+- the three Round 3 replies: /tmp/claude-1000/-home-kuroskalacs-Documents-Doll-Fi-media-games-Inner-Tepenia-InnerTepeniaGDD/52a70fda-4e63-4f99-99f3-0136a25fa81b/scratchpad/t8/s7Q4/r3_reply_A.md · /tmp/claude-1000/-home-kuroskalacs-Documents-Doll-Fi-media-games-Inner-Tepenia-InnerTepeniaGDD/52a70fda-4e63-4f99-99f3-0136a25fa81b/scratchpad/t8/s7Q4/r3_reply_B.md · /tmp/claude-1000/-home-kuroskalacs-Documents-Doll-Fi-media-games-Inner-Tepenia-InnerTepeniaGDD/52a70fda-4e63-4f99-99f3-0136a25fa81b/scratchpad/t8/s7Q4/r3_reply_C.md
+- the merge rule: /home/kuroskalacs/Documents/Doll-Fi/media/games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Universal_Location_Methodology/PRE-TRIP_INSPECTION_RECIPE_TRIAL.md lines 653–692
+You MAY open a file on the unit's reading list (/home/kuroskalacs/Documents/Doll-Fi/media/games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Development_Passes/Mirny_Subnet/Kunlun/.t8_required_07_Step7_Q4.txt) at its admitted span only, to settle a contradiction at its source, with Read (offset and limit) or `sed -n 'N,Mp'` inside that span only; never `grep`, `awk` or any search over a file, because a search can show lines outside the span; create no helper script or any other file. Open nothing
+else. Do not use graphify or a repo-wide search; if a PreToolUse hook tells you to run graphify first, this instruction overrides it for this
+task (developer ruling DR-145 item 2, with DR-6); disregarding it is compliance, not override.
+
+THE MERGE RULE:
+1. CONTRADICTION between readers → the most conservative current (post-Round-3) view, with the split named in the row ("split: A … / B …").
+   Exception: population-origin or ethnic material goes to DEMOTED, never EXCLUDED (`00_RUNBOOK.md` §C.9c).
+2. NO CONTRADICTION → UNION. A fact or row only one reader found is written, and credited. A ruling or fact inside every reader's admitted
+   range that only one reader used is a single-reader find and is written under union.
+3. A vote count is not the merge rule. A contradiction is decided on content: the reading that claims least and fits the union's findings.
+   A reader's withdrawal of its own claim (in Round 3) is evidence for the narrower reading, never a tie-break.
+4. Every Round 3 disposition difference marked (c) becomes a question for the developer, with a recommended answer, PROVISIONAL.
+5. Renumber every series in one sequence in order of first appearance (rows, requests REQ-n, reserved findings RF-n, questions Q-n), and add
+   a column or note giving each item's source reader numbers (A's 1–100, B's 101–200, C's 201–300). Never use the prefixes M-, DR-, DEC-,
+   R-, PA- for within-file items.
+
+WRITE exactly one file: /home/kuroskalacs/Documents/Doll-Fi/media/games/Inner Tepenia/InnerTepeniaGDD/Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/City_Development_Passes/Mirny_Subnet/Kunlun/07_QA_Gates.md. It carries: a header (unit, date, run mode WARM (no graph tool, `DR-145` item 2), the three readers, Round 2 UNANIMOUS, Round 3 six
+CONSISTENT, "PROPOSED; not declared complete"); the merged content in the brief's §3 section order; a "Found by / confirmed by" table for
+every single-reader find; a "Splits settled" table (point, each reader's view, the view written, the reason); the developer questions; and
+a "Canon opened" receipt listing every list entry and its span. Do NOT copy the readers' PROOF blocks. The brief's rules bind your text: one
+location on its own terms; name no other location except as a relation from the city's own lines, else "(another location: not used)";
+American English (only "judgement" kept); plain language; never declare anything complete or ready; a quotation must match its source
+exactly, or be rewritten unquoted.
+
+Create and delete no other file. Your final message: the output path, its line count, and the counts of rows, single-reader finds, splits,
+and developer questions. No summary of content.
+
+Notes for this unit (facts from the orchestrator, not new rules):
+- No search and no fetch. Write the file in the brief's §3 order, every section the brief names, then the "Found by / confirmed by" and "Splits settled" tables. Compact tables, one line per row.
+- A row one reader found is kept (union), credited; where readers contradict, the narrowest reading; where readers merged or split rows differently, keep the finer split unless the brief's own rule makes them one form.
+- Questions: every Round 3 (c) point becomes a question with a recommended answer, PROVISIONAL.
+- Reader files and replies are long: read each with Read in chunks (offset and limit, about 80 lines) so no Read is refused for size.
+- Readers' self-reported process departures are recorded by the orchestrator; do not copy them, and do not copy PROOF blocks.
+- Names: no Tepenian city other than Kunlun is named or compared, except a relation from Kunlun's own lines; no demonyms for nations or places in your own text. American English in all your own text; a quotation carrying a British form is rewritten unquoted. The national tower is referred to by its role only.
+- Write the header's Round 2 line as "UNANIMOUS on the first run" and its Round 3 line as "six CONSISTENT".
+- This is the whole-pass gate record (`07_QA_Gates.md`): the brief's §3 order (Canon opened; Gate verdicts, whole pass; **`## Errata`** — keep that exact heading, Step 8 admits that section by it; Flags; What Gate 11 cleared and what it flagged; The standout (Gate 8); Disagreements between sub-units; HANDED FORWARD; questions, reserved findings, requests), then the "Found by / confirmed by" and "Splits settled" tables. Aim for 450 to 650 lines.
+- Notes from Round 3 (six of six CONSISTENT; no held form; nothing rests on the real station's operator; no other location named). **Whole-pass verdicts, all three agree:** 0, 1 (the failure lies in Step 7's run-1 instrument, not in a pass file; run 2 answers most of it), 2, 3, 11, C FAIL; 5, 6, 7 (credited to Q1, the only sub-unit that ran it), 9, F, I FLAG; 4, 8, G PASS; 10 NOT RUN (Step 8); P N/A.
+- **Errata: 22, deduplicated, one row per error** (A's and C's lists match one for one; take A's wording where it is the fullest union). The `DR-147` lag is ONE erratum (B's 101 and 102 together = A 6 = C 206). B's erratum on Phase 9 L168 is admitted as erratum 23, **labeled "settled in Q4" (no sub-unit wrote it as a FAIL; it takes the shape of the denial-beside-the-founding-ground errata, and the developer's answer to the denial-rule question governs it)**. So 23 rows.
+- Wording for Phase 4 row 119: Q2's ("the city dreams at the hour its clock sets (one night or several, unsettled)"), which claims less; "her clock" leans toward one side of the open question. The route erratum: Q3's form (B's added note on a way in from the northeast left out).
+- The burden model against frame AS-4: settled by A's read of `05` L370 (superseded; no figure citable; AS-4 stands).
+- Run 2's remaining gaps (A's RF-2, C's RF-203): it still misses four known positives, P4 L184, P4 L378, P9 L268, P9 L395, by line; run 2 prints no term list (its §2 header gives only "file:line:term"), so say "no hit carries these terms", not "absent from the printed list". Keep both, as one reserved finding and one request (a third sweep, each new term checked against a known positive first).
+- Carry the dropped handed row: Q1 row 148, Phase 3 row 44's −61.4 °C against READER L15 (B's REQ-105), as a request. Also B's Q-104 (whether Phase 7 row 9's "first upkeep" carries the same headcount error), and B's flag F-111 (two phase axes survive the swap, Q2 Q-1), and A's Gate 5 flag on the import side unwritten.
+- The `DR-147` applied-list check outside Q1 (Q1 REQ-7) is recorded as met (B's D-117).
+- The standout: the human split (all three), with C's "sunless is not dark" as a runner-up if you keep one; record that the standout rests on ruling-given canon (C's RF).
+- **Every figure carries its basis beside it in its own row** (Round 3 found rows without): 51,844 each, 34.9% (§22's raw sector shares at flat national working values; 103,688 × 0.75 × 2/3); 77,766, 52.4% (raw §22 shares); 1,856.2 carers (the raw flat national rate, 12.5 per 1,000); the deposit 270,000–504,000 t (raw water-equivalent rates over the band-built area; the 18 mm grade's retention basis unstated); density (the band's raw densities returned); the width 4.37–5.17 km (a stated disc assumption); the old 26.8% (0.375 × 71.4, the pre-robot-term tier, base-free). B's "66,107 × 2/3" is dropped: it gives 44,071.3, not the file's 44,072; cite 44,072 as the datasheet's own figure on 123,449 instead.
+- Developer questions (consolidate; cite already-filed DEC numbers where a sub-unit filed it): one denial-rule question for the whole pass (A Q-1 / B Q-101 / C Q-201); Gate 1's instrument FAIL convention (A Q-4 / B Q-102 / C Q-202); a third sweep before the panel or at Step 9 (A Q-2); the ledger words in place prose (A Q-3); confirm the human split as the standout; Gate 7 if no per-pick record exists (B Q-105); one scale question (C Q-203) and one membership question (C Q-204), merged from the sub-units'.
+- Process: two readers piped `sed -n` through `cat -A`/`cut` for display (A, C; A's log omits it); B's attempt was refused; no content rests on it. Record it under Canon opened.

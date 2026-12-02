@@ -1,0 +1,33 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8426   chars: 167,465,744
+files audited: 04_Phase_10_Catalog.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 8
+NOT FOUND in corpus: 7
+  of those, in TABLE CELLS : 7
+  of those, in PROSE       : 0
+
+  [04_Phase_10_Catalog.md:104]  [CELL]  cited to l58) e9 l56 differs : l58 is not on this list and is not checkable; the admitted l56 says only that the lab's chamber was
+  [04_Phase_10_Catalog.md:269]  [CELL]  (phase 3 l352), and the line upward crosses a vacuum, which air cannot carry (e30 l71-74). wood is the nearest rival. the honest f
+  [04_Phase_10_Catalog.md:732]  [CELL]  rooms to rest warm, rooms kept cold, and the crossing between
+  [04_Phase_10_Catalog.md:800]  [CELL]  or prefer wood, the close rival; or hold it
+  [04_Phase_10_Catalog.md:800]  [CELL]  until step 5 air, on the revised grounds, written into the cell after this pass, with wood recorded as the rival and the draft's
+  [04_Phase_10_Catalog.md:807]  [CELL]  rooms to rest warm, rooms kept cold, and the crossing between
+  [04_Phase_10_Catalog.md:807]  [CELL]  (rc) same substance. (round 3: (c) from all three)
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

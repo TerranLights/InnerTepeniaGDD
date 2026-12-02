@@ -1,0 +1,67 @@
+quoted strings checked: 131 not found: 63
+  MISS: R1 PF-2
+  MISS: fact n
+  MISS: Nobody tells me no; the cold does. Who taught me the crossing, and can anyone teach me my number? Nobody can see how low I'm running, not even the keeper I walk
+  MISS: The first time I go out, who is watching me *before* I run down? The only thing anyone does is come and get me after.
+  MISS: I was made for a need. If I don't take to it, where do I go? Warm, carried and unplaced is a waiting room with no door marked on it.
+  MISS: Where do we go? Every warm room is a commons, because warmth there is already paid. A room of our own is warmth paid alone, rare and dear. Outside we can't stan
+  MISS: The one I love is human. There is no room in the whole city we could share: not to stay, not to visit, not even at the graves. Wherever we build our life, it is
+  MISS: Your dependents aren't children; they're whoever runs low out there and can't come back alone. Where is she right now, and who has her? At the hour you all rest
+  MISS: Where does the warmth come from, and who settles up? One file says heat is a national service, delivered and interruptible; the pass reads a store laid in by ro
+  MISS: Who administers any of this? Who reads the store, closes the road, orders the mandate? A rule nobody is named to give is a rule nobody can be held to.
+  MISS: Who pays for the line upward, the relay and the archive? The nation names them and books none of them. Nobody orders them, so nobody can stop them, and I find o
+  MISS: Your words outrun your books: 62,213 in astronomy and 44,809 keeping the city running, then 'the commonest work is upkeep'. You write the city's kitchen. You wr
+  MISS: In a lean winter rest comes first. Cut the instruments' night.
+  MISS: And what am I if I stop, by choice or by damage? Charging cold wears my hands. Free on the books and placeless in the city, beside the one who never found her t
+  MISS: You wrote no seat for me and no standing.
+  MISS: You say authority on this city's methods rests on documents, not on elders. The station's methods, yes: nobody carried those. But the city's own practices began
+  MISS: Under the place lie the humans who joined us in the first days and died here. You write 'reserved'. Who keeps their record, and ours when one of us dies?
+  MISS: Nobody ever made me hand over, because nobody here dies of age. What I know is the least written-down thing in a city whose every product is a record. It goes a
+  MISS: We were not empty-handed. We had our own era's skills; what we lacked was the station's practice.
+  MISS: Was the city ever quiet together? One night or several was never settled, and your rows still say 'together'.
+  MISS: I showed her the crossing and the glove before the instrument; don't write that nobody explains. I can teach the habit. I can't teach her the number: it's her o
+  MISS: Nobody here ever saw the station's work done; the first of us taught ourselves from paper. Whatever the papers left out, I hand on faithfully, and nobody catche
+  MISS: I can't teach care. The carer is formed about 5,000 km away, intake only when travel allows; nobody wrote whether she comes back, and a vacancy that opens in th
+  MISS: You've written one teacher, the keeper with the instruments. About 58 in 100 residents aren't in astronomy. Who teaches the frost-clearer and the re-leveler?
+  MISS: And the one who can't take to the trade she was made for? No school, no second trade. She is rescued, never sent away; she just isn't anywhere. Give her a place
+  MISS: The clock is the one custom I must teach. Who keeps it? I can't teach an hour nobody sets.
+  MISS: You write that every population is formed beside a keeper. Not the carers: they go away.
+  MISS: Beside me, from paper, and away: only the first is ours. The city teaches its crossing at the work and cannot form its own carers.
+  MISS: I needed a warm charge before the road. Your warm places are infrastructure, not hospitality. Was I let in?
+  MISS: Your lines say one way in, through the one neighbor. Erratum 11 says the road reaches you from both ends. Which end did I come in by?
+  MISS: Where do I stop? There's nothing for me at the city; the only stop on the whole road was back at the airfield.
+  MISS: The road runs through your city and no human may be there. Where is the way around?
+  MISS: I came through at the hour the city rests, under a sun that doesn't set, and took it for abandoned.
+  MISS: We launched you; our staff and yours share the outpost bench; equipment and reagents go both ways. What comes back our way, and which side lends when one side's
+  MISS: You never say how long your founders lived with us before the launch, or how the rest of your founding stock reached you.
+  MISS: The chambers went out from a bench we both staffed. You call them your one non-thematic export. Half of that is ours.
+  MISS: Who decided which side got the chambers? And whether we come on into your city is not written.
+  MISS: From our end of the tie, what flows along the road is devotion. You write a city of science that happens to have devotees.
+  MISS: Then your road shuts, and for the whole deep dark your side of the bench is empty. Nothing moves from you to us until the light.
+  MISS: Your own records argue whether we were your partner at that bench at all.
+  MISS: Your oldest tie is with us, and all you'll say of us is a relation. Say who we are.
+  MISS: The one act here that is plainly love, standing still outside to look at the sky, is the act the place charges most. You let her; you make her pay from her own 
+  MISS: Every pleasure here costs warmth or reserve; the only one that costs nothing happens asleep. Where is the joy awake, indoors, for nothing? No song, no dish, no 
+  MISS: You count nothing. Every phase holds the unrequired watch until a ledger definition is read, and the ledger carries none. The carry through the dark was never p
+  MISS: The record is worth it. Don't cut the night; last night's sky cannot be observed again.
+  MISS: Lost in continuity: the keeper who will not stop keeps the record through the lean dark on her own reserve.
+  MISS: Whoever keeps the clock and reads the store holds power over every body in the city in the dark, and nobody wrote who either is.
+  MISS: Be free on the books: outside every sector, counted, carried warm, fetched when overdue, placed nowhere, and nobody's job is to notice.
+  MISS: No idleness hides here; what hides is a lapse inside a lean winter's legitimate shedding, and a missed night found afterward.
+  MISS: You can't keep yourselves warm, and the one place your supply should stand is a silence. Reaching for help means saying so, and nothing on your lines says you e
+  MISS: Who is seen here? No standard of worth, no test, no rank; a keeper's best year leaves no mark, and she is noticed only for what is missing.
+  MISS: The keeper's name on the signed log, the second reader, the sky-shower are seen. The city's story of itself is the specialists'; the upkeep majority keeps the w
+  MISS: who can say yes
+  MISS:  **Its named leg** (L484–485): 
+  MISS: present, candidate, never a stronger standing
+  MISS: present, candidate, never a stronger standing
+  MISS: written once, thinly
+  MISS: the one who could love it is written only as the watcher who pays to look (a candidate)
+  MISS: present, candidate, never a stronger standing
+  MISS: the one who could love it is written only as the watcher who pays to look (a candidate)
+  MISS: its written love is the sky watched…
+  MISS: loved … by the few who stand still to look
+  MISS: R2's reader B
+08_Review_Panel.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 5, 20, 26, 29, 30, 31, 32, 33, 34, 62, 174, 319, 451, 471]}
+tower-name count: 0

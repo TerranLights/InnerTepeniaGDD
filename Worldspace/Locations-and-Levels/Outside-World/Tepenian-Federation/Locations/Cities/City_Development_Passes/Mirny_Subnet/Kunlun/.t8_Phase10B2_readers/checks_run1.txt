@@ -1,0 +1,17 @@
+quoted strings checked: 40 not found: 13
+  MISS: traditional / modern
+  MISS: engineering stage at the city
+  MISS: open: Air or Wood
+  MISS: rooms to rest warm, rooms kept cold, and the crossing between
+  MISS: warmth for the keepers, cold for the keeping
+  MISS: an observatory town
+  MISS: open: Air or Wood
+  MISS: open: Air or Wood
+  MISS: a chamber built at the shared outpost
+  MISS: engineering stage at the city
+  MISS: rooms to rest warm, rooms kept cold, and the crossing between
+  MISS: warmth for the keepers, cold for the keeping
+  MISS: an observatory town
+04_Phase_10_Catalog.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 5, 20, 21, 27, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 57, 104, 199, 226, 709, 732, 914], 'Mirny': [715]}
+tower-name count: 0

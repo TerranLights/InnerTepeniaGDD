@@ -1,0 +1,35 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8441   chars: 167,737,323
+files audited: 07.1_Step7_Gates_Q2.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 32
+NOT FOUND in corpus: 9
+  of those, in TABLE CELLS : 5
+  of those, in PROSE       : 4
+
+  [07.1_Step7_Gates_Q2.md:181]           'a city of science first' describes the city's identity and function, not most residents' days
+  [07.1_Step7_Gates_Q2.md:267]  [CELL]  (row 92) whole: the weakest. any remote station mends imported equipment and makes records; p8 row 93 concedes
+  [07.1_Step7_Gates_Q2.md:401]           sealed for the dark (p4 row 143; p8 row 70)
+  [07.1_Step7_Gates_Q2.md:623]           through the closure, whose length is unwritten (phase 5 row 16; phase 7 row 40), inside a polar night of about 131 days
+  [07.1_Step7_Gates_Q2.md:631]           takes her warm charge at the hour the clock sets for her
+  [07.1_Step7_Gates_Q2.md:666]  [CELL]  ) be read at city scale yes, after the run: read
+  [07.1_Step7_Gates_Q2.md:668]  [CELL]  does the station-builder denial rule ( dr-19 ; runbook l2944) reach a denial about the real station's program or history reader a:
+  [07.1_Step7_Gates_Q2.md:669]  [CELL]  does that fall under the denial rule reader a: keep only
+  [07.1_Step7_Gates_Q2.md:742]  [CELL]  ) flag p5 row 86 and p8 row 38 say only
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

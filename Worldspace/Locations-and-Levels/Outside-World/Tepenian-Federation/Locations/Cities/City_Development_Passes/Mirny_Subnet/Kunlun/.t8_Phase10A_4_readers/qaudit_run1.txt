@@ -1,0 +1,30 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8417   chars: 167,251,104
+files audited: 04.10A_Catalog_Unit_4.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 6
+NOT FOUND in corpus: 4
+  of those, in TABLE CELLS : 4
+  of those, in PROSE       : 0
+
+  [04.10A_Catalog_Unit_4.md:76]  [CELL]  (r1 l210; r2 l211); core loggers; the mechanic (r1 l211); an early riser who circles camp (r1 l240) ceilings down 1 m in three yea
+  [04.10A_Catalog_Unit_4.md:269]  [CELL]  since an archive that cannot grow seed out must be renewed elsewhere yes, as
+  [04.10A_Catalog_Unit_4.md:380]  [CELL]  holdings let go when room is needed candidate (row 69), then withdrawn in round 3 null (q-107) null (row 267, rf-205) null
+  [04.10A_Catalog_Unit_4.md:392]  [CELL]  a store at the surface would need cooling half the year
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

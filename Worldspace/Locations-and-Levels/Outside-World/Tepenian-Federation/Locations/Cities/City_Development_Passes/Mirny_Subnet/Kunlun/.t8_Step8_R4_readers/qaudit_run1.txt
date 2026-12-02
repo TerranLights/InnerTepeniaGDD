@@ -1,0 +1,77 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8446   chars: 167,886,480
+files audited: 08_Review_Panel.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 66
+NOT FOUND in corpus: 51
+  of those, in TABLE CELLS : 50
+  of those, in PROSE       : 1
+
+  [08_Review_Panel.md:47]  [CELL]  the file itself; the sheet calls itself condensed (r2 dd-2, r3 ds-2) differs in form; no fact changed; the
+  [08_Review_Panel.md:92]  [CELL]  nobody tells me no; the cold does. who taught me the crossing, and can anyone teach me my number nobody can see how low i'm runnin
+  [08_Review_Panel.md:93]  [CELL]  the first time i go out, who is watching me before i run down the only thing anyone does is come and get me after
+  [08_Review_Panel.md:94]  [CELL]  i was made for a need. if i don't take to it, where do i go warm, carried and unplaced is a waiting room with no door marked on it
+  [08_Review_Panel.md:97]           answers itself: almost nothing; the one prohibition binds humans
+  [08_Review_Panel.md:105]  [CELL]  the one i love is human. there is no room in the whole city we could share: not to stay, not to visit, not even at the graves. whe
+  [08_Review_Panel.md:122]  [CELL]  who administers any of this who reads the store, closes the road, orders the mandate a rule nobody is named to give is a rule nobo
+  [08_Review_Panel.md:122]  [CELL]  r1 r6 r2 r13, r14 r3 r9 noted (all three): government, justice and law wait for the dci ( dr-137 item 11), a waiting topic, never 
+  [08_Review_Panel.md:123]  [CELL]  who pays for the line upward, the relay and the archive the nation names them and books none of them. nobody orders them, so nobod
+  [08_Review_Panel.md:125]  [CELL]  your words outrun your books: 62,213 in astronomy and 44,809 keeping the city running, then 'the commonest work is upkeep'. you wr
+  [08_Review_Panel.md:126]  [CELL]  in a lean winter rest comes first. cut the instruments' night
+  [08_Review_Panel.md:137]  [CELL]  and what am i if i stop, by choice or by damage charging cold wears my hands. free on the books and placeless in the city, beside 
+  [08_Review_Panel.md:139]  [CELL]  you say authority on this city's methods rests on documents, not on elders. the station's methods, yes: nobody carried those. but 
+  [08_Review_Panel.md:140]  [CELL]  under the place lie the humans who joined us in the first days and died here. you write 'reserved'. who keeps their record, and ou
+  [08_Review_Panel.md:141]  [CELL]  nobody ever made me hand over, because nobody here dies of age. what i know is the least written-down thing in a city whose every 
+  [08_Review_Panel.md:142]  [CELL]  we were not empty-handed. we had our own era's skills; what we lacked was the station's practice
+  [08_Review_Panel.md:143]  [CELL]  was the city ever quiet together one night or several was never settled, and your rows still say 'together'
+  [08_Review_Panel.md:149]  [CELL]  i showed her the crossing and the glove before the instrument; don't write that nobody explains. i can teach the habit. i can't te
+  [08_Review_Panel.md:150]  [CELL]  nobody here ever saw the station's work done; the first of us taught ourselves from paper. whatever the papers left out, i hand on
+  [08_Review_Panel.md:151]  [CELL]  i can't teach care. the carer is formed about 5,000 km away, intake only when travel allows; nobody wrote whether she comes back, 
+  [08_Review_Panel.md:152]  [CELL]  you've written one teacher, the keeper with the instruments. about 58 in 100 residents aren't in astronomy. who teaches the frost-
+  [08_Review_Panel.md:153]  [CELL]  and the one who can't take to the trade she was made for no school, no second trade. she is rescued, never sent away; she just isn
+  [08_Review_Panel.md:155]  [CELL]  the clock is the one custom i must teach. who keeps it i can't teach an hour nobody sets
+  [08_Review_Panel.md:156]  [CELL]  you write that every population is formed beside a keeper. not the carers: they go away
+  [08_Review_Panel.md:157]  [CELL]  beside me, from paper, and away: only the first is ours. the city teaches its crossing at the work and cannot form its own carers
+  [08_Review_Panel.md:163]  [CELL]  i needed a warm charge before the road. your warm places are infrastructure, not hospitality. was i let in
+  [08_Review_Panel.md:164]  [CELL]  your lines say one way in, through the one neighbor. erratum 11 says the road reaches you from both ends. which end did i come in 
+  [08_Review_Panel.md:166]  [CELL]  where do i stop there's nothing for me at the city; the only stop on the whole road was back at the airfield
+  [08_Review_Panel.md:167]  [CELL]  the road runs through your city and no human may be there. where is the way around
+  [08_Review_Panel.md:169]  [CELL]  i came through at the hour the city rests, under a sun that doesn't set, and took it for abandoned
+  [08_Review_Panel.md:179]  [CELL]  we launched you; our staff and yours share the outpost bench; equipment and reagents go both ways. what comes back our way, and wh
+  [08_Review_Panel.md:181]  [CELL]  you never say how long your founders lived with us before the launch, or how the rest of your founding stock reached you
+  [08_Review_Panel.md:182]  [CELL]  the chambers went out from a bench we both staffed. you call them your one non-thematic export. half of that is ours
+  [08_Review_Panel.md:183]  [CELL]  who decided which side got the chambers and whether we come on into your city is not written
+  [08_Review_Panel.md:185]  [CELL]  from our end of the tie, what flows along the road is devotion. you write a city of science that happens to have devotees
+  [08_Review_Panel.md:187]  [CELL]  then your road shuts, and for the whole deep dark your side of the bench is empty. nothing moves from you to us until the light
+  [08_Review_Panel.md:189]  [CELL]  your oldest tie is with us, and all you'll say of us is a relation. say who we are
+  [08_Review_Panel.md:201]  [CELL]  the one act here that is plainly love, standing still outside to look at the sky, is the act the place charges most. you let her; 
+  [08_Review_Panel.md:202]  [CELL]  every pleasure here costs warmth or reserve; the only one that costs nothing happens asleep. where is the joy awake, indoors, for 
+  [08_Review_Panel.md:203]  [CELL]  you count nothing. every phase holds the unrequired watch until a ledger definition is read, and the ledger carries none. the carr
+  [08_Review_Panel.md:209]  [CELL]  the record is worth it. don't cut the night; last night's sky cannot be observed again
+  [08_Review_Panel.md:211]  [CELL]  lost in continuity: the keeper who will not stop keeps the record through the lean dark on her own reserve
+  [08_Review_Panel.md:212]  [CELL]  whoever keeps the clock and reads the store holds power over every body in the city in the dark, and nobody wrote who either is
+  [08_Review_Panel.md:213]  [CELL]  be free on the books: outside every sector, counted, carried warm, fetched when overdue, placed nowhere, and nobody's job is to no
+  [08_Review_Panel.md:214]  [CELL]  no idleness hides here; what hides is a lapse inside a lean winter's legitimate shedding, and a missed night found afterward
+  [08_Review_Panel.md:216]  [CELL]  you can't keep yourselves warm, and the one place your supply should stand is a silence. reaching for help means saying so, and no
+  [08_Review_Panel.md:217]  [CELL]  who is seen here no standard of worth, no test, no rank; a keeper's best year leaves no mark, and she is noticed only for what is 
+  [08_Review_Panel.md:218]  [CELL]  the keeper's name on the signed log, the second reader, the sky-shower are seen. the city's story of itself is the specialists'; t
+  [08_Review_Panel.md:488]  [CELL]  (it states the one line that exists); the weakling
+  [08_Review_Panel.md:552]  [CELL]  the one who could love it is written only as the watcher who pays to look (a candidate)
+  [08_Review_Panel.md:578]  [CELL]  the one who could love it is written only as the watcher who pays to look (a candidate)
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

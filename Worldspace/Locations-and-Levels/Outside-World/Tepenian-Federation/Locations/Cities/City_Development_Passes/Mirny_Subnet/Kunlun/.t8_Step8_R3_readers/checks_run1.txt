@@ -1,0 +1,16 @@
+quoted strings checked: 78 not found: 12
+  MISS: BOOKKEEPING ONLY. Never write toward a blank cell (`00f` Rule 3)
+  MISS: Past contribution
+  MISS: the methods
+  MISS: How every population formed in the city is formed: beside a keeper (the carers are formed away, row 42)
+  MISS: the light months are the only season
+  MISS: , with Phase 10 blank. Phase 6 row 136 (P6 L379) wrote the cell **blank**, 
+  MISS: membership endured, not achieved
+  MISS: How every population formed in the city is formed: beside a keeper (the carers are formed away, row 42)
+  MISS: my strengthening overclaims
+  MISS: no passer crosses in the deep polar night
+  MISS: `06` L719–720
+  MISS: carry held rules
+08.1_Step8_Panel_R3.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 5, 18, 28, 32, 33, 34, 35, 36, 37, 38, 39, 56, 115, 158, 176, 275, 437]}
+tower-name count: 0

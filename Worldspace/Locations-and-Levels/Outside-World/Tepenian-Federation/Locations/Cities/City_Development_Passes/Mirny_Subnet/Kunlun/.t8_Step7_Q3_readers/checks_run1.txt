@@ -1,0 +1,34 @@
+quoted strings checked: 161 not found: 30
+  MISS: No weather, only the city
+  MISS: charging a cold cell does permanent damage
+  MISS: Leavers: unknown, not absent
+  MISS: No weather, only the city
+  MISS: comparable, unadopted
+  MISS: held: three provisional wordings (P3 L151–152, P3 Q-7; DEC-1317)
+  MISS: ), L344 (REQ-4). *Proposed:* S-1's written view 
+  MISS: ; Q-6 marked answered by REQ-4 except the choice; HF 101 reads 
+  MISS: the axis cell held in three wordings, not departed from
+  MISS: rows 83 and 170 hold it unsettled; rows 84 and 119 carry the condition once the made-night wording (E-7) is applied
+  MISS: ; P10 L742 (row 498) 
+  MISS: ; P10 row 263 to 
+  MISS: upkeep is the largest work outside the observatory's sectors
+  MISS: ; P10 L218 (row 78) and L549 (row 348) 
+  MISS: . *Proposed:* row 84 
+  MISS: ; row 119 
+  MISS: the city has no kitchen; its sustenance is a store and a handling trade
+  MISS: the closure's season is canon (SA §1 row 56); its length and the store's form are provisional
+  MISS: ; L959 (Q-4). *Proposed:* 
+  MISS: ; Q-4 becomes 
+  MISS: . *Proposed:* 
+  MISS: a place where residents send and receive outward messages through the relay; how many is unwritten
+  MISS: Mandate 26.2% (38,883) / Free 43.6% (64,805), on 148,497
+  MISS: charging a cold cell does permanent damage
+  MISS: held: three provisional wordings
+  MISS: the reopening is her way out; whether membership outlasts leaving is not written
+  MISS: handed out
+  MISS: each Reserve
+  MISS: by a keeper
+  MISS: By a keeper
+07.1_Step7_Gates_Q3.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 23, 27, 30, 31, 32, 33, 34, 35, 36, 113, 247, 300, 301, 313, 360, 375, 482, 501, 576, 646, 647, 744, 754], 'Mirny': [375, 482]}
+tower-name count: 0

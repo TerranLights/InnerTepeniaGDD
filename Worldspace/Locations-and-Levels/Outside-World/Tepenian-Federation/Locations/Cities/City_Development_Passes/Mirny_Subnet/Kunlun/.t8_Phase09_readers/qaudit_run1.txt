@@ -1,0 +1,36 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8407   chars: 167,028,360
+files audited: 04_Phase_09_Populations.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 18
+NOT FOUND in corpus: 10
+  of those, in TABLE CELLS : 10
+  of those, in PROSE       : 0
+
+  [04_Phase_09_Populations.md:115]  [CELL]  (cites spec l91, not on this list) general file l379; am. row 171 differs in scope: the ban and its safety ground match
+  [04_Phase_09_Populations.md:263]  [CELL]  (general l377). here no human may be present: the combination of altitude and cold would kill one, and humans are kept out
+  [04_Phase_09_Populations.md:345]  [CELL]  is national, and a city whose senses lean to
+  [04_Phase_09_Populations.md:385]  [CELL]  for rows, never residents) consistent: no population is
+  [04_Phase_09_Populations.md:548]  [CELL]  candidate, no ranking candidate, no ranking, no share (row 37) claims least; b withdrew
+  [04_Phase_09_Populations.md:550]  [CELL]  a weaker candidate need written, no direction
+  [04_Phase_09_Populations.md:552]  [CELL]  a resident's standing is how many darks she has shared
+  [04_Phase_09_Populations.md:554]  [CELL]  who wintered together, not who came from where
+  [04_Phase_09_Populations.md:554]  [CELL]  one kind, sorted by warmth: inside at the closure, on or off the city's clock
+  [04_Phase_09_Populations.md:556]  [CELL]  a city of science first with a genuine devout minority, not itself a religious city
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

@@ -1,0 +1,27 @@
+quoted strings checked: 154 not found: 23
+  MISS: not computable
+  MISS: formed in a predominantly X population, considered X
+  MISS: what renews the place is not written
+  MISS: the monument is held, a separate object
+  MISS: nearly by the site
+  MISS: the fault-mender goes out first, before morning, on her own reserve
+  MISS: the hand who will not wait out the set-down, corrected by the cold
+  MISS: the keeper who will not let a series change its method, so an instrument is kept past its use
+  MISS: a resident who carries word between crews on two clocks
+  MISS: the one turned to in the sealed dark
+  MISS: the keeper who shows residents outside astronomy what the instruments saw
+  MISS: the second reader and the morning certifier, who mark the gaps
+  MISS: inside a work team in the sealed dark, the conciliator; scoped to a team, never the city
+  MISS: the archive reader, who looks for what later entries covered
+  MISS: the hand whose dig meets something set down long ago
+  MISS: determined provisionally, Q-1 pending
+  MISS: about 6 cm on the spec's figure, up to about 8 cm on a comparable
+  MISS: about 58 in 100 residents are not in astronomy; upkeep, the crossing and warm rest are the texture every resident's day shares
+  MISS: upkeep is the largest sector
+  MISS: the monument is held, a separate object
+  MISS: nearly by the site
+  MISS: Beside it, pending
+  MISS: Beside it, pending
+05_Reconciliation.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 22, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 89, 207, 459, 496, 519, 548]}
+tower-name count: 0

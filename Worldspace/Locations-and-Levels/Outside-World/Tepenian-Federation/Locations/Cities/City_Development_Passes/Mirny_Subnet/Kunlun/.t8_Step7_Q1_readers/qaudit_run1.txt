@@ -1,0 +1,40 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8441   chars: 167,743,004
+files audited: 07.1_Step7_Gates_Q1.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 30
+NOT FOUND in corpus: 14
+  of those, in TABLE CELLS : 11
+  of those, in PROSE       : 3
+
+  [07.1_Step7_Gates_Q1.md:93]  [CELL]  extent l627 now carries the live census i: 148,497; 15 and 21 km² (frame g0-27, dd-6) differs (dated wording; the row is live). it
+  [07.1_Step7_Gates_Q1.md:95]  [CELL]  beside half b's baseline 28.6% / free 71.4% rulings l2100 ( dr-147 item 1)
+  [07.1_Step7_Gates_Q1.md:277]  [CELL]  ) the one shared night is written as settled in expression and hand-forward rows while the same files hold it contested fail (erra
+  [07.1_Step7_Gates_Q1.md:384]  [CELL]  only by digging (step 3 row 175; phase 3 row 154, an unverified inference); who decides is unwritten fires: a
+  [07.1_Step7_Gates_Q1.md:419]  [CELL]  light and warmth kept in, under a 14 m lid where plumes run 1 km sideways; separations
+  [07.1_Step7_Gates_Q1.md:420]  [CELL]  (phase 3 row 136; rows 141-142; phase 2 row 67) warmth and charge for 148,497 through 131 sunless days at a mean near -54 c, along
+  [07.1_Step7_Gates_Q1.md:420]  [CELL]  the one city-scale comparable (step 3 row 6: gas carried in and piped to 98% of households; a 1,076 km product pipeline) points aw
+  [07.1_Step7_Gates_Q1.md:470]  [CELL]  inside a finding): the top tier's lead rests on the joint agreement ( dr-85 )
+  [07.1_Step7_Gates_Q1.md:521]  [CELL]  ); g7's silent at names-only (row 27); g6 absent
+  [07.1_Step7_Gates_Q1.md:537]           against am. l287 (row 137): 22's free share is
+  [07.1_Step7_Gates_Q1.md:543]           the row stands on two grounds: geography for the founding (register l64) and the joint agreement for the lead ( dr-85 ; step 1 rf-
+  [07.1_Step7_Gates_Q1.md:549]           corrected, proposed: step 1 row 18 keeps dr-19 's text as a national rule
+  [07.1_Step7_Gates_Q1.md:593]  [CELL]  at a distance not yet sized for a city of 148,497
+  [07.1_Step7_Gates_Q1.md:594]  [CELL]  what the city took up from the inherited plant and what began with the city
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

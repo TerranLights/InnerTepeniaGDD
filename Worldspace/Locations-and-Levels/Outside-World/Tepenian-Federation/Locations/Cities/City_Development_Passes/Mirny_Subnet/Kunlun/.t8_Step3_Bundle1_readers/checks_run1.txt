@@ -1,0 +1,30 @@
+quoted strings checked: 42 not found: 26
+  MISS: B S1##
+  MISS: C s2##
+  MISS: ; the real station there is written 
+  MISS: −81°58′
+  MISS: two weeks
+  MISS: Dark Sector
+  MISS: polar cap absorption
+  MISS: S 77°22'22.9
+  MISS: −81°58′
+  MISS: −81°58′
+  MISS: inside the oval
+  MISS: deep in the polar cap
+  MISS: Kalesky
+  MISS: −81°58′
+  MISS: near the cusp latitude, encircled by the auroral ring
+  MISS: deep inside the polar cap
+  MISS: −81°58′
+  MISS: 240–250 m
+  MISS: deep in the polar cap
+  MISS: deep inside the southern polar cap
+  MISS: deep in the cap
+  MISS: deep in the cap
+  MISS: Robots breathe nothing
+  MISS: no admitted line says the city releases water vapor
+  MISS: about two weeks
+  MISS: at −85°
+03.1_Step3_Bundle_1.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 5, 18, 24, 26, 27, 31, 32, 94, 128, 129, 133, 134, 137, 303, 357, 367, 372], 'Mirny': [31], 'Concordia': [98], 'Zhongshan': [125], 'Troll': [155]}
+tower-name count: 0

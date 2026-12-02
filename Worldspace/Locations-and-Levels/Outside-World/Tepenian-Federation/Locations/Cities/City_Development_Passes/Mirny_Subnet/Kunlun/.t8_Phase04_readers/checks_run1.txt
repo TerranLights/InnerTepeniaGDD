@@ -1,0 +1,26 @@
+quoted strings checked: 63 not found: 22
+  MISS: rel. sheet
+  MISS: Light-month visits
+  MISS: the remaining substantive topic
+  MISS: nearly drives her insane
+  MISS: other scientific research that I may not have thought of
+  MISS: D moves no figure
+  MISS: made here for the city's own upkeep
+  MISS: No hour of the day is a mealtime
+  MISS: siligel taken in, timing unwritten
+  MISS: The warm charging hour
+  MISS: the warm charge at an hour no sky sets
+  MISS: organized around warmth and the clock
+  MISS: the warm return: a clock-kept night in warmth, and every crossing sized by the way back to it
+  MISS: a clock, warmth, and the way back
+  MISS: the warm charging hour
+  MISS: the warm charge at an hour no sky sets
+  MISS: the warm return
+  MISS: the warm charging hour
+  MISS: made here for the city's own upkeep
+  MISS: her working hours to herself
+  MISS: all on flat national working values, not a factor of Kunlun's own
+  MISS: a human who loved her
+04_Phase_04_Ordinary_Life.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 5, 19, 20, 34, 44, 70, 71, 72, 73, 74, 98, 135, 156, 169, 171, 172, 173, 174, 183, 206, 215, 232, 259, 261, 295, 306, 318, 324, 328, 331, 332, 356, 423, 429, 430, 432, 451, 457, 458, 469, 517, 531, 533], 'Mirny': [20, 173]}
+tower-name count: 0

@@ -1,0 +1,38 @@
+quoted strings checked: 46 not found: 34
+  MISS: cold-soak
+  MISS: differential expansion
+  MISS: safety duplicate
+  MISS: black box
+  MISS: 85 percent
+  MISS: only the depositor
+  MISS: Genebank Standards for Plant Genetic Resources for Food and Agriculture
+  MISS: forgetfulness to refill or repair
+  MISS: Genebank Standards
+  MISS: geographically distant
+  MISS: black box
+  MISS: openpolar.no record (mirror seeing)
+  MISS: only verifies its storage temperature, not working temperature
+  MISS: resulting in significant tube seeing
+  MISS: occasional problems with gears being stuck or jammed by ice
+  MISS: too cold for the anemometers to work properly
+  MISS: germinated well
+  MISS: particularly vulnerable
+  MISS: scientific criteria only
+  MISS: global common
+  MISS: a global common
+  MISS: doomsday
+  MISS: up to four cycles
+  MISS: 36 boxes
+  MISS: partly one root
+  MISS: Base collections never supply users
+  MISS: the site cannot grow anything
+  MISS: which the site cannot do
+  MISS: not unusual
+  MISS: against a −18 °C chamber
+  MISS: a lipid phase change
+  MISS: ~140 K below the site's ambient
+  MISS: the South Pole
+  MISS: the new station
+03.1_Step3_Bundle_7.md British-form hits: [(175, 'analysed'), (234, 'organisation')]
+other-location name scan (names: line numbers): {'Kunlun': [1, 3, 4, 19, 21, 22, 38, 40, 357, 370, 390, 419, 433, 439, 464, 470, 613, 615, 616, 619, 620, 639], 'Neumayer': [152]}
+tower-name count: 0

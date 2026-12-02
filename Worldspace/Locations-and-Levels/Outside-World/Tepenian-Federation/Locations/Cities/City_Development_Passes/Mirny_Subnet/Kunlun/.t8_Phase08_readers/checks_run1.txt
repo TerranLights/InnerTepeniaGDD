@@ -1,0 +1,11 @@
+quoted strings checked: 42 not found: 7
+  MISS: siligel file
+  MISS: weapons file
+  MISS: ; C wrote 
+  MISS: Matter mended, record made
+  MISS: Kept or sent, never consumed here
+  MISS: Made for the crossing
+  MISS: Matter mended, record made
+04_Phase_08_Making.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 5, 19, 23, 49, 81, 214, 235, 319, 447, 450], 'Mirny': [23]}
+tower-name count: 0

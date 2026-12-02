@@ -1,0 +1,33 @@
+quoted strings checked: 176 not found: 29
+  MISS: sweep L<n>
+  MISS: held: three provisional wordings (P3 L151–152; P3 Q-7); the choice is the developer's
+  MISS: Phase 3's row supplied: the axis is held in three provisional wordings; the choice is the developer's
+  MISS: rows 83 and 170 hold it unsettled; rows 84 and 119 carry the condition once erratum 9 is applied
+  MISS: The closure's season, through the deep polar night, is canon (Highways L174, via Phase 5 rows 16, 112; Step 5 SA §1 row 56); its length and who closes it are un
+  MISS: a scoped trade: its two sectors hold about 52 in 100 residents by headcount, 77,766 of 148,497 (*basis:* raw §22 shares at flat national working values; 62,213 
+  MISS: the city goes quiet at the hour, or hours, its agreement sets (one night or several, unsettled: P3 row 144; P4 Q-2; am. row 129)
+  MISS: the city dreams at the hour its clock sets (one night or several, unsettled)
+  MISS: the resident outside every sector (no §22 line; am. row 137); her unallocated time is unwritten
+  MISS: one road, Hwy 37, reaching the city from both ends; the founding launch came through the one neighbor
+  MISS: carried at Phase 4 row 129 (L275) from §22 L2294–2301: half the keepers' work booked as watching near-Earth space, focus TENTATIVE (L2301)
+  MISS: keep the focus at TENTATIVE standing until §22's focus is settled?
+  MISS: Mark the burden model superseded; no figure citable
+  MISS: the city dreams at the hour its clock sets (one night or several, unsettled)
+  MISS: Mark the burden model superseded; no figure citable
+  MISS: settled in Q4
+  MISS: on Step 7's instrument, not the pass
+  MISS: compile the 93-row per-pick table
+  MISS: the reopening is her way out; whether membership outlasts absence or leaving is not written
+  MISS: the half the country books
+  MISS: the work no one books
+  MISS: what draws arrivals
+  MISS: what did the pass find, not inherit
+  MISS: settled in Q4
+  MISS: the city dreams at the hour its clock sets (one night or several, unsettled)
+  MISS: met by run 2
+  MISS: absent from the term list as printed
+  MISS: No hit carries these terms
+  MISS: met by run 2
+07_QA_Gates.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 14, 15, 29, 32, 33, 34, 35, 37, 80, 130, 195, 217, 344]}
+tower-name count: 0

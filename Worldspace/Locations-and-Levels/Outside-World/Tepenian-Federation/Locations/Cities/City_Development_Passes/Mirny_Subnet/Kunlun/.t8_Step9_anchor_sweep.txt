@@ -1,0 +1,12 @@
+=== .gitignore  shifts (old line, net lines): [(12, 1), (32, 2)]
+  (0 citations at or past the first shift)
+=== Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/Cross_City_Culture_Differentiation_Table.md  shifts (old line, net lines): [(57, 1), (72, 1), (87, 1), (103, 1), (119, 1), (132, 1), (147, 1), (160, 1), (176, 1), (192, 1)]
+  (0 citations at or past the first shift)
+=== Worldspace/Locations-and-Levels/Outside-World/Tepenian-Federation/Locations/Cities/Research_Logs/DECISIONS_NEEDED_FROM_DEVELOPER.md  shifts (old line, net lines): [(5545, 1392), (5547, 5)]
+  (0 citations at or past the first shift)
+=== Worldspace/Locations-and-Levels/Universal_Location_Methodology/HANDOFF_Kunlun_ULM_2026-11-29.md  shifts (old line, net lines): [(18, 19), (37, 4), (143, 5), (178, 8)]
+  (0 citations at or past the first shift)
+=== Worldspace/Locations-and-Levels/Universal_Location_Methodology/MASTER_Process_Tracker.md  shifts (old line, net lines): [(400, 16)]
+  (0 citations at or past the first shift)
+=== Worldspace/Locations-and-Levels/Universal_Location_Methodology/TOKEN_LOG_Kunlun.md  shifts (old line, net lines): [(21, 8), (25, 540), (29, 6)]
+  (0 citations at or past the first shift)

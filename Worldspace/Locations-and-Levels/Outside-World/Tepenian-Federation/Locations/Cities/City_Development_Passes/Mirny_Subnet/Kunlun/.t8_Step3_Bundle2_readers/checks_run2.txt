@@ -1,0 +1,21 @@
+quoted strings checked: 27 not found: 17
+  MISS: lights-out
+  MISS: Dome A
+  MISS: traverse
+  MISS: Black Island
+  MISS: remotely
+  MISS: Iridium
+  MISS: MB per day
+  MISS: follow the sun
+  MISS: Follow the Sun
+  MISS: Dark Sector
+  MISS: Quiet Sector
+  MISS: Dark Sector
+  MISS: aims to
+  MISS: pays for mitigation
+  MISS: a coastal station (real-world)
+  MISS: aims to
+  MISS: no new form
+03.1_Step3_Bundle_2.md British-form hits: [(103, 'fibre'), (108, 'cancelled'), (112, 'fibre'), (115, 'fibre'), (144, 'fibre'), (151, 'fibre'), (153, 'fibre'), (208, 'fibre'), (294, 'defence')]
+other-location name scan (names: line numbers): {'Kunlun': [1, 5, 17, 26, 28, 29, 33, 160, 353, 366, 384, 403, 406, 413, 427, 444, 445, 450, 451, 455, 458, 462, 463, 603, 632, 706], 'Mirny': [33], 'Troll': [200, 327, 340, 347]}
+tower-name count: 0

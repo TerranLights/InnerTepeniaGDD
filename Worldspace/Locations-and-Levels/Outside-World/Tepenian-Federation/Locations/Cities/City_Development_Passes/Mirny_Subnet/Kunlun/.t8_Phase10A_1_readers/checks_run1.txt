@@ -1,0 +1,8 @@
+quoted strings checked: 47 not found: 4
+  MISS: on placements
+  MISS: someone is charging
+  MISS: the day the ring opens to residents
+  MISS: the one room
+04.10A_Catalog_Unit_1.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 5, 18, 21, 27, 31, 32, 33, 34, 35, 43, 60, 66, 91, 100, 114, 118, 124, 159, 211, 216, 247, 248, 263, 265, 273, 275, 280], 'Mirny': [60, 248]}
+tower-name count: 0

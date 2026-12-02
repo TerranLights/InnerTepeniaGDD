@@ -1,0 +1,23 @@
+pass audited : Kunlun
+phase files  : 7
+
+=== CONTROLS (edit these per pass; they are what makes a zero trustworthy) ===
+  PHASES WITH A FORMAL SWEEP BLOCK (found in this pass): 2, 3, 4, 5, 6, 7, 8
+  PHASES WITH NO TRACE OF A SWEEP (found in this pass)  : none
+  SELF-TEST (fixed positive and negative strings)       : passed
+  INSTRUMENT VALID: YES - the detector separates a formal block from no block on the built-in controls
+
+  phase | outbound | sweep    | rows | verdict
+  ------+----------+----------+------+---------
+      2 |        0 | FORMAL   |    7 | n/a - nothing addressed to it
+      3 |        0 | FORMAL   |   13 | n/a - nothing addressed to it
+      4 |        0 | FORMAL   |   23 | n/a - nothing addressed to it
+      5 |        0 | FORMAL   |   22 | n/a - nothing addressed to it
+      6 |        0 | FORMAL   |    0 | n/a - nothing addressed to it
+      7 |        0 | FORMAL   |   68 | n/a - nothing addressed to it
+      8 |        0 | FORMAL   |    0 | n/a - nothing addressed to it
+
+TOTAL outbound handoff rows: 0
+PHASES WITH ROWS ADDRESSED TO THEM AND NO ENUMERATION: 0
+
+=== outbound rows, per target, for hand reconciliation ===

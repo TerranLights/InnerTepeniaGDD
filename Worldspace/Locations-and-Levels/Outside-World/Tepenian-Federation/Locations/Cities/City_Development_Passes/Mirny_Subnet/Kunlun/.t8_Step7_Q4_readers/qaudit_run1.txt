@@ -1,0 +1,59 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8442   chars: 167,772,517
+files audited: 07_QA_Gates.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 52
+NOT FOUND in corpus: 33
+  of those, in TABLE CELLS : 33
+  of those, in PROSE       : 0
+
+  [07_QA_Gates.md:114]  [CELL]  one of phase 3's three held wordings (p3 l151-152, p3 q-7, dec-1317)
+  [07_QA_Gates.md:115]  [CELL]  though the same file's l344 records req-4 answered s-1
+  [07_QA_Gates.md:116]  [CELL]  rows 83 and 170 hold it unsettled; rows 84 and 119 carry the condition once erratum 9 is applied
+  [07_QA_Gates.md:118]  [CELL]  after phase 5 rows 16, 112 and step 5 (sa 1 row 56) made it canon
+  [07_QA_Gates.md:120]  [CELL]  the ordinary resident drawn from upkeep, never from the observatory; against p4 row 77's own counts: astronomy 62,213 (41.9%), bas
+  [07_QA_Gates.md:120]  [CELL]  never write upkeep as the largest sector (q3 sa q-2). phase 3 l344, which states both figures and calls upkeep
+  [07_QA_Gates.md:122]  [CELL]  the city goes quiet at the hour, or hours, its agreement sets (one night or several, unsettled: p3 row 144; p4 q-2; am. row 129)
+  [07_QA_Gates.md:122]  [CELL]  the city dreams at the hour its clock sets (one night or several, unsettled)
+  [07_QA_Gates.md:123]  [CELL]  the resident outside every sector (no 22 line; am. row 137); her unallocated time is unwritten
+  [07_QA_Gates.md:124]  [CELL]  one road, hwy 37, reaching the city from both ends; the founding launch came through the one neighbor
+  [07_QA_Gates.md:127]  [CELL]  against null 446; the food layer's line quoted unscoped null 446's reason
+  [07_QA_Gates.md:127]  [CELL]  p4 rows 87, 168 scope the quotation as the human food layer's line; p10 row 294
+  [07_QA_Gates.md:130]  [CELL]  reads as no open season, against the pass's own light-month road season
+  [07_QA_Gates.md:131]  [CELL]  carried at phase 4 row 129 (l275) from 22 l2294-2301: half the keepers' work booked as watching near-earth space, focus tentative 
+  [07_QA_Gates.md:131]  [CELL]  keep the focus at tentative standing until 22's focus is settled
+  [07_QA_Gates.md:136]  [CELL]  a denial clause set beside the founding and top-tier stocks, the shape of erratum 20 strike
+  [07_QA_Gates.md:148]  [CELL]  against dr-140 item 4 (no rate or temperature written) filed: b2 q-6 (sa 1 row 77); recommended
+  [07_QA_Gates.md:271]  [CELL]  pass (texture, phase 3 row 151) pass (p4 rows 77, 128 read as the general answer first) fail (e-5) fail on the headcount lines (er
+  [07_QA_Gates.md:272]  [CELL]  the city dreams at the hour its clock sets (one night or several, unsettled)
+  [07_QA_Gates.md:328]  [CELL]  forms and the tower control. does it stand as the pass's gate 1 fail yes, as fail
+  [07_QA_Gates.md:332]  [CELL]  the reopening is her way out; whether membership outlasts absence or leaving is not written
+  [07_QA_Gates.md:333]  [CELL]  the company of a dark, the singular rooms) be read at city scale yes, after the run
+  [07_QA_Gates.md:333]  [CELL]  and the company of a dark as city-wide categories held by those near each one, never one for the whole city; separation written
+  [07_QA_Gates.md:335]  [CELL]  a headcount claim treat it as erratum 7's class unless
+  [07_QA_Gates.md:342]  [CELL]  ). run 2 prints no term list (its 2 header gives only
+  [07_QA_Gates.md:351]  [CELL]  across phases 3-10 (the pass's own 22 accounting word)
+  [07_QA_Gates.md:351]  [CELL]  at p2 l77, l196, l257, l278, l284, l305, l331, l380; p4 l304; p5 l245, l296; p7 l292; p9 l169, l192, l193, l259
+  [07_QA_Gates.md:423]  [CELL]  the city dreams at the hour its clock sets (one night or several, unsettled)
+  [07_QA_Gates.md:426]  [CELL]  in row 119 only no difference in claim; a's is the fullest union
+  [07_QA_Gates.md:429]  [CELL]  plus the four lines (rf-1) run 2 prints no term list ( 2 header gives only
+  [07_QA_Gates.md:431]  [CELL]  deposit without basis 51,844 and 77,766 without basis; carers
+  [07_QA_Gates.md:435]  [CELL]  membership not chosen union: the two-kind cost and
+  [07_QA_Gates.md:435]  [CELL]  as runners-up; membership not chosen, carried to the panel to test not contradictory; b: (a) to c on
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

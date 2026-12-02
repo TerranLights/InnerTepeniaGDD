@@ -27,3 +27,64 @@ run's cost; what used them is not known for certain (the 11-18 datasheet prepara
 11-17 evening's work, if the reset came before it). **Kunlun's full run (week of 2026-11-29 to 12-04) is expected to give the more accurate
 figure.** For that run: read the meter at the reset, again just before the run starts (with nothing else run in between, or a note of what
 was), and at each close.*
+
+---
+
+## Tracking per Step and Phase, run after run (developer, 2026-12-02)
+
+**Why.** The developer, 2026-12-02: *"over the course of the next few weeks, while we're doing ULM runs, I want to make
+sure to keep track of how many tokens each Step, each Phase, uses on average, generally speaking. That will make it possible to plan a
+long-term schedule of pacing these processes over the course of the next few years."* It serves the weekly budget (`DR-152`: a ULM city run
+about 60% of a week's meter) and LAW 0: *"If it ends up taking three years to get those correct, in-depth, accurate results, then that's how
+long it takes."* **These figures pace runs; they never set a cap on a unit's depth.**
+
+### How to keep it
+- **During a run:** the run's own `TOKEN_LOG_<City>.md` records every agent notification (its rules are at the top of that log).
+- **After a run's Step 10:** run `python3 Tools/ulm_token_by_step.py TOKEN_LOG_<City>.md --markdown` and add the city's column below, with the
+  meter readings that bracket the run. The tool reads labels and numbers only, never a log's prose.
+- ⛔ **Never during another city's run.** A run opens no other city's file; add another run's column only from outside any run.
+- **What is not in these figures:** the orchestrator's own tokens (no tool reports them; the meter readings capture them) and the developer's
+  other use of the week. **Convert to meter points with the run's own measured rate**, not a fixed one.
+- **Averages** are worth stating once three or more runs are in, and always with the spread beside them (cities differ, mostly with the
+  length of the pick list: pick research, the Step 2 amendment, Step 3 and Phase 10 all grow with it).
+
+- **After both runs' Step 10,** the table at the top of this file is filled as its own note says; the tool's output is the per-unit source for each column.
+
+### Kunlun, provisional (through Step 8, 2026-12-02; Steps 9 and 10 run 2026-12-06)
+
+Meter 0% → 93% through Step 8; logged agent tokens 139,230,209; about 1.50 M per meter point. Pick-list rows researched in-run: 97 (#1–#97).
+
+| Unit | Agent tokens | Share | Agents | Notifications | Tool uses | Agent minutes |
+|---|--:|--:|--:|--:|--:|--:|
+| Readiness check (before the run) | 806,680 | 0.6% | 3 | 3 | 171 | 9 |
+| Step −1 (input contract) | 1,137,498 | 0.8% | 4 | 7 | 166 | 56 |
+| Step 0 (frame) | 1,375,928 | 1.0% | 4 | 7 | 235 | 50 |
+| Step 1 (inherited) | 1,138,921 | 0.8% | 4 | 7 | 173 | 41 |
+| Step 2 (spine) | 1,456,462 | 1.0% | 4 | 7 | 155 | 59 |
+| Quick-reference back-check | 1,725,526 | 1.2% | 4 | 7 | 247 | 67 |
+| Pick-list research (every pick, LAW 0-P) | 20,096,295 | 14.4% | 36 | 36 | 9994 | 1332 |
+| Step 2 amendment (whole pick list) | 35,325,816 | 25.4% | 96 | 170 | 4181 | 1434 |
+| Step 3 (research synthesis) | 12,518,134 | 9.0% | 32 | 57 | 3025 | 607 |
+| Phase 2 | 2,011,887 | 1.4% | 4 | 8 | 286 | 64 |
+| Phase 3 | 2,011,313 | 1.4% | 4 | 7 | 243 | 59 |
+| Phase 4 | 2,116,931 | 1.5% | 4 | 7 | 375 | 64 |
+| Phase 5 | 2,177,817 | 1.6% | 4 | 7 | 404 | 72 |
+| Phase 6 | 2,231,978 | 1.6% | 4 | 7 | 382 | 71 |
+| Phase 7 | 2,439,962 | 1.8% | 4 | 7 | 508 | 77 |
+| Phase 8 | 2,295,393 | 1.6% | 4 | 7 | 370 | 64 |
+| Phase 9 | 2,339,437 | 1.7% | 4 | 8 | 427 | 60 |
+| Phase 10 | 23,780,305 | 17.1% | 48 | 89 | 3613 | 730 |
+| Step 5 (reconciliation) | 7,578,358 | 5.4% | 20 | 35 | 1525 | 298 |
+| Step 6 (differentiation) | 1,641,722 | 1.2% | 4 | 7 | 422 | 51 |
+| Step 7 (QA gates) | 7,254,302 | 5.2% | 16 | 28 | 941 | 228 |
+| Step 8 (Review Panel) | 5,769,544 | 4.1% | 16 | 29 | 752 | 197 |
+| Step 9 (record) | not yet run | | | | | |
+| Step 10 (readiness check) | not yet run | | | | | |
+| **Total** | **139,230,209** | 100% | | | | |
+
+**Reading it (Kunlun only, so no average yet):**
+- **The research front end is about half the run:** pick-list research 14.4%, the Step 2 whole-list amendment 25.4%, Step 3 9.0% (49%
+  together). Phase 10, the catalog, which reads every pick row again, is another 17.1%.
+- **Phases 2 to 9 are steady,** about 2.0 to 2.4 M each (1.4% to 1.8%), one three-reader unit each.
+- **The checking steps** (5, 7, 8) cost about 5.8 to 7.6 M each, because each ran as three or four sub-units.
+- **Steps −1 to 2 and the back-check** are about 1.1 to 1.7 M each.

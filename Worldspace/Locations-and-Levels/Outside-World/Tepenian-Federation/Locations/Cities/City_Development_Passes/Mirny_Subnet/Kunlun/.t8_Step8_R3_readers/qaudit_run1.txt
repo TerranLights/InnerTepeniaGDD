@@ -1,0 +1,34 @@
+pass audited : Kunlun
+corpus mode  : default (own pass excluded)
+corpus files : 8445   chars: 167,856,892
+files audited: 08.1_Step8_Panel_R3.md
+own-pass mode: a quotation may also be found in this pass's OTHER files (never in its own file)
+
+=== POSITIVE CONTROLS ===
+  [easy                      ] FOUND     a terminus is nobody's midpoint
+  [HARD - blockquote wrap    ] FOUND     A pass may not proceed to Step 5 with a NEVER CITED row
+  [HARD - outside Worldspace ] FOUND     Paste raw QA scan output into the QA block. Never summa
+  [HARD - case mismatch      ] FOUND     YOU GO TO ESPERANZA AND YOU DO NOT COME HOME FOR FOUR Y
+  [HARD - long wrapped       ] FOUND     Different content is not differentiation; a different q
+
+  INSTRUMENT VALID: YES
+  NEGATIVE CONTROL (must be absent): PASS - absent
+
+=== QUOTATION AUDIT ===
+fragments tested (single-line, ellipsis-split, >=7 words): 21
+NOT FOUND in corpus: 8
+  of those, in TABLE CELLS : 7
+  of those, in PROSE       : 1
+
+  [08.1_Step8_Panel_R3.md:133]  [CELL]  ), 353, 379; sp. row 12 (l139) accepted , strengthening p9 row 35: on the city's lines the one taught
+  [08.1_Step8_Panel_R3.md:200]  [CELL]  how every population formed in the city is formed: beside a keeper (the carers are formed away, row 42)
+  [08.1_Step8_Panel_R3.md:266]  [CELL]  one what does it refuse to know that it already knows partially guilty, on structure and effect, not intent
+  [08.1_Step8_Panel_R3.md:385]           with phase 10 blank. phase 6 row 136 (p6 l379) wrote the cell blank
+  [08.1_Step8_Panel_R3.md:438]  [CELL]  how every population formed in the city is formed: beside a keeper (the carers are formed away, row 42)
+  [08.1_Step8_Panel_R3.md:514]  [CELL]  one) accepted (strengthens sp. row 56) noted, conditional noted (row 30) the silence is the pass's, not a line where the city deni
+  [08.1_Step8_Panel_R3.md:515]  [CELL]  (row 21; pf-12) erratum 12: the closure's length is unwritten; p10 row 485 says only
+  [08.1_Step8_Panel_R3.md:530]  [CELL]  build at p9 row 45; the passage at 04 phase 10 catalog.md l719-720; only row 149 (the clean field)
+
+⚠ TRIAGE BY HAND. A miss is not yet a defect: the pass quoting ITSELF, and
+  connective prose captured between two adjacent quotations, both show here.
+  Confirm each at source before calling it a defect.

@@ -1,0 +1,62 @@
+quoted strings checked: 115 not found: 58
+  MISS: Identity inferred
+  MISS: night and day
+  MISS: We run 24/7
+  MISS: day sleepers
+  MISS: Astronomers Sleeping
+  MISS: night assistant
+  MISS: night assistant
+  MISS: day sleepers
+  MISS: Cerro Tololo
+  MISS: Las Campanas
+  MISS: night assistant
+  MISS: Observatory Operations: Strategies, Processes, and Systems
+  MISS: night assistants
+  MISS: Pender
+  MISS: debt cleared 1960
+  MISS: for public health reasons
+  MISS: Menzel gap
+  MISS: quarter of a million
+  MISS: Qushji
+  MISS: Astronomers Sleeping
+  MISS: Astronomers Sleeping
+  MISS: a continuation of an even earlier tradition at Mount Wilson Observatory
+  MISS: Every assistant takes his turn as an observer, and a chain of duty is kept up night and day;
+  MISS: funded exclusively by the National Science Foundation since its commissioning in 1980
+  MISS: #18 founded as that foundation's site
+  MISS: owned by the NSF and operated by the U.S. Air National Guard
+  MISS: managed and operated by JPL's Interplanetary Network Directorate
+  MISS: includes the International Space Station
+  MISS: of great benefit
+  MISS: Deep-Space Collection
+  MISS: perhaps indirectly
+  MISS: perhaps indirectly
+  MISS: started in about 1960 by B Rossi (MIT) and K Suga
+  MISS: In the present context of economic crisis, the ministry again threatened to close the Observatory
+  MISS: the final straw
+  MISS: monitored 24 hours a day
+  MISS: Wittenoom will never be safe for human habitation and is a closed site for public health reasons
+  MISS: closed to the public for the protection of both people and snakes
+  MISS: to protect human and snake life
+  MISS: far too radioactive for humans to safely work in
+  MISS: over 160
+  MISS: Menzel gap
+  MISS: each of the plates has been examined for one or a few objects
+  MISS: read for one or a few objects only
+  MISS: many observatories do it
+  MISS: read for one purpose only
+  MISS: Astronomers Sleeping
+  MISS: Pender
+  MISS: No pick closes a place for the excluded category's safety alone; one (group 6's island) closes it for both people and its wildlife; outside the picks such closu
+  MISS: examined for one or a few objects
+  MISS: identity inferred
+  MISS: passage found
+  MISS: in the present context of economic crisis
+  MISS: No pick on the list
+  MISS: paid to use
+  MISS: debt cleared 1960
+  MISS: paid to use
+  MISS: paid to use
+03.1_Step3_Bundle_6.md British-form hits: []
+other-location name scan (names: line numbers): {'Kunlun': [1, 20, 22, 23, 26, 27, 28, 29, 30, 31, 50, 313, 318, 321, 340, 341, 348, 353, 356, 447, 458, 475, 477, 482]}
+tower-name count: 0
