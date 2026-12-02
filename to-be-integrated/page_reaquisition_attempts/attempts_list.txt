@@ -1,0 +1,25 @@
+// https://cfc.forces.gc.ca/papers/csc/csc44/sp/rozema-seaton.pdf
+* invalid link
+searches for "Rozema Seaton"
+https://www.canada.ca/en/sr/srb.html?s5bm3ts21rch=x&st=s&num=10&st1rt=0&langs=eng&gcwu-srch-submit=Search&q=rozema+seaton
+searches for "alert personnel and allowances"
+https://www.canada.ca/en/sr/srb.html?s5bm3ts21rch=x&st=s&num=10&st1rt=0&langs=eng&gcwu-srch-submit=Search&q=alert+personnel+and+allowances
+
+// https://www.canada.ca/en/sr/srb.html#q=tebbutt
+* invalid link
+search for "Tebbutt"
+https://www.canada.ca/en/sr/srb.html#q=tebbutt
+
+// https://www.defence.gov.au/sites/default/files/2026-03/Independent-Review-of-the-Woomera-Prohibited-Area-Coexistence-Framework.pdf
+* Success
+
+// https://sscspace.com/uploads/Samradsunderlag_Esrange.pdf
+* invalid link
+search for "Samradsunderlag Esrange"
+https://sscspace.com/?s=Samradsunderlag+Esrange
+
+// https://kingsbay.no/wp-content/uploads/2025/01/Ny-Alesund-FVP-del-5-katalog_2024-1.pdf
+* Success
+
+// https://oig.nasa.gov/docs/IG-20-005.pdf
+* Success

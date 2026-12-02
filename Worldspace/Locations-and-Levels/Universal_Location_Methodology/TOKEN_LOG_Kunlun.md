@@ -604,3 +604,5 @@ ULM actually needs in order to be able to run on any one particular given city, 
 **Meter reading, 2026-12-01 13:25 (developer):** weekly allotment 76%. Logged agent tokens to this point about 110.6 M (sum of the delta column), so about 1.46 M per 1% over the run (orchestrator not included). Stage 10A alone (66% → 76%): about 17.4 M for 10 points.
 
 **Meter reading, 2026-12-02 11:05 (developer):** weekly allotment 93%. Logged agent tokens to this point about 139.2 M (sum of the delta column of the per-notification table; corrected 2026-12-02 from a first figure of 146.9 M that also summed the per-unit table), so about 1.50 M per 1% over the run (orchestrator not included). Day 4 alone: 76% → 93%, 17 points for about 28.6 M logged agent tokens, about 1.68 M per 1%. Steps 9 and 10 remain; held until 2026-12-06 05:02 at the developer's direction.
+
+**Planned, developer (2026-12-02):** the weekly meter resets Saturday night and will read **0% on Sunday 2026-12-06 before 05:02**, with nothing else run between the reset and Steps 9 and 10. So Steps 9 and 10 are measured on their own: ask for a reading when Step 10 is recorded.
