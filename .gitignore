@@ -10,6 +10,7 @@ Reference/Audio/**/
 # tracks empty directories at all — so they vanish on any operation that resets the working tree
 # to match git's committed state (branch switches, `git clean`, a fresh clone, etc.), forcing them
 # to be manually recreated over and over. Real dolls' actual Reference_Images files stay ignored.
+to-be-integrated/city-logistics/Youtube_videos/**
 !Worldspace/Characters/Dolls/Still-Present_-_In-Game/z-template/Reference_Images/.gitkeep
 !Worldspace/Characters/Dolls/Past_History_-_Known_to_Tepenians/z-template/Reference_Images/.gitkeep
 Worldspace/Factions/basis collection - robot religions/**/*.mp4
@@ -30,6 +31,8 @@ graphify-out/*
 # values, the EPA staffing curve) and the register of sources located-but-not-obtained. Those are
 # our own notes, and they are the part a future session actually needs.
 Reference/Real-World/Industry_Staffing_and_Productivity/*.pdf
+# Developer-obtained research PDFs (2026-11-30, for later triage and extraction) — kept locally, not committed.
+Reference/Materials/other_PDFs/
 
 # graphify build artifacts in NESTED locations — the rule above (`graphify-out/*`) contains a
 # slash and is therefore anchored to the repo root, so it never matched these. Added 2026-09-13

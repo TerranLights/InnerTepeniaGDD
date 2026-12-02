@@ -25,6 +25,54 @@ directly for recent work.
 
 ---
 
+## The weekly allotment budget (set 2026-12-02, `DR-152`)
+
+The developer: *"I'd like to set up the long-term schedule so that during any ULM process on a particular
+specific city (as in an actual proper ULM run), that ULM process uses up approximately roughly 60% of any
+particular given week's weekly model allotment meter. If it goes over by a little bit (for example, let's say
+5%), that's perfectly fine."* And: *"I'd like the Overprocesses to use approximately two-thirds of the total
+weekly model so that there's enough remaining space to do the rest of the processes comfortably."*
+
+| Share of each week's meter | For |
+|---|---|
+| **About 60% (up to about 65%)** | **A ULM city run**, while one is under way |
+| **About two-thirds (about 67%), all together** | **The Overprocesses**: ULM, DCI, MISE, CST, RWBEM, and IEST once it exists. While a ULM run is under way it takes nearly all of this share. |
+| **The remaining third** | Everything else: the daily Long-Term Progress pieces (`/home/kuroskalacs/Documents/Doll-Fi/media/2-Year Incremental Progress.md`; the tracker is the ArchiveVault `Long-Term Progress/README.md`), and the vignettes, which run on **Fable** and are very costly |
+
+**How a run keeps to it:**
+- **The budget is per allotment week; a run is not.** A run whose work costs more than about 60% of a week
+  pauses at the **next piece boundary** once the week's ULM share reaches about 60% (never past about 65%), and
+  resumes when the meter resets. A run may span weeks (`DR-146`).
+- **Never thin a run to fit the budget.** LAW 0, LAW 0-R and LAW 0-P stand: the budget changes *when* the work
+  runs, never *how much* of it is done.
+- **How the share is measured:** the run's own token log, converted at the measured rate (about 1.5 M logged
+  agent tokens per meter point, Kunlun's run, which does not count the orchestrator's own use), checked
+  against the developer's meter readings. About **85 M logged agent tokens** is the point to ask for a reading;
+  the reading decides.
+- **The operating hours still bind** (05:00 to 14:59, no new piece after 14:00).
+- **Cost per Step and Phase is tracked across runs** (developer, 2026-12-02), in
+  `Worldspace/Locations-and-Levels/Universal_Location_Methodology/ULM_Token_Measurements.md`, so the pacing of the next few years can be
+  planned from measurement. *"If it ends up taking three years to get those correct, in-depth, accurate results, then that's how long it
+  takes. I'm willing to wait."*
+
+**What it means for the length of the ULM stage (orchestrator's projection, not the developer's estimate):**
+Kunlun's run, the first measured whole-list run, used **93% of one week through Step 8** (2026-12-02; Steps 9
+and 10, the record and the readiness check, still to run, likely a few points more). At about 60% a week, a run
+of that size spans **about 1.6 weeks**. With about **33 cities** still to run, the ULM stage would take **about a
+year**, not the "at least ~6 months" in the table above, *if* each city costs about what Kunlun did. Cities will
+differ (the size of the pick list drives the research cost), so re-measure after each run.
+
+**Overprocesses not yet in the order above:**
+- **MISE** (Music Investigation, Synthesis, and Extrapolation): its method is not yet written.
+- **IEST** (Inspiration- and Extrapolation-to-Setting Transmutation, the developer's working name): a
+  systematic way to turn stock places and things into in-world ones (what a bar, a garage or a hospital means
+  to robots). It runs **only after the ULM, DCI, CST and RWBEM are all complete**, and leans on the DCI, the
+  Robot Universals and the Robot DCI. Note:
+  `/home/kuroskalacs/Documents/Doll-Fi/media/Reference/DerivationMechanisms/Environment/new methodology process starting note.txt`.
+  Its place in the order is not yet set.
+
+---
+
 ## Step 6: the four vignette meta-rounds
 
 Each round is built **purely and entirely from one stage's data and results**, never from the others.
