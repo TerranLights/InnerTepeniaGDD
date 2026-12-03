@@ -59,6 +59,10 @@ Higher **Calculation** increases accuracy. Higher **Investigation** reduces cost
 **Hit Chance Formula (starting point):**
 `Hit % = (Calculation × 4) + (Investigation × 2) + (Agility bonus) + (Weapon Skill) – (Distance) – (Body Part Penalty) + (Nerve Focus Bonus)`
 
+**Hit chance is always between 5% and 95%** *(developer, 2026-12-02)*: after every bonus and penalty, no attack is ever certain to hit or
+certain to miss. This applies to every attack in the game, the player's and every NPC's. (It surfaced with the Disciple of the Blade
+trait idea, `ideas_for_new_traits_and_perks.md`, whose limits now simply follow this rule.)
+
 **Calculation** is the primary stat for this system — it represents computing the exact trajectory, strike probability, and damage potential for each targeted component. **Investigation** is secondary — it reduces targeting costs and contributes accuracy by identifying weak points worth targeting in the first place.
 
 ### 4. Critical Hits

@@ -37,6 +37,28 @@ design work reaches each location** — not planned out as a fixed roster upfron
 
 ---
 
+## Special Dialogue Options, Added 2026-12-02
+
+**The developer's own idea, 2026-12-02:** taking Wild Wasteland at character creation also **unlocks special
+dialogue options**, in addition to the special "wacky" or "crazy" encounters and events above. The trait is
+still a pure content-flag with no stat effect; the dialogue options are a second kind of content it unlocks.
+
+**Carried over from the encounter rules above (confirmed by the developer, 2026-12-02):** the same mix of tone
+(in-universe absurdism and real-world meta references), the same organic, one-at-a-time placement with no fixed
+count, and the same consistent tell, so the player can see that a line is one of "those" before choosing it.
+
+**How the options are marked (developer, 2026-12-02):** every dialogue option exclusive to Wild Wasteland
+carries a mark: **the Tepenian universe's in-world equivalent of FNV's "swirly-eyed" Vault Boy**, whatever that
+turns out to be. The player sees the mark and knows the option is one of the special, wacky ones. *What that
+character or emblem is in this universe is not yet designed.*
+
+**The general rules for the options (developer, 2026-12-02; each "depends on the context", as a general rule):**
+- **Placement:** an option mostly sits **beside** the normal options, rather than replacing one.
+- **Consequence:** an option is mostly **flavor**, rather than changing how the scene turns out.
+- **Requirements:** an option mostly needs **no stat or skill**.
+
+---
+
 ## Cross-Series Naming, Confirmed 2026-07-28
 
 **All three Outer Tepenia games call this trait "Wild Spaceland" instead of "Wild Wasteland."** Fits the
@@ -54,3 +76,7 @@ audiovisual tell, organic non-fixed placement) carries over unchanged; only the 
 - No fixed target count of encounters — intentionally left open-ended, to be built up over time.
 - Whether Inner Tepenia's own "..." / notification-style UI treatment (if any) should visually echo FNV's own
   presentation at all, or look nothing like it.
+- **The special dialogue options' mark (2026-12-02):** what the Tepenian universe's equivalent of the
+  "swirly-eyed" Vault Boy is. It should probably share the encounters' audiovisual tell, so one sign covers both.
+  **Deferred by the developer (2026-12-02):** it is designed once the universe, the Tepenian Federation and its
+  culture are much better developed; not before.

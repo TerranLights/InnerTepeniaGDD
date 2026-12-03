@@ -25,7 +25,7 @@ However, character creation choices directly determine which perks become availa
 
 | File | Contents |
 |------|----------|
-| `Game-Mechanics/Perks/Regular_Perks_-_Level-Up.md` | All 61 designed level-up perks (160 target) |
+| `Game-Mechanics/Perks/Regular_Perks_-_Level-Up.md` | All 145 designed level-up perks (260 target) |
 | `Game-Mechanics/Perks/Perk_Framework.md` | Full taxonomy: all perk tiers, categories, targets, design rules |
 | `Game-Mechanics/Perks/Challenge_Perks_-_Task-Based.md` | Challenge/task-based earned perks |
 | `Game-Mechanics/Perks/post-Idolization_Questline_Perks.md` | District capstone perks (24 complete) |
