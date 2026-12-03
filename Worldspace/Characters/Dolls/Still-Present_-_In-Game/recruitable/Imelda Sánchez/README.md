@@ -219,9 +219,9 @@ See Design Notes for the specific canon connection this goal points at, and why 
   would have left open (present-day district, general vicinity) — what's still needed is DLC 3-specific
   development (the subnet's own level design, factions, and companion tier) rather than a Concordia district
   assignment.
-- **The Akina connection — significant finding, flagged 2026-08-15, handle with care:** Imelda's stated goal —
+- **The Palmer City gynoid connection — significant finding, flagged 2026-08-15, handle with care:** Imelda's stated goal —
   proving there's more to "the murder in self-defense between the robot and the diplomat" — matches this
-  project's own established Long Night War inciting incident almost exactly: a gynoid (`TBN [SE-031]`, working title "Akina," not developer-confirmed, see
+  project's own established Long Night War inciting incident almost exactly: a gynoid (who she is is undetermined, author 2026-12-02: possibly `TBN [SE-031]`, possibly not; see
   `Worldspace/Characters/Dolls/Still-Present_-_In-Game/unsure and_or special cases/TBN [SE-031 Palmer City
   self-defense Akina]/`) killed an Upper Earth diplomat in self-defense in Palmer City, and the fallout from his
   death is the actual chain of escalation that led to the Long Night War. Imelda's own years living in Palmer
@@ -260,4 +260,4 @@ See Design Notes for the specific canon connection this goal points at, and why 
   - [ ] Identity of the close friend affected, and of the unknown benefactor.
   - [ ] Full personality/voice (Phase 3).
   - [ ] MACHINE stat baseline — proposed above, not locked.
-  - [ ] Questline design, including the `TBN [SE-031]`-connected thread ("Akina," working title only).
+  - [ ] Questline design, including the thread connected to the Palmer City gynoid (identity undetermined, possibly `TBN [SE-031]`).

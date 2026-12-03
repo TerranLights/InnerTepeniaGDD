@@ -789,8 +789,8 @@ in this file, including the rest of "High Priority" below, until done or explici
   material of their own for the first time).
 
 - [ ] **The Long Night War's inciting incident — three identities still TBD**
-  Core premise established 2026-07-04 (a diplomat assaulted a gynoid, killed in self-defense — she's `TBN [SE-031]`,
-  working title "Akina," not developer-confirmed); the three specific identities involved are not yet chosen. See `TODO.md`'s "Decision Required" section.
+  Core premise established 2026-07-04 (a diplomat assaulted a gynoid, killed in self-defense — who she is is undetermined,
+  possibly `TBN [SE-031]`, author 2026-12-02); the three specific identities involved are not yet chosen. See `TODO.md`'s "Decision Required" section.
 
 - [x] **Capricorn's core injustice — RESOLVED 2026-07-29 as "The Narrow Door." This entry was stale; corrected 2026-08-29.**
   This tracker said "4 contenders shortlisted, none chosen" for a month after the decision was actually made.
